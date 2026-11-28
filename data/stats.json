@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T09:11:15",
+  "generatedAt": "2026-11-28T10:00:05",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 769,
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "DORM 1 (E101)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 14,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "M",
@@ -563,22 +563,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 16,
-      "pct": 9.8
+      "count": 17,
+      "pct": 10.4
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "Q",
       "count": 28,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "R",
