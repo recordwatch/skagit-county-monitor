@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:11:15",
+  "generatedAt": "2026-11-28T12:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 769,
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 750,
-      "pct": 45.2
+      "count": 752,
+      "pct": 45.3
     },
     {
       "name": "Sentence Complete Release",
@@ -481,7 +481,7 @@
     {
       "name": "Dismissed",
       "count": 112,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "Dept Of Corrections Release",
@@ -501,7 +501,7 @@
     {
       "name": "Shuttle Release",
       "count": 34,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "Pending Transport",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 647,
+      "count": 646,
       "pct": 94.9
     },
     {
       "name": "SCRAM With Bail",
       "count": 31,
-      "pct": 4.5
+      "pct": 4.6
     },
     {
       "name": "Cash Only",
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1016.8
   },
   "bond": {
-    "withBond": 112,
-    "noBond": 62,
+    "withBond": 111,
+    "noBond": 63,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18268700
+    "totalBond": 18267700
   },
   "chargesPerBooking": 3.2
 }
