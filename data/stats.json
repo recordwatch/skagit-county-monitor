@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:11:16",
+  "generatedAt": "2026-11-28T08:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 769,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 192,
+      "count": 193,
       "pct": 7.9
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 173,
-      "pct": 22.6,
+      "count": 174,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1207,
-      "pct": 49.7,
+      "pct": 49.6,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 276,
+      "count": 277,
       "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 136,
-      "pct": 17.8
+      "pct": 17.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -402,12 +402,12 @@
       "pct": 13.2
     },
     {
-      "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 58,
-      "pct": 7.6
+      "name": "DUI CITATION ARREST",
+      "count": 59,
+      "pct": 7.7
     },
     {
-      "name": "DUI CITATION ARREST",
+      "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 58,
       "pct": 7.6
     },
