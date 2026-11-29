@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T06:11:14",
+  "generatedAt": "2026-11-29T07:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 779,
-    "bookingsObserved": 576,
+    "bookingsTracked": 780,
+    "bookingsObserved": 577,
     "releasesObserved": 598,
-    "inCustody": 181,
-    "uniquePeople": 737
+    "inCustody": 182,
+    "uniquePeople": 738
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -224,7 +224,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 38,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 176,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 166,
-      "pct": 21.4,
+      "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 27,
-      "pct": 3.5,
+      "count": 28,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "DC",
-      "count": 420,
-      "pct": 17.1,
+      "count": 421,
+      "pct": 17.2,
       "label": "Skagit County District Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 145,
-      "pct": 18.7
+      "count": 148,
+      "pct": 19
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 62,
-      "pct": 8
+      "count": 60,
+      "pct": 7.7
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 651,
+      "count": 652,
       "pct": 94.9
     },
     {
@@ -604,8 +604,8 @@
     }
   ],
   "releaseSources": {
-    "official": 586,
-    "observed": 12,
+    "official": 589,
+    "observed": 9,
     "reportOnly": 38
   },
   "stay": {
@@ -638,15 +638,15 @@
         "count": 40
       }
     ],
-    "currentMedianDaysHeld": 47.7,
+    "currentMedianDaysHeld": 46.3,
     "currentLongestDaysHeld": 1017.6
   },
   "bond": {
-    "withBond": 115,
+    "withBond": 116,
     "noBond": 66,
-    "medianBond": 40000,
+    "medianBond": 37500,
     "maxBond": 1350000,
-    "totalBond": 18279200
+    "totalBond": 18280200
   },
   "chargesPerBooking": 3.1
 }
