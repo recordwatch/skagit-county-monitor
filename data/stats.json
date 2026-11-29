@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T01:11:16",
+  "generatedAt": "2026-11-29T02:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 775,
-    "bookingsObserved": 572,
+    "bookingsTracked": 777,
+    "bookingsObserved": 574,
     "releasesObserved": 598,
-    "inCustody": 177,
-    "uniquePeople": 733
+    "inCustody": 179,
+    "uniquePeople": 735
   },
   "bookingsByDay": [
     {
@@ -151,12 +151,12 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 8,
+      "booked": 9,
       "released": 3
     },
     {
       "date": "2026-11-29",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 176,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 165,
-      "pct": 21.3,
+      "count": 166,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 94,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 143,
-      "pct": 18.5
+      "count": 144,
+      "pct": 18.6
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 101,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "DUI CITATION ARREST",
@@ -419,7 +419,7 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 29,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -638,15 +638,15 @@
         "count": 40
       }
     ],
-    "currentMedianDaysHeld": 47.7,
-    "currentLongestDaysHeld": 1017.3
+    "currentMedianDaysHeld": 47.5,
+    "currentLongestDaysHeld": 1017.4
   },
   "bond": {
     "withBond": 114,
-    "noBond": 63,
+    "noBond": 65,
     "medianBond": 45000,
     "maxBond": 1350000,
     "totalBond": 18265200
   },
-  "chargesPerBooking": 3.2
+  "chargesPerBooking": 3.1
 }

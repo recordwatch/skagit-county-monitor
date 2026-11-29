@@ -1,5 +1,53 @@
 [
   {
+    "id": "410644-20261129011500",
+    "nameNumber": "410644",
+    "name": "BAILEY, EVAN JAMES",
+    "bookedAt": "2026-11-29T01:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T02:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "744171-20261128233000",
+    "nameNumber": "744171",
+    "name": "GARCIA-GONZALEZ, ANGEL",
+    "bookedAt": "2026-11-28T23:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-28T22:49:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T02:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "727075-20261128221500",
     "nameNumber": "727075",
     "name": "SANTIAGO-FELICIANO, MOISES",
