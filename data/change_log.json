@@ -1,5 +1,78 @@
 [
   {
+    "id": "727075-20261128221500",
+    "nameNumber": "727075",
+    "name": "SANTIAGO-FELICIANO, MOISES",
+    "bookedAt": "2026-11-28T22:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T23:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "275872-20261128215000",
+    "nameNumber": "275872",
+    "name": "LINDQUIST, JARED LAWRENCE",
+    "bookedAt": "2026-11-28T21:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-28T19:53:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-28T19:53:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00884986",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "HIT AND RUN",
+        "offenseDate": "2026-11-28T19:53:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00884986",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T23:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "245003-20261128184500",
     "nameNumber": "245003",
     "name": "KEITH, TODD JAY",
