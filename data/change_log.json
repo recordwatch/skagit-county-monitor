@@ -1,11 +1,35 @@
 [
   {
+    "id": "744177-20261129035500",
+    "nameNumber": "744177",
+    "name": "MONTES-MENDOZA, DAMIAN",
+    "bookedAt": "2026-11-29T03:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T05:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "309511-20261129020000",
     "nameNumber": "309511",
     "name": "MARKHAM, CHRISTOPHER LEE",
     "bookedAt": "2026-11-29T02:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J210",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -90,7 +114,7 @@
     "name": "BAILEY, EVAN JAMES",
     "bookedAt": "2026-11-29T01:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
