@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:11:16",
+  "generatedAt": "2026-11-29T06:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 779,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 197,
-      "pct": 8
+      "count": 198,
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 124,
-      "pct": 16,
+      "count": 125,
+      "pct": 16.1,
       "label": "WA STATE PATROL"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 104,
-      "pct": 4.2,
+      "count": 105,
+      "pct": 4.3,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -383,18 +383,18 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 144,
-      "pct": 18.6
+      "count": 145,
+      "pct": 18.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 123,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -638,8 +638,8 @@
         "count": 40
       }
     ],
-    "currentMedianDaysHeld": 47.6,
-    "currentLongestDaysHeld": 1017.5
+    "currentMedianDaysHeld": 47.7,
+    "currentLongestDaysHeld": 1017.6
   },
   "bond": {
     "withBond": 115,
