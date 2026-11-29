@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:11:15",
+  "generatedAt": "2026-11-29T09:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 780,
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 17,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "K",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "N",
-      "count": 24,
-      "pct": 14.1
+      "count": 25,
+      "pct": 14.6
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "Q",
       "count": 28,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 10
+      "pct": 9.9
     }
   ],
   "bailTypes": [
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 46.4,
-    "currentLongestDaysHeld": 1017.6
+    "currentLongestDaysHeld": 1017.7
   },
   "bond": {
     "withBond": 116,
