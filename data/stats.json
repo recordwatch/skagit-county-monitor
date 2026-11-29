@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T16:11:13",
+  "generatedAt": "2026-11-28T17:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 771,
-    "bookingsObserved": 568,
+    "bookingsTracked": 772,
+    "bookingsObserved": 569,
     "releasesObserved": 597,
-    "inCustody": 174,
-    "uniquePeople": 730
+    "inCustody": 175,
+    "uniquePeople": 731
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 4,
+      "booked": 5,
       "released": 2
     }
   ],
@@ -266,19 +266,19 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 175,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 165,
-      "pct": 21.5,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 121,
-      "pct": 15.7,
+      "count": 122,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 413,
+      "count": 414,
       "pct": 17,
       "label": "Skagit County District Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 141,
-      "pct": 18.3
+      "count": 142,
+      "pct": 18.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 122,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -424,7 +424,7 @@
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 25,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -439,12 +439,12 @@
     {
       "name": "SUPERIOR COURT SUMMONS",
       "count": 15,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "REVOCATION OF PR",
       "count": 5,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "BOND SURR/REVOC ARREST",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "DORM 1 (E101)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 14,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "M",
@@ -563,22 +563,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 17,
-      "pct": 10.4
+      "count": 18,
+      "pct": 11
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "Q",
       "count": 28,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 647,
+      "count": 648,
       "pct": 94.9
     },
     {
@@ -638,15 +638,15 @@
         "count": 40
       }
     ],
-    "currentMedianDaysHeld": 52.5,
+    "currentMedianDaysHeld": 52.3,
     "currentLongestDaysHeld": 1017
   },
   "bond": {
-    "withBond": 112,
+    "withBond": 113,
     "noBond": 62,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18268700
+    "totalBond": 18269700
   },
   "chargesPerBooking": 3.2
 }
