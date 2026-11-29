@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T10:11:15",
+  "generatedAt": "2026-11-29T11:11:12",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 780,
-    "bookingsObserved": 577,
+    "bookingsTracked": 781,
+    "bookingsObserved": 578,
     "releasesObserved": 598,
-    "inCustody": 182,
-    "uniquePeople": 738
+    "inCustody": 183,
+    "uniquePeople": 739
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 176,
-      "pct": 22.6,
+      "count": 177,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 125,
-      "pct": 16.1,
+      "pct": 16,
       "label": "WA STATE PATROL"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1209,
-      "pct": 49.3,
+      "count": 1212,
+      "pct": 49.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 421,
-      "pct": 17.2,
+      "pct": 17.1,
       "label": "Skagit County District Court"
     },
     {
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 101,
-      "pct": 13
+      "count": 102,
+      "pct": 13.1
     },
     {
       "name": "DUI CITATION ARREST",
@@ -409,7 +409,7 @@
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 58,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 652,
+      "count": 655,
       "pct": 94.9
     },
     {
@@ -638,15 +638,15 @@
         "count": 40
       }
     ],
-    "currentMedianDaysHeld": 46.5,
-    "currentLongestDaysHeld": 1017.7
+    "currentMedianDaysHeld": 45.1,
+    "currentLongestDaysHeld": 1017.8
   },
   "bond": {
-    "withBond": 116,
+    "withBond": 117,
     "noBond": 66,
-    "medianBond": 37500,
+    "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18280200
+    "totalBond": 18330200
   },
   "chargesPerBooking": 3.1
 }

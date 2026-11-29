@@ -1,5 +1,66 @@
 [
   {
+    "id": "698715-20261129095000",
+    "nameNumber": "698715",
+    "name": "MCGRAW, CHRISTOPHER LEE",
+    "bookedAt": "2026-11-29T09:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-29T09:45:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 50000,
+    "charges": [
+      {
+        "description": "POSS DEPICTION MINOR SEX COND 1ST",
+        "offenseDate": "2026-01-27T00:00:00",
+        "incident": "26-M01276",
+        "court": "SC",
+        "courtReference": "26-1-00648-29",
+        "bailAmount": 50000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSS DEPICTION MINOR SEX COND 1ST",
+        "offenseDate": "2026-01-27T00:00:00",
+        "incident": "26-M01276",
+        "court": "SC",
+        "courtReference": "26-1-00648-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSS DEPICTION MINOR SEX COND 2ND",
+        "offenseDate": "2026-01-27T00:00:00",
+        "incident": "26-M01276",
+        "court": "SC",
+        "courtReference": "26-1-00648-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T11:11:12",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "701107-20261129054500",
     "nameNumber": "701107",
     "name": "HAHN, TIMOTHY ROBERT",
