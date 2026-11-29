@@ -6,17 +6,30 @@
     "bookedAt": "2026-11-29T01:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-11-28T21:44:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-28T21:30:00",
+        "incident": "26-B08559",
+        "court": "BMC",
+        "courtReference": "6A0395267",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T02:11:14",
     "releasedAt": null,
@@ -26,7 +39,7 @@
   {
     "id": "744171-20261128233000",
     "nameNumber": "744171",
-    "name": "GARCIA-GONZALEZ, ANGEL",
+    "name": "DOE, JOHN",
     "bookedAt": "2026-11-28T23:30:00",
     "scheduledRelease": null,
     "location": null,
@@ -40,7 +53,32 @@
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "NVOL WITHOUT ID (CRIMINAL)",
+        "offenseDate": "2026-11-28T22:49:00",
+        "incident": "26-14325",
+        "court": "DC",
+        "courtReference": "6A0434472",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DRIVER UNDR 21-CONSUMING ALCOH",
+        "offenseDate": "2026-11-28T22:49:00",
+        "incident": "26-14325",
+        "court": "DC",
+        "courtReference": "6A0434472",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T02:11:14",
     "releasedAt": null,
