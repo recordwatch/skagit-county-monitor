@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:11:16",
+  "generatedAt": "2026-11-29T13:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 781,
@@ -460,23 +460,23 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 752,
-      "pct": 45.3
+      "count": 756,
+      "pct": 45.4
     },
     {
       "name": "Sentence Complete Release",
-      "count": 171,
-      "pct": 10.3
+      "count": 174,
+      "pct": 10.5
     },
     {
       "name": "Declined To Prosecute",
       "count": 142,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "Serving Commit",
-      "count": 132,
-      "pct": 8
+      "count": 129,
+      "pct": 7.8
     },
     {
       "name": "Dismissed",
@@ -491,7 +491,7 @@
     {
       "name": "Bail Bond Release",
       "count": 79,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "Amended",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 17,
-      "pct": 9.9
+      "count": 18,
+      "pct": 10.5
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 25,
-      "pct": 14.6
+      "count": 26,
+      "pct": 15.1
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "Q",
-      "count": 27,
-      "pct": 15.8
+      "count": 26,
+      "pct": 15.1
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 655,
+      "count": 652,
       "pct": 94.9
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1017.8
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 66,
-    "medianBond": 40000,
+    "withBond": 114,
+    "noBond": 69,
+    "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18330200
+    "totalBond": 18327200
   },
   "chargesPerBooking": 3.1
 }
