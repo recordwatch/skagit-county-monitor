@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:32:48",
+  "generatedAt": "2026-11-29T15:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 781,
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 757,
+      "count": 758,
       "pct": 45.5
     },
     {
       "name": "Sentence Complete Release",
       "count": 174,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
