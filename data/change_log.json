@@ -6,17 +6,54 @@
     "bookedAt": "2026-11-28T22:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-11-28T20:30:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-28T20:18:00",
+        "incident": "26-M17432",
+        "court": "MVMC",
+        "courtReference": "6A0447361",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-28T20:18:00",
+        "incident": "26-M17432",
+        "court": "MVMC",
+        "courtReference": "6A0447361",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-03-14T00:00:00",
+        "incident": "26-B01861",
+        "court": "BMC",
+        "courtReference": "6A0223033",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-28T23:11:15",
     "releasedAt": null,
@@ -33391,7 +33428,7 @@
     "name": "WOOD, ASHLEY MARIE",
     "bookedAt": "2026-09-21T15:30:00",
     "scheduledRelease": "2026-11-02T16:53:04",
-    "location": "R205",
+    "location": "R203",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -38659,7 +38696,7 @@
     "name": "DIETRICH, SHANNON MICHELLE",
     "bookedAt": "2026-08-09T01:40:00",
     "scheduledRelease": null,
-    "location": "R205",
+    "location": "R107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
