@@ -1,5 +1,115 @@
 [
   {
+    "id": "289525-20261129195500",
+    "nameNumber": "289525",
+    "name": "BABAROVICH, BRADLEY WILLIAM B",
+    "bookedAt": "2026-11-29T19:55:00",
+    "scheduledRelease": "2027-02-12T07:55:00",
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-29T17:18:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-29T17:12:00",
+        "incident": "26-A07249",
+        "court": "AMC",
+        "courtReference": "6A0134022",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-11-29T17:12:00",
+        "incident": "26-A07249",
+        "court": "AMC",
+        "courtReference": "6A0134023",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "VEHICLE ASSAULT-RECKLESS",
+        "offenseDate": "2020-07-17T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "20-1-00594-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T21:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "69068-20261129194000",
+    "nameNumber": "69068",
+    "name": "BROOKS, FAWN MARIE",
+    "bookedAt": "2026-11-29T19:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-29T17:07:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-29T17:38:00",
+        "incident": "26-A07248",
+        "court": "AMC",
+        "courtReference": "6A0428778",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2025-12-09T00:00:00",
+        "incident": "25-15164",
+        "court": "DC",
+        "courtReference": "5A0941149",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T21:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "698715-20261129095000",
     "nameNumber": "698715",
     "name": "MCGRAW, CHRISTOPHER LEE",
