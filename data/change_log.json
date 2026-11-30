@@ -1,5 +1,42 @@
 [
   {
+    "id": "510390-20261130081500",
+    "nameNumber": "510390",
+    "name": "BOERNER, KAYCIE GENELLE",
+    "bookedAt": "2026-11-30T08:15:00",
+    "scheduledRelease": null,
+    "location": "COMMUNITY SERVICE WORK",
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T08:15:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RECKLESS ENDANGERMENT",
+        "offenseDate": "2025-01-13T00:00:00",
+        "incident": "25-00486",
+        "court": "SC",
+        "courtReference": "25-1-00037-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T09:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "698001-20261129215000",
     "nameNumber": "698001",
     "name": "LOPEZ-BRAVO, JAIME",
@@ -704,10 +741,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T15:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-11-30T09:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
