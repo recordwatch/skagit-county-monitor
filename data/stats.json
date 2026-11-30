@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:11:16",
+  "generatedAt": "2026-11-29T22:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 783,
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 198,
-      "pct": 8
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1213,
+      "count": 1212,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -638,7 +638,7 @@
         "count": 41
       }
     ],
-    "currentMedianDaysHeld": 48.3,
+    "currentMedianDaysHeld": 48.4,
     "currentLongestDaysHeld": 1018.2
   },
   "bond": {
