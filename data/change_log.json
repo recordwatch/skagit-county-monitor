@@ -1033,7 +1033,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 2700,
+    "bondTotal": 2600,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -1053,9 +1053,9 @@
         "incident": "25-M14175",
         "court": "MVMC",
         "courtReference": "5A0786868",
-        "bailAmount": 100,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
