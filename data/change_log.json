@@ -1,5 +1,42 @@
 [
   {
+    "id": "698001-20261129215000",
+    "nameNumber": "698001",
+    "name": "LOPEZ-BRAVO, JAIME",
+    "bookedAt": "2026-11-29T21:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-29T21:17:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE -ATTEMPT",
+        "offenseDate": "2025-07-27T00:00:00",
+        "incident": "25-09095",
+        "court": "DC",
+        "courtReference": "5A0710210",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Cash Bail Release",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T23:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "289525-20261129195500",
     "nameNumber": "289525",
     "name": "BABAROVICH, BRADLEY WILLIAM B",
@@ -27908,7 +27945,7 @@
     "name": "FREDAY, ROBERT RAE",
     "bookedAt": "2026-10-12T08:50:00",
     "scheduledRelease": null,
-    "location": "Q205",
+    "location": "Q201",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [

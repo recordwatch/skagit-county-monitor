@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T22:11:16",
+  "generatedAt": "2026-11-29T23:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 783,
-    "bookingsObserved": 580,
+    "bookingsTracked": 784,
+    "bookingsObserved": 581,
     "releasesObserved": 605,
-    "inCustody": 178,
-    "uniquePeople": 741
+    "inCustody": 179,
+    "uniquePeople": 742
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 7,
+      "booked": 8,
       "released": 7
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 198,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 177,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 166,
-      "pct": 21.3,
+      "count": 167,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 95,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 422,
+      "count": 423,
       "pct": 17.2,
       "label": "Skagit County District Court"
     },
@@ -393,13 +393,13 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 123,
-      "pct": 15.7
+      "count": 124,
+      "pct": 15.9
     },
     {
       "name": "FELONY WARRANT ARREST",
       "count": 102,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "DUI CITATION ARREST",
@@ -639,11 +639,11 @@
       }
     ],
     "currentMedianDaysHeld": 48.4,
-    "currentLongestDaysHeld": 1018.2
+    "currentLongestDaysHeld": 1018.3
   },
   "bond": {
     "withBond": 114,
-    "noBond": 64,
+    "noBond": 65,
     "medianBond": 45000,
     "maxBond": 1350000,
     "totalBond": 18280200
