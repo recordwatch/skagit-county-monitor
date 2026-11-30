@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T13:11:17",
+  "generatedAt": "2026-11-30T14:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 787,
-    "bookingsObserved": 584,
-    "releasesObserved": 617,
-    "inCustody": 170,
-    "uniquePeople": 745
+    "bookingsTracked": 790,
+    "bookingsObserved": 587,
+    "releasesObserved": 621,
+    "inCustody": 169,
+    "uniquePeople": 747
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 3,
-      "released": 11
+      "booked": 6,
+      "released": 15
     }
   ],
   "topCharges": [
@@ -169,7 +169,7 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 154,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 121,
+      "count": 122,
       "pct": 4.9
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 179,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 168,
+      "count": 169,
       "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 95,
-      "pct": 12.1,
+      "count": 96,
+      "pct": 12.2,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 30,
-      "pct": 3.8,
+      "count": 31,
+      "pct": 3.9,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1215,
+      "count": 1216,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -346,12 +346,12 @@
     {
       "name": "BMC",
       "count": 228,
-      "pct": 9.3,
+      "pct": 9.2,
       "label": "Burlington Municipal Court"
     },
     {
       "name": "OTHR",
-      "count": 120,
+      "count": 121,
       "pct": 4.9,
       "label": "Other"
     },
@@ -389,17 +389,17 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.5
+      "pct": 17.4
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 124,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 102,
-      "pct": 13
+      "count": 103,
+      "pct": 13.1
     },
     {
       "name": "DUI CITATION ARREST",
@@ -413,13 +413,13 @@
     },
     {
       "name": "FELONY COMMITMENT ARREST",
-      "count": 31,
-      "pct": 3.9
+      "count": 32,
+      "pct": 4.1
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 29,
-      "pct": 3.7
+      "count": 30,
+      "pct": 3.8
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 786,
-      "pct": 46.3
+      "pct": 46.2
     },
     {
       "name": "Sentence Complete Release",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 132,
+      "count": 133,
       "pct": 7.8
     },
     {
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.1
+      "pct": 3.2
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.7
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,48 +542,48 @@
     },
     {
       "name": "J",
-      "count": 17,
-      "pct": 10.7
+      "count": 13,
+      "pct": 8.3
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 8.8
+      "pct": 9
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.7
+      "pct": 5.8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
-      "count": 2,
-      "pct": 1.3
+      "count": 3,
+      "pct": 1.9
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.5
+      "pct": 7.7
     },
     {
       "name": "N",
       "count": 11,
-      "pct": 6.9
+      "pct": 7.1
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.1
+      "pct": 15.4
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17
+      "pct": 17.3
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.3
+      "pct": 11.5
     }
   ],
   "bailTypes": [
@@ -605,25 +605,25 @@
   ],
   "releaseSources": {
     "official": 597,
-    "observed": 20,
+    "observed": 24,
     "reportOnly": 38
   },
   "stay": {
-    "releasedCount": 614,
+    "releasedCount": 618,
     "medianDays": 1.7,
-    "meanDays": 35.3,
+    "meanDays": 35.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 221
+        "count": 222
       },
       {
         "label": "1–3 days",
-        "count": 166
+        "count": 168
       },
       {
         "label": "3–7 days",
-        "count": 50
+        "count": 51
       },
       {
         "label": "1–4 weeks",
@@ -638,12 +638,12 @@
         "count": 41
       }
     ],
-    "currentMedianDaysHeld": 54.1,
-    "currentLongestDaysHeld": 1018.8
+    "currentMedianDaysHeld": 54.2,
+    "currentLongestDaysHeld": 1018.9
   },
   "bond": {
     "withBond": 108,
-    "noBond": 62,
+    "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 18223500

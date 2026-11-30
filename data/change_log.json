@@ -1,5 +1,103 @@
 [
   {
+    "id": "266293-20261130130000",
+    "nameNumber": "266293",
+    "name": "SUSHCH, LEONID PETROVICH",
+    "bookedAt": "2026-11-30T13:00:00",
+    "scheduledRelease": "2026-12-07T13:00:00",
+    "location": "MALE INMATE WORKER (E103)",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T13:00:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2025-08-06T00:00:00",
+        "incident": "25-B05578",
+        "court": "SC",
+        "courtReference": "25-1-00648-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T14:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "300138-20261130124000",
+    "nameNumber": "300138",
+    "name": "MUSTAIN, NICHOLAS ALEXANDER",
+    "bookedAt": "2026-11-30T12:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T12:10:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-11-30T12:10:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "DOC 25-1-00411-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T14:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "6375-20261130124000",
+    "nameNumber": "6375",
+    "name": "TROXCLAIR, ROBERT JOHN JR",
+    "bookedAt": "2026-11-30T12:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T09:52:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T14:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744207-20261130111000",
     "nameNumber": "744207",
     "name": "CHRISTY, JOHN MICHAEL",
@@ -251,10 +349,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T21:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-11-30T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -471,10 +569,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T04:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-11-30T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -986,10 +1084,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T00:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-11-30T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1195,10 +1293,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T10:47:58",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-11-30T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
