@@ -89,8 +89,93 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 14500,
+    "charges": [
+      {
+        "description": "THEFT 1ST PROPERTY/SERVICES DV",
+        "offenseDate": "2025-12-01T00:00:00",
+        "incident": "25-09055",
+        "court": "SC",
+        "courtReference": "25-1-00676-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2024-06-03T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0008956",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2024-06-03T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0008956",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2024-05-24T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0450063",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2024-05-24T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0450063",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2025-10-01T00:00:00",
+        "incident": "25-SP1511",
+        "court": "DC",
+        "courtReference": "5A0240305",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2025-10-01T00:00:00",
+        "incident": "25-SP1511",
+        "court": "DC",
+        "courtReference": "5A0240305",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-30T14:11:20",
     "releasedAt": null,
@@ -1113,10 +1198,22 @@
         "offenseDate": "2026-11-27T09:07:00",
         "incident": "26-14266",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00653-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-11-27T09:07:00",
+        "incident": "26-14266",
+        "court": "SC",
+        "courtReference": "26-1-00653-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1150,10 +1247,22 @@
         "offenseDate": "2026-11-27T09:07:00",
         "incident": "26-14266",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00654-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-11-27T09:07:00",
+        "incident": "26-14266",
+        "court": "SC",
+        "courtReference": "26-1-00654-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1696,7 +1805,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIMINAL IMPERSONATION 1ST-ASSUMES FALSE IDENTITY",
@@ -1704,9 +1813,9 @@
         "incident": "22-B07939",
         "court": "SC",
         "courtReference": "23-1-00014-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -2016,7 +2125,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -2024,8 +2133,8 @@
         "incident": "26-SP1849",
         "court": "TC",
         "courtReference": "6A0445782",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 3000,
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
@@ -2037,7 +2146,7 @@
         "court": "TC",
         "courtReference": "6A0445782",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
@@ -39218,7 +39327,7 @@
     "nameNumber": "124400",
     "name": "SEDANO, ESTEBAN",
     "bookedAt": "2026-08-10T14:35:00",
-    "scheduledRelease": "2026-12-08T14:35:00",
+    "scheduledRelease": "2026-12-08T12:35:00",
     "location": "P205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
