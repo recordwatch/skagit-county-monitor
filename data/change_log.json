@@ -228,10 +228,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T14:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T09:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -359,7 +359,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -367,9 +367,9 @@
         "incident": "26-M17477",
         "court": "MVMC",
         "courtReference": "6A0445088",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -22522,10 +22522,10 @@
         "agency": "SAN JUAN COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-22T21:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T09:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -38818,10 +38818,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T09:11:16",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
