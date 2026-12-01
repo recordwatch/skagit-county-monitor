@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T19:11:17",
+  "generatedAt": "2026-11-30T20:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 792,
-    "bookingsObserved": 589,
+    "bookingsTracked": 793,
+    "bookingsObserved": 590,
     "releasesObserved": 624,
-    "inCustody": 168,
-    "uniquePeople": 749
+    "inCustody": 169,
+    "uniquePeople": 750
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 8,
+      "booked": 9,
       "released": 18
     }
   ],
@@ -178,12 +178,12 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 123,
+      "count": 125,
       "pct": 5
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 119,
+      "count": 118,
       "pct": 4.8
     },
     {
@@ -198,8 +198,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 55,
-      "pct": 2.2
+      "count": 56,
+      "pct": 2.3
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 179,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 96,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 58,
-      "pct": 7.3,
+      "count": 59,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 429,
+      "count": 430,
       "pct": 17.3,
       "label": "Skagit County District Court"
     },
@@ -393,13 +393,13 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 124,
-      "pct": 15.7
+      "count": 125,
+      "pct": 15.8
     },
     {
       "name": "FELONY WARRANT ARREST",
       "count": 104,
-      "pct": 13.2
+      "pct": 13.1
     },
     {
       "name": "DUI CITATION ARREST",
@@ -414,7 +414,7 @@
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 32,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 648,
+      "count": 649,
       "pct": 94.5
     },
     {
@@ -638,15 +638,15 @@
         "count": 41
       }
     ],
-    "currentMedianDaysHeld": 54.6,
+    "currentMedianDaysHeld": 54.4,
     "currentLongestDaysHeld": 1019.1
   },
   "bond": {
-    "withBond": 112,
+    "withBond": 113,
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18358500
+    "totalBond": 18359500
   },
   "chargesPerBooking": 3.1
 }
