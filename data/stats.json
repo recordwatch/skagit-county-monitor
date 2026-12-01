@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T17:11:17",
+  "generatedAt": "2026-11-30T18:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 790,
-    "bookingsObserved": 587,
+    "bookingsTracked": 792,
+    "bookingsObserved": 589,
     "releasesObserved": 624,
-    "inCustody": 166,
-    "uniquePeople": 747
+    "inCustody": 168,
+    "uniquePeople": 749
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 6,
+      "booked": 8,
       "released": 18
     }
   ],
@@ -178,12 +178,12 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 122,
-      "pct": 4.9
+      "count": 123,
+      "pct": 5
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 118,
+      "count": 119,
       "pct": 4.8
     },
     {
@@ -254,12 +254,12 @@
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
       "count": 26,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DWLS/R 1ST DEGREE",
       "count": 26,
-      "pct": 1.1
+      "pct": 1
     }
   ],
   "topAgencies": [
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 125,
-      "pct": 15.9,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,13 +290,13 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 69,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 58,
-      "pct": 7.4,
+      "pct": 7.3,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -308,26 +308,26 @@
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 28,
-      "pct": 3.6,
+      "pct": 3.5,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
-      "name": "ISLAND COUNTY SHERIFF",
-      "count": 7,
-      "pct": 0.9,
-      "label": "ISLAND COUNTY SHERIFF"
+      "name": "SKAGIT COUNTY JAIL",
+      "count": 8,
+      "pct": 1,
+      "label": "SKAGIT COUNTY JAIL"
     },
     {
-      "name": "SKAGIT COUNTY JAIL",
-      "count": 7,
-      "pct": 0.9,
-      "label": "SKAGIT COUNTY JAIL"
+      "name": "ISLAND COUNTY SHERIFF",
+      "count": 8,
+      "pct": 1,
+      "label": "ISLAND COUNTY SHERIFF"
     }
   ],
   "courts": [
     {
       "name": "SC",
-      "count": 1219,
+      "count": 1221,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "MVMC",
       "count": 281,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 121,
+      "count": 122,
       "pct": 4.9,
       "label": "Other"
     },
@@ -384,12 +384,12 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 151,
-      "pct": 19.2
+      "pct": 19.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 103,
-      "pct": 13.1
+      "count": 104,
+      "pct": 13.2
     },
     {
       "name": "DUI CITATION ARREST",
@@ -427,14 +427,14 @@
       "pct": 3.2
     },
     {
-      "name": "DUI WARRANT ARREST",
+      "name": "OTHER COUNTY HOLDS",
       "count": 22,
       "pct": 2.8
     },
     {
-      "name": "OTHER COUNTY HOLDS",
-      "count": 21,
-      "pct": 2.7
+      "name": "DUI WARRANT ARREST",
+      "count": 22,
+      "pct": 2.8
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 14,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "M",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "N",
-      "count": 11,
-      "pct": 7.1
+      "count": 13,
+      "pct": 8.3
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.6
+      "pct": 15.4
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.5
+      "pct": 17.3
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.7
+      "pct": 11.5
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 646,
+      "count": 649,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 41
       }
     ],
-    "currentMedianDaysHeld": 55.1,
-    "currentLongestDaysHeld": 1019
+    "currentMedianDaysHeld": 54.6,
+    "currentLongestDaysHeld": 1019.1
   },
   "bond": {
-    "withBond": 110,
+    "withBond": 112,
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18331000
+    "totalBond": 18358500
   },
   "chargesPerBooking": 3.1
 }

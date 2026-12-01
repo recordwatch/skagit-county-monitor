@@ -1,5 +1,91 @@
 [
   {
+    "id": "744245-20261130151500",
+    "nameNumber": "744245",
+    "name": "LANCE, SANDIE",
+    "bookedAt": "2026-11-30T15:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T15:15:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": 7500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2024-05-18T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "25-1-00036-15",
+        "bailAmount": 7500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "TAKING VEHICLE W/O PERM 2ND-DV",
+        "offenseDate": "2024-05-18T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "25-1-00036-15",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "744246-20261130151000",
+    "nameNumber": "744246",
+    "name": "BROOKS, ERIC",
+    "bookedAt": "2026-11-30T15:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ISLAND COUNTY SHERIFF",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T15:10:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 20000,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2019-12-01T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "ISLAND CO 20-1-00112-15",
+        "bailAmount": 20000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "266293-20261130130000",
     "nameNumber": "266293",
     "name": "SUSHCH, LEONID PETROVICH",
@@ -42,7 +128,7 @@
     "name": "MUSTAIN, NICHOLAS ALEXANDER",
     "bookedAt": "2026-11-30T12:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -79,7 +165,7 @@
     "name": "TROXCLAIR, ROBERT JOHN JR",
     "bookedAt": "2026-11-30T12:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
