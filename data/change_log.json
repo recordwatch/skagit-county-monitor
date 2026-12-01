@@ -101,7 +101,7 @@
         "agency": "ISLAND COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "HOLD FOR OTHER AGNCY",
@@ -109,9 +109,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "ISLAND CO 20-1-00112-15",
-        "bailAmount": 20000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "ISLAND COUNTY SHERIFF"
       }

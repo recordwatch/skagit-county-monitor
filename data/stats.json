@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:11:18",
+  "generatedAt": "2026-12-01T06:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 793,
@@ -500,8 +500,8 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 34,
-      "pct": 2
+      "count": 35,
+      "pct": 2.1
     },
     {
       "name": "Pending Transport",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 649,
+      "count": 648,
       "pct": 94.5
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 54.8,
-    "currentLongestDaysHeld": 1019.5
+    "currentLongestDaysHeld": 1019.6
   },
   "bond": {
-    "withBond": 113,
-    "noBond": 56,
+    "withBond": 112,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18359500
+    "totalBond": 18339500
   },
   "chargesPerBooking": 3.1
 }
