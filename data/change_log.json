@@ -42,8 +42,57 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T12:11:20",
+    "releasedAt": "2026-12-01T13:11:15",
+    "releaseSource": "observed",
+    "baseline": false
+  },
+  {
+    "id": "503872-20261201110000",
+    "nameNumber": "503872",
+    "name": "OWENS-ESPINOZA, CHARLES ALFREDO",
+    "bookedAt": "2026-12-01T11:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T11:00:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 100000,
+    "charges": [
+      {
+        "description": "ROBBERY 1ST/DEADLY WEAPON",
+        "offenseDate": "2026-11-05T00:00:00",
+        "incident": "26-M13773",
+        "court": "SC",
+        "courtReference": "26-1-00618-29",
+        "bailAmount": 100000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-11-05T00:00:00",
+        "incident": "26-M13773",
+        "court": "SC",
+        "courtReference": "26-1-00618-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T13:11:15",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -91,7 +140,7 @@
     "name": "LEACH, MICCAH ISSAH",
     "bookedAt": "2026-12-01T10:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -4278,7 +4327,7 @@
         "courtReference": "4A0870347",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }

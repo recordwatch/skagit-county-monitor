@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T12:11:20",
+  "generatedAt": "2026-12-01T13:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 797,
-    "bookingsObserved": 594,
-    "releasesObserved": 633,
+    "bookingsTracked": 798,
+    "bookingsObserved": 595,
+    "releasesObserved": 634,
     "inCustody": 164,
-    "uniquePeople": 752
+    "uniquePeople": 753
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 3,
-      "released": 8
+      "booked": 4,
+      "released": 9
     }
   ],
   "topCharges": [
@@ -248,7 +248,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 30,
+      "count": 31,
       "pct": 1.2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 180,
-      "pct": 22.6,
+      "count": 181,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1225,
+      "count": 1227,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 104,
-      "pct": 13.1
+      "count": 105,
+      "pct": 13.2
     },
     {
       "name": "DUI CITATION ARREST",
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 174,
-      "pct": 10.1
+      "count": 175,
+      "pct": 10.2
     },
     {
       "name": "Declined To Prosecute",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 133,
+      "count": 132,
       "pct": 7.7
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 11,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,29 +567,29 @@
     },
     {
       "name": "N",
-      "count": 8,
-      "pct": 5.3
+      "count": 9,
+      "pct": 5.9
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.9
+      "pct": 11.8
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 636,
+      "count": 638,
       "pct": 94.2
     },
     {
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 615,
-    "observed": 18,
+    "observed": 19,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 630,
+    "releasedCount": 631,
     "medianDays": 1.6,
-    "meanDays": 34.7,
+    "meanDays": 34.6,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 228
+        "count": 229
       },
       {
         "label": "1–3 days",
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 55.8,
+    "currentMedianDaysHeld": 55.9,
     "currentLongestDaysHeld": 1019.8
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 56,
+    "withBond": 109,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17824500
+    "totalBond": 17924500
   },
   "chargesPerBooking": 3.1
 }
