@@ -1,5 +1,91 @@
 [
   {
+    "id": "741163-20261201113500",
+    "nameNumber": "741163",
+    "name": "KRANTZ, KEITH RAYMOND",
+    "bookedAt": "2026-12-01T11:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "SUPERIOR COURT SUMMONS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T11:35:00",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HARASSEMENT/THREATS TO KILL - FELONY",
+        "offenseDate": "2026-09-14T00:00:00",
+        "incident": "26-11618",
+        "court": "SC",
+        "courtReference": "26-1-00578-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Superior Court Summon Release",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "HARASSEMENT/THREATS TO KILL - FELONY",
+        "offenseDate": "2026-09-14T00:00:00",
+        "incident": "26-11618",
+        "court": "SC",
+        "courtReference": "26-1-00578-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Superior Court Summon Release",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T12:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "385036-20261201104000",
+    "nameNumber": "385036",
+    "name": "GRIFFIN, STEPHEN JAMES",
+    "bookedAt": "2026-12-01T10:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T10:00:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-01T10:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "DOC 26-1-00376-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T12:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "322858-20261201101500",
     "nameNumber": "322858",
     "name": "LEACH, MICCAH ISSAH",
@@ -49445,7 +49531,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 500000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "COMMERCIAL SEXUAL ABUSE OF A MINOR",
@@ -49453,8 +49539,8 @@
         "incident": null,
         "court": "SC",
         "courtReference": "inv",
-        "bailAmount": 500000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
@@ -49466,7 +49552,7 @@
         "court": "SC",
         "courtReference": "inv",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
@@ -49478,8 +49564,8 @@
         "court": "SC",
         "courtReference": "24-1-00837-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -49490,8 +49576,8 @@
         "court": "SC",
         "courtReference": "24-1-00837-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -49502,8 +49588,8 @@
         "court": "SC",
         "courtReference": "24-1-00837-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },

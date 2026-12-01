@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T11:11:22",
+  "generatedAt": "2026-12-01T12:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 795,
-    "bookingsObserved": 592,
+    "bookingsTracked": 797,
+    "bookingsObserved": 594,
     "releasesObserved": 633,
-    "inCustody": 162,
-    "uniquePeople": 751
+    "inCustody": 164,
+    "uniquePeople": 752
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 1,
+      "booked": 3,
       "released": 8
     }
   ],
@@ -178,13 +178,13 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 125,
-      "pct": 5
+      "count": 126,
+      "pct": 5.1
     },
     {
       "name": "DWLS/R 3RD DEGREE",
       "count": 118,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -229,7 +229,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
       "count": 36,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -266,19 +266,19 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 180,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 169,
-      "pct": 21.3,
+      "count": 170,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 125,
-      "pct": 15.8,
+      "pct": 15.7,
       "label": "WA STATE PATROL"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 31,
-      "pct": 3.9,
+      "count": 32,
+      "pct": 4,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1223,
+      "count": 1225,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "MVMC",
       "count": 282,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -351,14 +351,14 @@
     },
     {
       "name": "OTHR",
-      "count": 122,
+      "count": 123,
       "pct": 4.9,
       "label": "Other"
     },
     {
       "name": "AMC",
       "count": 108,
-      "pct": 4.4,
+      "pct": 4.3,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -384,17 +384,17 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 152,
-      "pct": 19.2
+      "pct": 19.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.3
+      "pct": 17.2
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 125,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -404,7 +404,7 @@
     {
       "name": "DUI CITATION ARREST",
       "count": 60,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -418,13 +418,13 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 30,
-      "pct": 3.8
+      "count": 31,
+      "pct": 3.9
     },
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 25,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -438,8 +438,8 @@
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
-      "count": 16,
-      "pct": 2
+      "count": 17,
+      "pct": 2.1
     },
     {
       "name": "REVOCATION OF PR",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 798,
-      "pct": 46.4
+      "pct": 46.3
     },
     {
       "name": "Sentence Complete Release",
@@ -489,19 +489,19 @@
       "pct": 6.3
     },
     {
+      "name": "Amended",
+      "count": 81,
+      "pct": 4.7
+    },
+    {
       "name": "Bail Bond Release",
       "count": 79,
       "pct": 4.6
     },
     {
-      "name": "Amended",
-      "count": 78,
-      "pct": 4.5
-    },
-    {
       "name": "Shuttle Release",
       "count": 37,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "Pending Transport",
@@ -515,8 +515,8 @@
     },
     {
       "name": "Superior Court Summon Release",
-      "count": 10,
-      "pct": 0.6
+      "count": 12,
+      "pct": 0.7
     }
   ],
   "housingUnits": [
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 641,
-      "pct": 94.3
+      "count": 636,
+      "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 56.5,
+    "currentMedianDaysHeld": 55.8,
     "currentLongestDaysHeld": 1019.8
   },
   "bond": {
-    "withBond": 109,
-    "noBond": 53,
+    "withBond": 108,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18324500
+    "totalBond": 17824500
   },
   "chargesPerBooking": 3.1
 }
