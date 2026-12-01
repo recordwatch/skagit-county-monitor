@@ -1,5 +1,66 @@
 [
   {
+    "id": "578899-20261201130500",
+    "nameNumber": "578899",
+    "name": "DORSEY, STEVEN BERT",
+    "bookedAt": "2026-12-01T13:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T14:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "683437-20261201130500",
+    "nameNumber": "683437",
+    "name": "STEVENSON, ALECIA ANN",
+    "bookedAt": "2026-12-01T13:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T13:05:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2024-03-19T00:00:00",
+        "incident": "24-M04899",
+        "court": "SC",
+        "courtReference": "24-1-00589-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T14:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "741163-20261201113500",
     "nameNumber": "741163",
     "name": "KRANTZ, KEITH RAYMOND",
@@ -103,7 +164,7 @@
     "name": "GRIFFIN, STEPHEN JAMES",
     "bookedAt": "2026-12-01T10:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -4332,10 +4393,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-21T15:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T14:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -43283,7 +43344,7 @@
     "name": "DELAFUENTE, LORENZO EZEKIEL",
     "bookedAt": "2026-06-24T19:15:00",
     "scheduledRelease": null,
-    "location": "M107",
+    "location": "K205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
