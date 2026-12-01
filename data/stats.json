@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T10:11:18",
+  "generatedAt": "2026-12-01T11:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 794,
-    "bookingsObserved": 591,
+    "bookingsTracked": 795,
+    "bookingsObserved": 592,
     "releasesObserved": 633,
-    "inCustody": 161,
+    "inCustody": 162,
     "uniquePeople": 751
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 0,
+      "booked": 1,
       "released": 8
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 154,
+      "count": 155,
       "pct": 6.2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 179,
-      "pct": 22.6,
+      "count": 180,
+      "pct": 22.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1222,
+      "count": 1223,
       "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 281,
-      "pct": 11.3,
+      "count": 282,
+      "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 151,
-      "pct": 19.1
+      "count": 152,
+      "pct": 19.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 798,
-      "pct": 46.5
+      "pct": 46.4
     },
     {
       "name": "Sentence Complete Release",
@@ -470,7 +470,7 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 142,
+      "count": 143,
       "pct": 8.3
     },
     {
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 640,
-      "pct": 94.4
+      "count": 641,
+      "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
-      "count": 32,
-      "pct": 4.7
+      "count": 33,
+      "pct": 4.9
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 56.9,
-    "currentLongestDaysHeld": 1019.7
+    "currentMedianDaysHeld": 56.5,
+    "currentLongestDaysHeld": 1019.8
   },
   "bond": {
-    "withBond": 108,
+    "withBond": 109,
     "noBond": 53,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18323500
+    "totalBond": 18324500
   },
   "chargesPerBooking": 3.1
 }

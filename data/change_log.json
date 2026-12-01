@@ -1,5 +1,42 @@
 [
   {
+    "id": "322858-20261201101500",
+    "nameNumber": "322858",
+    "name": "LEACH, MICCAH ISSAH",
+    "bookedAt": "2026-12-01T10:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T09:56:59",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-01T09:56:00",
+        "incident": "26-M17520",
+        "court": "MVMC",
+        "courtReference": "6A0423576",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T11:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "504392-20261130173000",
     "nameNumber": "504392",
     "name": "BROOKS, BRIAN ANDREW",
@@ -253,7 +290,7 @@
     "bondTotal": 10000,
     "charges": [
       {
-        "description": "THEFT 1ST PROPERTY/SERVICES DV",
+        "description": "THEFT 1ST PROPERTY/SERVICES",
         "offenseDate": "2025-12-01T00:00:00",
         "incident": "25-09055",
         "court": "SC",
@@ -1752,8 +1789,20 @@
         "offenseDate": "2026-11-25T19:20:00",
         "incident": "26-14216",
         "court": "SC",
-        "courtReference": "26-1-00652-29",
+        "courtReference": "INV",
         "bailAmount": 100000,
+        "bailType": "SCRAM With Bail",
+        "disposition": "Declined To Prosecute",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VEHICULAR HOMICIDE UNDER INFLUENCE INTOXICATING LIQUOR/DRUG",
+        "offenseDate": "2026-11-25T19:20:00",
+        "incident": "26-14216",
+        "court": "SC",
+        "courtReference": "26-1-00652-29",
+        "bailAmount": null,
         "bailType": "SCRAM With Bail",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
