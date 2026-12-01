@@ -79,10 +79,10 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T18:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T07:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -116,10 +116,48 @@
         "agency": "ISLAND COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T18:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-01T07:11:19",
+    "releaseSource": "observed",
+    "baseline": false
+  },
+  {
+    "id": "731233-20261130150000",
+    "nameNumber": "731233",
+    "name": "STEINBERGER, NATHANIEL FLOYD",
+    "bookedAt": "2026-11-30T15:00:00",
+    "scheduledRelease": null,
+    "releasedAt": "2026-11-30T15:23:33",
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "SUPERIOR COURT SUMMONS",
+    "arrests": [
+      {
+        "arrestDate": "2026-11-30T15:00:00",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-01-30T00:00:00",
+        "incident": "26-B00789",
+        "court": "SC",
+        "courtReference": "26-1-00156-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "released",
+    "firstSeen": "2026-12-01T07:11:19",
+    "releaseSource": "official",
+    "fromReleaseReport": true,
     "baseline": false
   },
   {
@@ -185,7 +223,7 @@
         "courtReference": "DOC 25-1-00411-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
@@ -510,8 +548,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-29T21:11:16",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:54:38",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -559,8 +597,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-29T21:11:16",
-    "releasedAt": "2026-11-30T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T13:25:42",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -779,8 +817,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-29T04:11:16",
-    "releasedAt": "2026-11-30T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T13:10:58",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -816,8 +854,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-29T02:11:14",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:07:57",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -865,8 +903,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-29T02:11:14",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:55:48",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -926,8 +964,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T23:11:15",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:57:18",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -975,8 +1013,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T23:11:15",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:56:27",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1024,8 +1062,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T20:11:15",
-    "releasedAt": "2026-11-30T11:11:18",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T10:47:36",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1135,8 +1173,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T15:11:15",
-    "releasedAt": "2026-11-30T09:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T08:43:09",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1294,8 +1332,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T00:11:15",
-    "releasedAt": "2026-11-30T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T13:11:16",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1343,8 +1381,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-27T19:11:20",
-    "releasedAt": "2026-11-30T16:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T15:35:25",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1392,8 +1430,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-27T19:11:20",
-    "releasedAt": "2026-11-30T17:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T15:49:56",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1527,8 +1565,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-27T10:47:58",
-    "releasedAt": "2026-11-30T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T13:26:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1601,8 +1639,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-26T23:11:14",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:56:52",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1798,8 +1836,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-26T02:11:15",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:55:17",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1818,7 +1856,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -1850,9 +1888,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "990506751",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1908,8 +1946,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-26T00:11:20",
-    "releasedAt": "2026-11-30T13:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T12:56:09",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1945,8 +1983,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-25T17:11:17",
-    "releasedAt": "2026-11-30T16:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-11-30T15:46:22",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -22479,7 +22517,7 @@
         "courtReference": "25-1-05002-28",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "SAN JUAN COUNTY SHERIFF"
       }
@@ -38751,7 +38789,7 @@
         "courtReference": "DOC 18-1-00854-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
