@@ -1679,7 +1679,7 @@
         "court": "SC",
         "courtReference": "26-1-00652-29",
         "bailAmount": 100000,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": "SCRAM With Bail",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
