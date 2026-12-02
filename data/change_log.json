@@ -152,7 +152,7 @@
     "name": "KHAN, MOHAMMED IMTIYAAZ",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -201,7 +201,7 @@
     "name": "SNOWDEN, RICHARD KEVIN",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2026-12-19T15:30:00",
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI COMMITMENT ARREST",
     "arrests": [
@@ -324,7 +324,7 @@
     "name": "PRESTON, ISAAC JORDAYNE",
     "bookedAt": "2026-12-01T12:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J204",
     "arrestingAgency": "SAN JUAN COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -6920,7 +6920,7 @@
     "nameNumber": "646199",
     "name": "DIAS, CHARLES ANTHONY",
     "bookedAt": "2026-11-17T11:55:00",
-    "scheduledRelease": "2026-12-11T13:00:00",
+    "scheduledRelease": "2026-12-08T13:00:00",
     "location": "P207",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
