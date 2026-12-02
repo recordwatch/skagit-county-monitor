@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T19:11:15",
+  "generatedAt": "2026-12-01T20:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 803,
     "bookingsObserved": 600,
-    "releasesObserved": 637,
-    "inCustody": 166,
+    "releasesObserved": 638,
+    "inCustody": 165,
     "uniquePeople": 757
   },
   "bookingsByDay": [
@@ -157,14 +157,14 @@
     {
       "date": "2026-12-01",
       "booked": 9,
-      "released": 12
+      "released": 13
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 198,
-      "pct": 7.9
+      "count": 199,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -266,12 +266,12 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 183,
-      "pct": 22.9,
+      "pct": 22.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 170,
+      "count": 171,
       "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
@@ -313,8 +313,8 @@
     },
     {
       "name": "SKAGIT COUNTY JAIL",
-      "count": 8,
-      "pct": 1,
+      "count": 9,
+      "pct": 1.1,
       "label": "SKAGIT COUNTY JAIL"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1230,
+      "count": 1232,
       "pct": 49.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 430,
+      "count": 431,
       "pct": 17.3,
       "label": "Skagit County District Court"
     },
@@ -346,7 +346,7 @@
     {
       "name": "BMC",
       "count": 228,
-      "pct": 9.2,
+      "pct": 9.1,
       "label": "Burlington Municipal Court"
     },
     {
@@ -413,8 +413,8 @@
     },
     {
       "name": "FELONY COMMITMENT ARREST",
-      "count": 32,
-      "pct": 4
+      "count": 33,
+      "pct": 4.1
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -423,8 +423,8 @@
     },
     {
       "name": "DUI COMMITMENT ARREST",
-      "count": 25,
-      "pct": 3.1
+      "count": 26,
+      "pct": 3.2
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -434,7 +434,7 @@
     {
       "name": "DUI WARRANT ARREST",
       "count": 22,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -449,7 +449,7 @@
     {
       "name": "BOND SURR/REVOC ARREST",
       "count": 2,
-      "pct": 0.3
+      "pct": 0.2
     },
     {
       "name": "PAROLE/PROB VIOLATION",
@@ -471,12 +471,12 @@
     {
       "name": "Declined To Prosecute",
       "count": 143,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "Serving Commit",
-      "count": 132,
-      "pct": 7.6
+      "count": 134,
+      "pct": 7.7
     },
     {
       "name": "Dismissed",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 9,
-      "pct": 6
+      "count": 10,
+      "pct": 6.6
     },
     {
       "name": "K",
@@ -568,22 +568,22 @@
     {
       "name": "N",
       "count": 11,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "Q",
       "count": 26,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.9
+      "pct": 11.8
     }
   ],
   "bailTypes": [
@@ -605,12 +605,12 @@
   ],
   "releaseSources": {
     "official": 615,
-    "observed": 22,
+    "observed": 23,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 634,
-    "medianDays": 1.6,
+    "releasedCount": 635,
+    "medianDays": 1.7,
     "meanDays": 34.5,
     "buckets": [
       {
@@ -631,19 +631,19 @@
       },
       {
         "label": "1–3 months",
-        "count": 74
+        "count": 75
       },
       {
         "label": "3+ months",
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 55.6,
+    "currentMedianDaysHeld": 56,
     "currentLongestDaysHeld": 1020.1
   },
   "bond": {
     "withBond": 110,
-    "noBond": 56,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17905500
