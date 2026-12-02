@@ -1,5 +1,29 @@
 [
   {
+    "id": "744309-20261201230000",
+    "nameNumber": "744309",
+    "name": "THOMAS, BONAVENTURE STANLEY",
+    "bookedAt": "2026-12-01T23:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-01T22:40:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T01:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "49676-20261201191000",
     "nameNumber": "49676",
     "name": "OLSEN, ANTHONY PAUL",
@@ -54,7 +78,7 @@
     "name": "HALL, EMILY NICOLE",
     "bookedAt": "2026-12-01T18:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J102",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -153,13 +177,13 @@
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
     "location": "N204",
-    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-01T13:30:00",
         "arrestType": "FELONY COMMITMENT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "bondTotal": null,
@@ -174,7 +198,7 @@
         "bailType": null,
         "disposition": "Serving Commit",
         "arrestType": "FELONY COMMITMENT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
+        "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
         "description": "CRIM MISTREAT 2ND",
@@ -186,7 +210,7 @@
         "bailType": null,
         "disposition": "Serving Commit",
         "arrestType": "FELONY COMMITMENT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "status": "in_custody",
