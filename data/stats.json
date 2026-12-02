@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T20:11:16",
+  "generatedAt": "2026-12-01T21:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 803,
-    "bookingsObserved": 600,
+    "bookingsTracked": 806,
+    "bookingsObserved": 603,
     "releasesObserved": 638,
-    "inCustody": 165,
-    "uniquePeople": 757
+    "inCustody": 168,
+    "uniquePeople": 760
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 9,
+      "booked": 12,
       "released": 13
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 199,
+      "count": 200,
       "pct": 8
     },
     {
@@ -173,18 +173,18 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 136,
+      "count": 137,
       "pct": 5.5
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 127,
+      "count": 128,
       "pct": 5.1
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 118,
-      "pct": 4.7
+      "count": 119,
+      "pct": 4.8
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -198,8 +198,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 56,
-      "pct": 2.2
+      "count": 57,
+      "pct": 2.3
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 125,
-      "pct": 15.6,
+      "pct": 15.5,
       "label": "WA STATE PATROL"
     },
     {
@@ -295,14 +295,14 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 59,
-      "pct": 7.4,
+      "count": 60,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 32,
-      "pct": 4,
+      "count": 33,
+      "pct": 4.1,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "SKAGIT COUNTY JAIL",
-      "count": 9,
-      "pct": 1.1,
+      "count": 10,
+      "pct": 1.2,
       "label": "SKAGIT COUNTY JAIL"
     },
     {
@@ -328,30 +328,30 @@
     {
       "name": "SC",
       "count": 1232,
-      "pct": 49.4,
+      "pct": 49.3,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 431,
+      "count": 433,
       "pct": 17.3,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 282,
-      "pct": 11.3,
+      "count": 284,
+      "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 228,
-      "pct": 9.1,
+      "count": 229,
+      "pct": 9.2,
       "label": "Burlington Municipal Court"
     },
     {
       "name": "OTHR",
-      "count": 124,
+      "count": 125,
       "pct": 5,
       "label": "Other"
     },
@@ -384,32 +384,32 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 152,
-      "pct": 19
+      "pct": 18.9
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 125,
-      "pct": 15.6
+      "count": 126,
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
       "count": 107,
-      "pct": 13.4
+      "pct": 13.3
+    },
+    {
+      "name": "MISDEMEANOR COMMITMENT ARREST",
+      "count": 60,
+      "pct": 7.5
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 60,
       "pct": 7.5
-    },
-    {
-      "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 59,
-      "pct": 7.4
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -418,8 +418,8 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 31,
-      "pct": 3.9
+      "count": 32,
+      "pct": 4
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 808,
-      "pct": 46.6
+      "pct": 46.5
     },
     {
       "name": "Sentence Complete Release",
@@ -475,13 +475,13 @@
     },
     {
       "name": "Serving Commit",
-      "count": 134,
-      "pct": 7.7
+      "count": 136,
+      "pct": 7.8
     },
     {
       "name": "Dismissed",
       "count": 112,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "Dept Of Corrections Release",
@@ -496,7 +496,7 @@
     {
       "name": "Bail Bond Release",
       "count": 79,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "Shuttle Release",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 632,
-      "pct": 94.2
+      "count": 633,
+      "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
@@ -599,8 +599,8 @@
     },
     {
       "name": "Cash Only",
-      "count": 6,
-      "pct": 0.9
+      "count": 4,
+      "pct": 0.6
     }
   ],
   "releaseSources": {
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 56,
-    "currentLongestDaysHeld": 1020.1
+    "currentMedianDaysHeld": 55.4,
+    "currentLongestDaysHeld": 1020.2
   },
   "bond": {
     "withBond": 110,
-    "noBond": 55,
+    "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17905500
+    "totalBond": 17907500
   },
   "chargesPerBooking": 3.1
 }
