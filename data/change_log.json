@@ -49,6 +49,43 @@
     "baseline": false
   },
   {
+    "id": "703226-20261202082000",
+    "nameNumber": "703226",
+    "name": "BURDEN, SHAWN ANTON",
+    "bookedAt": "2026-12-02T08:20:00",
+    "scheduledRelease": "2026-12-03T08:20:00",
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T08:20:00",
+        "arrestType": "DUI COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2024-05-24T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0609089",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "DUI COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T11:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "736981-20261202061000",
     "nameNumber": "736981",
     "name": "MOORS, MARY A",
@@ -113,7 +150,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION-DV",
@@ -123,7 +160,7 @@
         "courtReference": "6A0418431",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dismissed",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -133,9 +170,9 @@
         "incident": "26-05854",
         "court": "DC",
         "courtReference": "6A0297408",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -177,10 +214,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T01:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T11:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -248,7 +285,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 7000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -268,9 +305,9 @@
         "incident": "26-M05112",
         "court": "MVMC",
         "courtReference": "6A0262542",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
       },
@@ -281,8 +318,8 @@
         "court": "MVMC",
         "courtReference": "6A0262542",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
@@ -690,7 +727,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -698,9 +735,9 @@
         "incident": "26-M17520",
         "court": "MVMC",
         "courtReference": "6A0423576",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
