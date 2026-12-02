@@ -1,5 +1,78 @@
 [
   {
+    "id": "501766-20261202135500",
+    "nameNumber": "501766",
+    "name": "SPOELSTRA, KADEN NICOLIS",
+    "bookedAt": "2026-12-02T13:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T14:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "628842-20261202120000",
+    "nameNumber": "628842",
+    "name": "WYNN, BRANDON MAKEL",
+    "bookedAt": "2026-12-02T12:00:00",
+    "scheduledRelease": "2026-12-09T12:00:00",
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T12:00:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "POSS DEPICTION MINOR SEX COND 1ST",
+        "offenseDate": "2024-08-01T00:00:00",
+        "incident": "24-B08951",
+        "court": "SC",
+        "courtReference": "25-8-00040-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSS DEPICTION MINOR SEX COND 1ST",
+        "offenseDate": "2024-08-01T00:00:00",
+        "incident": "24-B08951",
+        "court": "SC",
+        "courtReference": "25-8-00040-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T14:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744329-20261202082000",
     "nameNumber": "744329",
     "name": "AMAYA, EDGARDO MEVINA",
@@ -54,7 +127,7 @@
     "name": "BURDEN, SHAWN ANTON",
     "bookedAt": "2026-12-02T08:20:00",
     "scheduledRelease": "2026-12-03T08:20:00",
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI COMMITMENT ARREST",
     "arrests": [
@@ -422,7 +495,7 @@
     "name": "SNOWDEN, RICHARD KEVIN",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2026-12-19T15:30:00",
-    "location": "N204",
+    "location": "P207",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI COMMITMENT ARREST",
     "arrests": [
@@ -631,7 +704,7 @@
     "name": "OWENS-ESPINOZA, CHARLES ALFREDO",
     "bookedAt": "2026-12-01T11:00:00",
     "scheduledRelease": null,
-    "location": "N205",
+    "location": "P202",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -45311,7 +45384,7 @@
     "nameNumber": "511480",
     "name": "MACLOVIO, LETICIA CAMACHO",
     "bookedAt": "2026-05-20T13:30:00",
-    "scheduledRelease": "2027-02-28T02:30:00",
+    "scheduledRelease": "2027-02-27T16:30:00",
     "location": "FEMALE WORK POD (E104)",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
