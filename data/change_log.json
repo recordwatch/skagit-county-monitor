@@ -15,7 +15,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -25,6 +25,18 @@
         "courtReference": "6A0418431",
         "bailAmount": null,
         "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-05-22T00:00:00",
+        "incident": "26-05854",
+        "court": "DC",
+        "courtReference": "6A0297408",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -79,7 +91,7 @@
     "name": "OLSEN, ANTHONY PAUL",
     "bookedAt": "2026-12-01T19:10:00",
     "scheduledRelease": "2026-12-21T19:10:00",
-    "location": null,
+    "location": "J203",
     "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
