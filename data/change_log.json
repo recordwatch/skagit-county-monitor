@@ -17,8 +17,82 @@
     ],
     "bondTotal": null,
     "charges": [],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T14:11:21",
+    "releasedAt": "2026-12-02T15:11:17",
+    "releaseSource": "observed",
+    "baseline": false
+  },
+  {
+    "id": "311486-20261202133000",
+    "nameNumber": "311486",
+    "name": "LAPALM, LEE ALPHONSE",
+    "bookedAt": "2026-12-02T13:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T13:00:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-02T13:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "DOC 06-1-00717-9",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T15:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "542939-20261202132000",
+    "nameNumber": "542939",
+    "name": "SHAW, DALE ROBERT",
+    "bookedAt": "2026-12-02T13:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T13:20:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2024-05-23T00:00:00",
+        "incident": "24-M09056",
+        "court": "SC",
+        "courtReference": "24-1-00397-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T15:11:17",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -542,7 +616,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "FORGERY",
@@ -550,9 +624,9 @@
         "incident": "23-M15738",
         "court": "SC",
         "courtReference": "23-1-00726-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -563,8 +637,8 @@
         "court": "SC",
         "courtReference": "23-1-00726-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -34274,7 +34348,7 @@
     "name": "WEST, JASON KYLE",
     "bookedAt": "2026-09-27T14:12:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "K210",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [

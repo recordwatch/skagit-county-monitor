@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T14:11:21",
+  "generatedAt": "2026-12-02T15:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 813,
-    "bookingsObserved": 610,
-    "releasesObserved": 645,
-    "inCustody": 168,
-    "uniquePeople": 767
+    "bookingsTracked": 815,
+    "bookingsObserved": 612,
+    "releasesObserved": 646,
+    "inCustody": 169,
+    "uniquePeople": 769
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 6,
-      "released": 7
+      "booked": 8,
+      "released": 8
     }
   ],
   "topCharges": [
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 128,
+      "count": 129,
       "pct": 5.1
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
-      "count": 29,
+      "count": 30,
       "pct": 1.2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 184,
-      "pct": 22.7,
+      "count": 185,
+      "pct": 22.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -301,14 +301,14 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 33,
-      "pct": 4.1,
+      "count": 34,
+      "pct": 4.2,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 28,
-      "pct": 3.5,
+      "pct": 3.4,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1236,
+      "count": 1237,
       "pct": 49.2,
       "label": "Skagit County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "MVMC",
       "count": 285,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 125,
+      "count": 126,
       "pct": 5,
       "label": "Other"
     },
@@ -394,12 +394,12 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 126,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 107,
-      "pct": 13.2
+      "count": 108,
+      "pct": 13.3
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -418,8 +418,8 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 32,
-      "pct": 4
+      "count": 33,
+      "pct": 4.1
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 813,
+      "count": 815,
       "pct": 46.6
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -547,8 +547,8 @@
     },
     {
       "name": "K",
-      "count": 16,
-      "pct": 10.3
+      "count": 17,
+      "pct": 10.8
     },
     {
       "name": "M",
@@ -563,7 +563,7 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "N",
@@ -573,23 +573,23 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "Q",
       "count": 26,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 10.9
+      "pct": 10.8
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 634,
+      "count": 633,
       "pct": 94.5
     },
     {
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 628,
-    "observed": 17,
+    "observed": 18,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 642,
+    "releasedCount": 643,
     "medianDays": 1.6,
     "meanDays": 34.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 233
+        "count": 234
       },
       {
         "label": "1–3 days",
@@ -638,12 +638,12 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 56.1,
+    "currentMedianDaysHeld": 56.2,
     "currentLongestDaysHeld": 1020.9
   },
   "bond": {
     "withBond": 109,
-    "noBond": 59,
+    "noBond": 60,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17888500
