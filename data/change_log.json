@@ -1,5 +1,54 @@
 [
   {
+    "id": "744329-20261202082000",
+    "nameNumber": "744329",
+    "name": "AMAYA, EDGARDO MEVINA",
+    "bookedAt": "2026-12-02T08:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T04:20:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-02T04:20:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01008983",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "POSS DRUG PARAPHEN",
+        "offenseDate": "2026-12-02T04:20:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01008983",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "736981-20261202061000",
     "nameNumber": "736981",
     "name": "MOORS, MARY A",
@@ -108,12 +157,12 @@
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": "2026-12-01T22:40:00",
+        "arrestDate": "2026-12-01T22:47:00",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DWLS/R 2ND DEGREE",
@@ -121,9 +170,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00950383",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -140,7 +189,7 @@
     "name": "OLSEN, ANTHONY PAUL",
     "bookedAt": "2026-12-01T19:10:00",
     "scheduledRelease": "2026-12-21T19:10:00",
-    "location": "J203",
+    "location": "M103",
     "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -275,10 +324,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T21:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T10:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -287,7 +336,7 @@
     "name": "KHAN, MOHAMMED IMTIYAAZ",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
-    "location": "N204",
+    "location": "K206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -619,10 +668,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T12:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T10:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
