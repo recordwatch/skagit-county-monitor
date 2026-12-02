@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:11:19",
+  "generatedAt": "2026-12-02T09:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 809,
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 89,
+      "count": 90,
       "pct": 3.6
     },
     {
@@ -228,8 +228,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 36,
-      "pct": 1.4
+      "count": 37,
+      "pct": 1.5
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -242,14 +242,14 @@
       "pct": 1.3
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "BURGLARY 2ND DEGREE",
       "count": 32,
       "pct": 1.3
     },
     {
-      "name": "BURGLARY 2ND DEGREE",
-      "count": 32,
-      "pct": 1.3
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 31,
+      "pct": 1.2
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 175,
-      "pct": 10.1
+      "count": 177,
+      "pct": 10.2
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 136,
-      "pct": 7.8
+      "count": 134,
+      "pct": 7.7
     },
     {
       "name": "Dismissed",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 15,
-      "pct": 9.4
+      "count": 16,
+      "pct": 10
     },
     {
       "name": "K",
@@ -568,17 +568,17 @@
     {
       "name": "N",
       "count": 13,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "Q",
       "count": 26,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "R",
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 51,
-    "currentLongestDaysHeld": 1020.6
+    "currentLongestDaysHeld": 1020.7
   },
   "bond": {
     "withBond": 112,
