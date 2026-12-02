@@ -64,7 +64,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": 7000,
     "charges": [
       {
         "description": "DUI",
@@ -84,8 +84,20 @@
         "incident": "26-M05112",
         "court": "MVMC",
         "courtReference": "6A0262542",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "offenseDate": "2026-04-14T00:00:00",
+        "incident": "26-M05112",
+        "court": "MVMC",
+        "courtReference": "6A0262542",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
