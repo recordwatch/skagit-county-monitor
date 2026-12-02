@@ -1,5 +1,54 @@
 [
   {
+    "id": "736981-20261202061000",
+    "nameNumber": "736981",
+    "name": "MOORS, MARY A",
+    "bookedAt": "2026-12-02T06:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T03:40:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2026-12-02T03:40:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "INV 26-026210",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "POSS DRUG PARAPHEN",
+        "offenseDate": "2026-12-02T03:40:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "INV 26-026210",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T07:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "662910-20261202004000",
     "nameNumber": "662910",
     "name": "VASQUEZ, CELESTE SILVIA",

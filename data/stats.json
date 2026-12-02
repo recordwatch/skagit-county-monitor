@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T06:11:18",
+  "generatedAt": "2026-12-02T07:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 808,
-    "bookingsObserved": 605,
+    "bookingsTracked": 809,
+    "bookingsObserved": 606,
     "releasesObserved": 638,
-    "inCustody": 170,
-    "uniquePeople": 762
+    "inCustody": 171,
+    "uniquePeople": 763
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -184,7 +184,7 @@
     {
       "name": "DWLS/R 3RD DEGREE",
       "count": 119,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -218,7 +218,7 @@
     },
     {
       "name": "ATTEMPT TO ELUDE",
-      "count": 39,
+      "count": 40,
       "pct": 1.6
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 126,
-      "pct": 15.6,
+      "count": 127,
+      "pct": 15.7,
       "label": "WA STATE PATROL"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1232,
+      "count": 1234,
       "pct": 49.2,
       "label": "Skagit County Superior Court"
     },
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 137,
-      "pct": 17
+      "count": 138,
+      "pct": 17.1
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -638,12 +638,12 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 53.4,
+    "currentMedianDaysHeld": 50.9,
     "currentLongestDaysHeld": 1020.6
   },
   "bond": {
     "withBond": 112,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17913000
