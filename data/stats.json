@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T15:11:18",
+  "generatedAt": "2026-12-01T16:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 800,
-    "bookingsObserved": 597,
+    "bookingsTracked": 801,
+    "bookingsObserved": 598,
     "releasesObserved": 635,
-    "inCustody": 165,
-    "uniquePeople": 754
+    "inCustody": 166,
+    "uniquePeople": 755
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 6,
+      "booked": 7,
       "released": 10
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 198,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 126,
+      "count": 127,
       "pct": 5.1
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "WA STATE PATROL",
       "count": 125,
-      "pct": 15.7,
+      "pct": 15.6,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 97,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "OTHR",
-      "count": 123,
-      "pct": 4.9,
+      "count": 124,
+      "pct": 5,
       "label": "Other"
     },
     {
@@ -389,12 +389,12 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 137,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 125,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -428,8 +428,8 @@
     },
     {
       "name": "OTHER COUNTY HOLDS",
-      "count": 22,
-      "pct": 2.8
+      "count": 23,
+      "pct": 2.9
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 798,
-      "pct": 46.3
+      "count": 802,
+      "pct": 46.4
     },
     {
       "name": "Sentence Complete Release",
       "count": 175,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "Declined To Prosecute",
@@ -476,7 +476,7 @@
     {
       "name": "Serving Commit",
       "count": 132,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "Dismissed",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,64 +533,64 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.2
+      "pct": 11
     },
     {
       "name": "FEMALE WORK POD (E104)",
       "count": 1,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "J",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 9.9
+      "pct": 9.7
     },
     {
       "name": "M",
       "count": 8,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 3,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "N",
-      "count": 10,
-      "pct": 6.6
+      "count": 12,
+      "pct": 7.8
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.8
+      "pct": 15.6
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.8
+      "pct": 17.5
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.8
+      "pct": 11.7
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 641,
-      "pct": 94.3
+      "count": 638,
+      "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 55.8,
-    "currentLongestDaysHeld": 1019.9
+    "currentMedianDaysHeld": 55.5,
+    "currentLongestDaysHeld": 1020
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 54,
+    "withBond": 110,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17939500
+    "totalBond": 17909500
   },
   "chargesPerBooking": 3.1
 }
