@@ -1,5 +1,29 @@
 [
   {
+    "id": "577950-20261203113000",
+    "nameNumber": "577950",
+    "name": "NICKERSON, TYLER EVAN",
+    "bookedAt": "2026-12-03T11:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T12:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "608693-20261203013000",
     "nameNumber": "608693",
     "name": "ROSS, RAYMOND WILLIAM",
@@ -159,7 +183,7 @@
         "courtReference": "T00901598",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -502,7 +526,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "NVOL WITHOUT ID (CRIMINAL)",
@@ -510,45 +534,45 @@
         "incident": "26-B04111",
         "court": "BMC",
         "courtReference": "6A0325414",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
-        "offenseDate": "2026-06-06T00:00:00",
-        "incident": "26-B04111",
-        "court": "BMC",
-        "courtReference": "6A0325415",
-        "bailAmount": 4000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
-      },
-      {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-06-06T00:00:00",
         "incident": "26-B04111",
         "court": "BMC",
         "courtReference": "6A0325415",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-06-06T00:00:00",
         "incident": "26-B04111",
         "court": "BMC",
         "courtReference": "6A0325415",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-06-06T00:00:00",
+        "incident": "26-B04111",
+        "court": "BMC",
+        "courtReference": "6A0325415",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -560,19 +584,19 @@
         "courtReference": "6A0310229",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-07-19T00:00:00",
         "incident": "26-M10753",
         "court": "MVMC",
         "courtReference": "6A0368145",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -599,7 +623,7 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "bondTotal": 20500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -607,9 +631,9 @@
         "incident": "21-15315",
         "court": "DC",
         "courtReference": "1A0196461",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -620,8 +644,8 @@
         "court": "DC",
         "courtReference": "1A0196461",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -631,9 +655,9 @@
         "incident": "21-16198",
         "court": "DC",
         "courtReference": "C00067364",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -643,9 +667,9 @@
         "incident": "19-W07083",
         "court": "SWMC",
         "courtReference": "SC0072213",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       }
@@ -719,7 +743,7 @@
         "courtReference": "6A0423914",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }

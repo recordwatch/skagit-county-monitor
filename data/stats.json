@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T11:11:17",
+  "generatedAt": "2026-12-03T12:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 831,
-    "bookingsObserved": 628,
+    "bookingsTracked": 832,
+    "bookingsObserved": 629,
     "releasesObserved": 655,
-    "inCustody": 176,
+    "inCustody": 177,
     "uniquePeople": 780
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 3,
+      "booked": 4,
       "released": 5
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 156,
-      "pct": 6.1
+      "count": 160,
+      "pct": 6.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -460,18 +460,18 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 825,
-      "pct": 46.7
+      "count": 837,
+      "pct": 47
     },
     {
       "name": "Sentence Complete Release",
       "count": 180,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "Declined To Prosecute",
       "count": 143,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "Serving Commit",
@@ -481,12 +481,12 @@
     {
       "name": "Dept Of Corrections Release",
       "count": 118,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "Dismissed",
       "count": 113,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "Amended",
@@ -496,7 +496,7 @@
     {
       "name": "Bail Bond Release",
       "count": 79,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "Shuttle Release",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 656,
+      "count": 647,
       "pct": 94.5
     },
     {
@@ -638,15 +638,15 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 50.5,
+    "currentMedianDaysHeld": 49.2,
     "currentLongestDaysHeld": 1021.8
   },
   "bond": {
-    "withBond": 114,
-    "noBond": 62,
+    "withBond": 112,
+    "noBond": 65,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17926000
+    "totalBond": 17900000
   },
   "chargesPerBooking": 3.1
 }
