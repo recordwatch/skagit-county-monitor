@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T14:11:17",
+  "generatedAt": "2026-12-03T15:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 834,
-    "bookingsObserved": 631,
-    "releasesObserved": 664,
-    "inCustody": 170,
-    "uniquePeople": 782
+    "bookingsTracked": 836,
+    "bookingsObserved": 633,
+    "releasesObserved": 665,
+    "inCustody": 171,
+    "uniquePeople": 783
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 6,
-      "released": 14
+      "booked": 8,
+      "released": 15
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 204,
+      "count": 205,
       "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 160,
-      "pct": 6.2
+      "count": 161,
+      "pct": 6.3
     },
     {
       "name": "THEFT 3RD DEG",
@@ -198,8 +198,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 57,
-      "pct": 2.2
+      "count": 58,
+      "pct": 2.3
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -218,7 +218,7 @@
     },
     {
       "name": "ATTEMPT TO ELUDE",
-      "count": 40,
+      "count": 41,
       "pct": 1.6
     },
     {
@@ -238,8 +238,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 34,
-      "pct": 1.3
+      "count": 35,
+      "pct": 1.4
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 186,
-      "pct": 22.4,
+      "count": 188,
+      "pct": 22.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 131,
-      "pct": 15.8,
+      "count": 132,
+      "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,13 +290,13 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 71,
-      "pct": 8.6,
+      "pct": 8.5,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 61,
-      "pct": 7.4,
+      "pct": 7.3,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1242,
-      "pct": 48.4,
+      "count": 1249,
+      "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 457,
+      "count": 458,
       "pct": 17.8,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 288,
-      "pct": 11.2,
+      "count": 290,
+      "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,23 +383,23 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 161,
-      "pct": 19.4
+      "count": 162,
+      "pct": 19.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 139,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 130,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 108,
-      "pct": 13
+      "count": 109,
+      "pct": 13.1
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -424,7 +424,7 @@
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 27,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -433,13 +433,13 @@
     },
     {
       "name": "DUI WARRANT ARREST",
-      "count": 22,
-      "pct": 2.7
+      "count": 23,
+      "pct": 2.8
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
       "count": 17,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "REVOCATION OF PR",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 648,
+      "count": 658,
       "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "Cash Only",
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 639,
-    "observed": 25,
+    "observed": 26,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 661,
+    "releasedCount": 662,
     "medianDays": 1.6,
     "meanDays": 33.6,
     "buckets": [
@@ -619,7 +619,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 176
+        "count": 177
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 52,
+    "currentMedianDaysHeld": 52.1,
     "currentLongestDaysHeld": 1021.9
   },
   "bond": {
-    "withBond": 113,
-    "noBond": 57,
-    "medianBond": 50000,
+    "withBond": 116,
+    "noBond": 55,
+    "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17901000
+    "totalBond": 17952000
   },
   "chargesPerBooking": 3.1
 }
