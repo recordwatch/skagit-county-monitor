@@ -687,10 +687,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T17:11:23",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -932,10 +932,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T15:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1201,10 +1201,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T11:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
