@@ -24,6 +24,30 @@
     "baseline": false
   },
   {
+    "id": "92122-20261202160000",
+    "nameNumber": "92122",
+    "name": "ASHE, FELICIA SUE",
+    "bookedAt": "2026-12-02T16:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T18:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "445747-20261202153000",
     "nameNumber": "445747",
     "name": "SMITH, VADEN A",
