@@ -773,7 +773,7 @@
     "name": "JOHAN, CHRISTOPHER M",
     "bookedAt": "2026-12-02T14:05:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": null,
     "arrestingAgency": "ISLAND COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -783,7 +783,7 @@
         "agency": "ISLAND COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "HOLD FOR OTHER AGNCY",
@@ -791,9 +791,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "ISLAND C22-00087",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "ISLAND COUNTY SHERIFF"
       }
@@ -897,8 +897,8 @@
     "charges": [],
     "status": "released",
     "firstSeen": "2026-12-02T14:11:21",
-    "releasedAt": "2026-12-02T15:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T14:22:48",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1301,8 +1301,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-02T02:11:15",
-    "releasedAt": "2026-12-02T12:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T11:44:19",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1338,8 +1338,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-02T01:11:20",
-    "releasedAt": "2026-12-02T11:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T10:10:06",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1485,8 +1485,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-01T21:11:17",
-    "releasedAt": "2026-12-02T10:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T09:28:33",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1620,8 +1620,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-01T14:11:17",
-    "releasedAt": "2026-12-02T16:11:18",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T15:27:32",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1657,8 +1657,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-01T14:11:17",
-    "releasedAt": "2026-12-02T16:54:13",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T16:16:38",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1829,8 +1829,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-01T12:11:20",
-    "releasedAt": "2026-12-02T10:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T09:27:02",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1866,8 +1866,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-01T11:11:22",
-    "releasedAt": "2026-12-02T12:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T11:57:16",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -4198,8 +4198,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-24T23:11:17",
-    "releasedAt": "2026-12-02T12:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T11:33:33",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -12394,8 +12394,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-12T10:11:15",
-    "releasedAt": "2026-12-02T13:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T12:48:26",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -16383,8 +16383,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-06T10:11:14",
-    "releasedAt": "2026-12-02T16:11:18",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-02T15:36:12",
+    "releaseSource": "official",
     "baseline": false
   },
   {
