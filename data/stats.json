@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:11:20",
+  "generatedAt": "2026-12-03T08:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 831,
@@ -461,11 +461,11 @@
     {
       "name": "Own Recognizance Release",
       "count": 816,
-      "pct": 46.5
+      "pct": 46.4
     },
     {
       "name": "Sentence Complete Release",
-      "count": 179,
+      "count": 180,
       "pct": 10.2
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 141,
+      "count": 140,
       "pct": 8
     },
     {
@@ -485,8 +485,8 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 108,
-      "pct": 6.2
+      "count": 110,
+      "pct": 6.3
     },
     {
       "name": "Amended",

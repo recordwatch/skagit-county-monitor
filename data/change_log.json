@@ -659,7 +659,7 @@
   {
     "id": "744374-20261202163500",
     "nameNumber": "744374",
-    "name": "SERNA, JUAN",
+    "name": "SERNA, JUAN UBALDO",
     "bookedAt": "2026-12-02T16:35:00",
     "scheduledRelease": null,
     "location": "N202",
@@ -676,13 +676,13 @@
     "charges": [
       {
         "description": "HOLD FOR OTHER AGNCY",
-        "offenseDate": "2026-12-02T16:00:00",
+        "offenseDate": null,
         "incident": null,
         "court": "OTHR",
         "courtReference": "DOC 24-1-00840-37",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
@@ -921,13 +921,13 @@
     "charges": [
       {
         "description": "HOLD FOR OTHER AGNCY",
-        "offenseDate": "2026-12-02T13:00:00",
+        "offenseDate": null,
         "incident": null,
         "court": "OTHR",
         "courtReference": "DOC 06-1-00717-9",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
@@ -1196,7 +1196,7 @@
         "courtReference": "PA0609089",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "DUI COMMITMENT ARREST",
         "agency": "WA STATE PATROL"
       }
