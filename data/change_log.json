@@ -223,19 +223,92 @@
     "nameNumber": "61985",
     "name": "VIRDEN, JAMES JAY",
     "bookedAt": "2026-12-02T18:00:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2027-09-08T18:00:00",
     "location": "J111",
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-02T18:00:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DWLS/R 1ST DEGREE",
+        "offenseDate": "2025-04-04T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "5A0393345",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "DWLS/R 1ST DEGREE",
+        "offenseDate": "2025-11-10T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "5A913129",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "DWLS/R 1ST DEGREE",
+        "offenseDate": "2025-11-10T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "5A913129",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2025-11-10T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "5A913129",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "IGNITION INTERLOCK DR LIC VIOL",
+        "offenseDate": "2025-11-10T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "5A182235",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "HIT AND RUN",
+        "offenseDate": "2025-11-10T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "5A185624",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T21:11:15",
     "releasedAt": null,
@@ -382,7 +455,7 @@
     "name": "ASHE, FELICIA SUE",
     "bookedAt": "2026-12-02T16:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R204",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
