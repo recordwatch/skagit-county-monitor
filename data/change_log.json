@@ -1,8 +1,105 @@
 [
   {
+    "id": "608693-20261203013000",
+    "nameNumber": "608693",
+    "name": "ROSS, RAYMOND WILLIAM",
+    "bookedAt": "2026-12-03T01:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T03:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "430798-20261203010500",
+    "nameNumber": "430798",
+    "name": "ROOSE, TYSON EARL",
+    "bookedAt": "2026-12-03T01:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T00:22:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 3500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-03T01:47:00",
+        "incident": "26-W05754",
+        "court": "SWMC",
+        "courtReference": "6A0448840",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2026-12-03T01:47:00",
+        "incident": "26-W05754",
+        "court": "SWMC",
+        "courtReference": "6A0448840",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-23T00:00:00",
+        "incident": "26-B08440",
+        "court": "BMC",
+        "courtReference": "6A0437747",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2026-11-23T00:00:00",
+        "incident": "26-B08440",
+        "court": "BMC",
+        "courtReference": "6A0437747",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T03:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "521196-20261203004000",
     "nameNumber": "521196",
-    "name": "GUERRERO-TINOCO, BRITTANY",
+    "name": "GUERRERO-TINOCO, BRITANNY",
     "bookedAt": "2026-12-03T00:40:00",
     "scheduledRelease": null,
     "location": null,
@@ -103,10 +200,10 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T23:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T03:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -445,6 +542,79 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T19:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "537161-20261202164000",
+    "nameNumber": "537161",
+    "name": "HINTON, REUBEN KENDALL",
+    "bookedAt": "2026-12-02T16:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T21:40:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": 20500,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2021-10-24T00:00:00",
+        "incident": "21-15315",
+        "court": "DC",
+        "courtReference": "1A0196461",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2021-10-24T00:00:00",
+        "incident": "21-15315",
+        "court": "DC",
+        "courtReference": "1A0196461",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "NO CONTACT/PROTECT ORDR VIOL",
+        "offenseDate": "2021-11-11T00:00:00",
+        "incident": "21-16198",
+        "court": "DC",
+        "courtReference": "C00067364",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "THEFT THIRD",
+        "offenseDate": "2019-12-18T00:00:00",
+        "incident": "19-W07083",
+        "court": "SWMC",
+        "courtReference": "SC0072213",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T03:11:16",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
