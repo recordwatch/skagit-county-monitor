@@ -3091,7 +3091,7 @@
     "name": "RUDDELL, SKYE RAELYNN",
     "bookedAt": "2026-11-28T02:30:00",
     "scheduledRelease": null,
-    "location": "J205",
+    "location": "J209",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -15521,7 +15521,7 @@
         "courtReference": "DOC 22-1-00258-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -36710,7 +36710,7 @@
         "courtReference": "26-1-00533-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -36734,7 +36734,7 @@
         "courtReference": "26-1-00533-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -36782,7 +36782,7 @@
         "courtReference": "26-1-00533-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -41560,7 +41560,7 @@
         "courtReference": "26-1-00442-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -41620,7 +41620,7 @@
         "courtReference": "25-1-00350-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -41632,7 +41632,7 @@
         "courtReference": "25-1-00350-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -41644,7 +41644,7 @@
         "courtReference": "25-1-00350-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
