@@ -1,5 +1,29 @@
 [
   {
+    "id": "344888-20261202173000",
+    "nameNumber": "344888",
+    "name": "BALDWIN, GEORGE ANTHONY JR",
+    "bookedAt": "2026-12-02T17:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T19:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744374-20261202163500",
     "nameNumber": "744374",
     "name": "SERNA, JUAN",
@@ -54,17 +78,30 @@
     "bookedAt": "2026-12-02T15:30:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-02T13:42:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "TRIBAL CODE VIOLATION",
+        "offenseDate": "2026-12-02T18:30:58",
+        "incident": "26-SP1884",
+        "court": "TC",
+        "courtReference": "SWI-AW-12/26-2364",
+        "bailAmount": 5000,
+        "bailType": "Cash Only",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T16:54:13",
     "releasedAt": null,
@@ -114,7 +151,7 @@
     "name": "LUCERO-PEREZ, ANDRES L",
     "bookedAt": "2026-12-02T14:05:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "M107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -348,6 +385,30 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T16:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "61985-20261202130000",
+    "nameNumber": "61985",
+    "name": "VIRDEN, JAMES JAY",
+    "bookedAt": "2026-12-02T13:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T19:11:14",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -36276,7 +36337,7 @@
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
       {
-        "arrestDate": "2026-09-18T20:16:47",
+        "arrestDate": "2026-09-18T15:39:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -36289,14 +36350,26 @@
     "bondTotal": 5000,
     "charges": [
       {
-        "description": "ASSAULT 3RD LAW ENFORCEMENT",
+        "description": "ASSAULT 3RD",
         "offenseDate": "2026-09-18T15:39:00",
         "incident": "26-M14114",
         "court": "SC",
-        "courtReference": "26-1-00532-29",
+        "courtReference": "INV",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-09-18T15:39:00",
+        "incident": "26-M14114",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -36305,6 +36378,18 @@
         "offenseDate": "2026-09-18T15:39:00",
         "incident": "26-M14114",
         "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-10-12T09:30:00",
+        "incident": "26-12493",
+        "court": "SC",
         "courtReference": "26-1-00532-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
@@ -36313,19 +36398,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 3RD LAW ENFORCEMENT",
-        "offenseDate": "2026-10-12T09:30:00",
-        "incident": "26-12493",
-        "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": "Declined To Prosecute",
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SKAGIT COUNTY SHERIFF"
-      },
-      {
-        "description": "ASSAULT 3RD LAW ENFORCEMENT",
+        "description": "ASSAULT 3RD",
         "offenseDate": "2026-10-12T09:30:00",
         "incident": "26-12493",
         "court": "SC",
@@ -36337,10 +36410,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": "2026-12-02T16:11:18",
-    "releaseSource": "observed",
+    "releasedAt": null,
+    "releaseSource": null,
     "baseline": true
   },
   {
