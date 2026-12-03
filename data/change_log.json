@@ -1,5 +1,29 @@
 [
   {
+    "id": "744374-20261202163500",
+    "nameNumber": "744374",
+    "name": "SERNA, JUAN",
+    "bookedAt": "2026-12-02T16:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T17:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "445747-20261202153000",
     "nameNumber": "445747",
     "name": "SMITH, VADEN A",
