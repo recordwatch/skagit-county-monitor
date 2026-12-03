@@ -1,11 +1,35 @@
 [
   {
+    "id": "445747-20261202153000",
+    "nameNumber": "445747",
+    "name": "SMITH, VADEN A",
+    "bookedAt": "2026-12-02T15:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:54:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "548644-20261202140500",
     "nameNumber": "548644",
     "name": "JOHAN, CHRISTOPHER M",
     "bookedAt": "2026-12-02T14:05:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "ISLAND COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -32,6 +56,79 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T16:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "690897-20261202140500",
+    "nameNumber": "690897",
+    "name": "LUCERO-PEREZ, ANDRES L",
+    "bookedAt": "2026-12-02T14:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T11:42:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-02T11:42:00",
+        "incident": "26-14456",
+        "court": "DC",
+        "courtReference": "6A0448665",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2026-12-02T11:42:00",
+        "incident": "26-14456",
+        "court": "DC",
+        "courtReference": "6A0448665",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "NVOL WITHOUT ID (CRIMINAL)",
+        "offenseDate": "2026-12-02T11:42:00",
+        "incident": "26-14456",
+        "court": "DC",
+        "courtReference": "6A0448665",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MARIJUANA <21YO POSSESS/MANUF/SELL",
+        "offenseDate": "2026-12-02T11:42:00",
+        "incident": "26-14456",
+        "court": "DC",
+        "courtReference": "6A0448666",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:54:13",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -66,7 +163,7 @@
     "name": "LAPALM, LEE ALPHONSE",
     "bookedAt": "2026-12-02T13:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N101",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -103,7 +200,7 @@
     "name": "SHAW, DALE ROBERT",
     "bookedAt": "2026-12-02T13:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -150,7 +247,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "TAMPERING W WITNESS",
@@ -187,6 +284,18 @@
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-02T12:08:00",
+        "incident": "26-A07293",
+        "court": "AMC",
+        "courtReference": "6A0418498",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "status": "in_custody",
@@ -201,7 +310,7 @@
     "name": "WYNN, BRANDON MAKEL",
     "bookedAt": "2026-12-02T12:00:00",
     "scheduledRelease": "2026-12-09T12:00:00",
-    "location": null,
+    "location": "N101",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -778,10 +887,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T14:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T16:54:13",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -33861,7 +33970,7 @@
     "nameNumber": "175270",
     "name": "ROBINSON, JOSHUA MICHAEL",
     "bookedAt": "2026-10-01T00:30:00",
-    "scheduledRelease": "2026-10-11T00:30:00",
+    "scheduledRelease": "2026-12-02T16:20:11",
     "location": "Q105",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -33882,7 +33991,7 @@
         "courtReference": "6A0002846",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -33894,7 +34003,7 @@
         "courtReference": "6A0002846",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
