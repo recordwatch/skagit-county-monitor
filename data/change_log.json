@@ -88,7 +88,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 7000,
+    "bondTotal": 13000,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -137,6 +137,30 @@
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-01-10T00:00:00",
+        "incident": "25-00373",
+        "court": "DC",
+        "courtReference": "5A0123335",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "TAKING VEHICLE W/O PERM 2ND",
+        "offenseDate": "2025-01-16T00:00:00",
+        "incident": "24-07010",
+        "court": "SC",
+        "courtReference": "24-1-00447-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -180,7 +204,7 @@
         "offenseDate": "2026-12-02T21:30:19",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "21-1-00100-29",
+        "courtReference": "DOC 21-1-00100-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -640,7 +664,7 @@
     "name": "KURO, NOAH JOEL",
     "bookedAt": "2026-12-02T13:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
