@@ -1,5 +1,42 @@
 [
   {
+    "id": "521196-20261203004000",
+    "nameNumber": "521196",
+    "name": "GUERRERO-TINOCO, BRITTANY",
+    "bookedAt": "2026-12-03T00:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T00:30:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-03T00:30:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00901598",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T02:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "537161-20261202214000",
     "nameNumber": "537161",
     "name": "HINTON, REUBEN KENDALL",
@@ -321,7 +358,7 @@
     "name": "BALDWIN, GEORGE ANTHONY JR",
     "bookedAt": "2026-12-02T17:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -418,7 +455,7 @@
     "name": "SERNA, JUAN",
     "bookedAt": "2026-12-02T16:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -492,7 +529,7 @@
     "name": "SMITH, VADEN A",
     "bookedAt": "2026-12-02T15:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N203",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T01:11:18",
+  "generatedAt": "2026-12-03T02:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 827,
-    "bookingsObserved": 624,
+    "bookingsTracked": 828,
+    "bookingsObserved": 625,
     "releasesObserved": 650,
-    "inCustody": 177,
-    "uniquePeople": 777
+    "inCustody": 178,
+    "uniquePeople": 778
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 202,
-      "pct": 7.9
+      "count": 203,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -174,7 +174,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 139,
-      "pct": 5.5
+      "pct": 5.4
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -272,13 +272,13 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 175,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 129,
-      "pct": 15.7,
+      "count": 130,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 35,
-      "pct": 4.3,
+      "pct": 4.2,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 449,
+      "count": 450,
       "pct": 17.6,
       "label": "Skagit County District Court"
     },
@@ -402,12 +402,12 @@
       "pct": 13.1
     },
     {
-      "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 61,
-      "pct": 7.4
+      "name": "DUI CITATION ARREST",
+      "count": 62,
+      "pct": 7.5
     },
     {
-      "name": "DUI CITATION ARREST",
+      "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 61,
       "pct": 7.4
     },
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 9.9
+      "pct": 9.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,47 +543,47 @@
     {
       "name": "J",
       "count": 13,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.5
+      "pct": 10.3
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 3,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 14,
-      "pct": 8.6
+      "count": 17,
+      "pct": 10.3
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 16
+      "pct": 15.8
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.4
+      "pct": 15.2
     },
     {
       "name": "R",
       "count": 18,
-      "pct": 11.1
+      "pct": 10.9
     }
   ],
   "bailTypes": [
@@ -638,12 +638,12 @@
         "count": 42
       }
     ],
-    "currentMedianDaysHeld": 48.7,
-    "currentLongestDaysHeld": 1021.3
+    "currentMedianDaysHeld": 48.1,
+    "currentLongestDaysHeld": 1021.4
   },
   "bond": {
     "withBond": 116,
-    "noBond": 61,
+    "noBond": 62,
     "medianBond": 45000,
     "maxBond": 1350000,
     "totalBond": 17933000
