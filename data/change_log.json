@@ -1,9 +1,9 @@
 [
   {
-    "id": "577950-20261203113000",
-    "nameNumber": "577950",
-    "name": "NICKERSON, TYLER EVAN",
-    "bookedAt": "2026-12-03T11:30:00",
+    "id": "154006-20261203114000",
+    "nameNumber": "154006",
+    "name": "FERCHEN, EZRA JOHN",
+    "bookedAt": "2026-12-03T11:40:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": null,
@@ -17,6 +17,43 @@
     ],
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T13:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "577950-20261203113000",
+    "nameNumber": "577950",
+    "name": "NICKERSON, TYLER EVAN",
+    "bookedAt": "2026-12-03T11:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T09:08:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION DISTANCE",
+        "offenseDate": "2026-12-03T09:08:00",
+        "incident": "26-A07314",
+        "court": "AMC",
+        "courtReference": "6A0418499",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T12:11:18",
     "releasedAt": null,
@@ -163,7 +200,7 @@
     "name": "GUERRERO-TINOCO, BRITANNY",
     "bookedAt": "2026-12-03T00:40:00",
     "scheduledRelease": null,
-    "location": "R102",
+    "location": null,
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -748,10 +785,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T18:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -15550,10 +15587,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-07T16:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -36811,10 +36848,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T13:11:17",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -41673,10 +41710,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-03T13:11:17",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
