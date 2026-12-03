@@ -1,5 +1,42 @@
 [
   {
+    "id": "548644-20261202140500",
+    "nameNumber": "548644",
+    "name": "JOHAN, CHRISTOPHER M",
+    "bookedAt": "2026-12-02T14:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ISLAND COUNTY SHERIFF",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T14:05:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2022-05-23T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "ISLAND C22-00087",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "501766-20261202135500",
     "nameNumber": "501766",
     "name": "SPOELSTRA, KADEN NICOLIS",
@@ -93,6 +130,67 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T15:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "618719-20261202130000",
+    "nameNumber": "618719",
+    "name": "KURO, NOAH JOEL",
+    "bookedAt": "2026-12-02T13:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-02T12:08:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "TAMPERING W WITNESS",
+        "offenseDate": "2026-11-30T13:00:00",
+        "incident": "26-14374",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-11-30T13:00:00",
+        "incident": "26-14374",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2026-11-30T13:00:00",
+        "incident": "26-14374",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:11:18",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -643,10 +741,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T14:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T16:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -665,7 +763,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -673,9 +771,9 @@
         "incident": "24-M04899",
         "court": "SC",
         "courtReference": "24-1-00589-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -689,7 +787,7 @@
   {
     "id": "744300-20261201121500",
     "nameNumber": "744300",
-    "name": "PRESTON, ISAAC JORDAYNE",
+    "name": "ISAAC, PRESTON JORDAYNE",
     "bookedAt": "2026-12-01T12:15:00",
     "scheduledRelease": null,
     "location": "J204",
@@ -15406,10 +15504,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-06T10:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T16:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -36082,10 +36180,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-02T16:11:18",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -44842,7 +44940,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
-        "description": "HARASSMENT/PRIOR CON - FELONY-DV",
+        "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
         "offenseDate": "2026-06-06T11:05:00",
         "incident": "26-W02601",
         "court": "SC",
@@ -44854,7 +44952,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
-        "description": "HARASSMENT/PRIOR CON - FELONY-DV",
+        "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
         "offenseDate": "2026-06-06T11:05:00",
         "incident": "26-W02601",
         "court": "SC",
@@ -44866,7 +44964,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
-        "description": "HARASSMENT/PRIOR CON - FELONY-DV",
+        "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
         "offenseDate": "2026-06-06T11:05:00",
         "incident": "26-W02601",
         "court": "SC",
