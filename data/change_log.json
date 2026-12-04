@@ -166,13 +166,13 @@
     "bookedAt": "2026-12-03T15:10:00",
     "scheduledRelease": "2026-12-06T15:10:00",
     "location": "N203",
-    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-03T15:10:00",
         "arrestType": "FELONY COMMITMENT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "SKAGIT COUNTY JAIL"
       }
     ],
     "bondTotal": null,
@@ -187,7 +187,7 @@
         "bailType": null,
         "disposition": "Serving Commit",
         "arrestType": "FELONY COMMITMENT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "SKAGIT COUNTY JAIL"
       }
     ],
     "status": "in_custody",
@@ -618,13 +618,13 @@
     "bookedAt": "2026-12-03T11:40:00",
     "scheduledRelease": null,
     "location": "J210",
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-03T09:55:00",
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
     "bondTotal": 35000,
@@ -639,7 +639,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
         "description": "RECKLESS DRIVING",
@@ -651,7 +651,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
         "description": "RECKLESS ENDANGERMENT",
@@ -663,7 +663,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
         "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
@@ -675,7 +675,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
         "description": "CRIMINAL IMPERSONATION 1ST-ASSUMES FALSE IDENTITY",
@@ -687,10 +687,10 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
         "offenseDate": "2026-08-11T00:00:00",
         "incident": "26-M12094",
         "court": "SC",
@@ -699,7 +699,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -724,16 +724,16 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 11000,
+    "bondTotal": 10000,
     "charges": [
       {
-        "description": "PROTECTION ORDER VIOLATION DISTANCE",
+        "description": "PROTECTION ORDER VIOLATION DISTANCE DV",
         "offenseDate": "2026-12-03T09:08:00",
         "incident": "26-A07314",
         "court": "AMC",
         "courtReference": "6A0418499",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
@@ -838,7 +838,7 @@
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
-        "offenseDate": "2026-12-03T01:47:00",
+        "offenseDate": "2026-12-03T00:00:19",
         "incident": "26-W05754",
         "court": "SWMC",
         "courtReference": "6A0448840",
@@ -850,7 +850,7 @@
       },
       {
         "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-        "offenseDate": "2026-12-03T01:47:00",
+        "offenseDate": "2026-12-03T00:19:00",
         "incident": "26-W05754",
         "court": "SWMC",
         "courtReference": "6A0448840",
@@ -1032,7 +1032,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-12-02T19:58:00",
         "incident": "26-M17595",
         "court": "MVMC",
@@ -1044,7 +1044,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2024-11-14T00:00:00",
         "incident": "24-W05913",
         "court": "SWMC",
@@ -4805,10 +4805,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T14:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
