@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:11:16",
+  "generatedAt": "2026-12-03T23:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 843,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 205,
+      "count": 206,
       "pct": 7.9
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 101,
-      "pct": 12.1,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 71,
-      "pct": 8.5,
+      "count": 72,
+      "pct": 8.6,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 76,
-      "pct": 2.9,
+      "count": 77,
+      "pct": 3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 164,
-      "pct": 19.6
+      "pct": 19.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 130,
-      "pct": 15.5
+      "count": 131,
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 668,
+      "count": 669,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 44.3,
-    "currentLongestDaysHeld": 1022.2
+    "currentMedianDaysHeld": 44.4,
+    "currentLongestDaysHeld": 1022.3
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 59,
+    "withBond": 119,
+    "noBond": 58,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18014000
+    "totalBond": 18015000
   },
   "chargesPerBooking": 3.1
 }
