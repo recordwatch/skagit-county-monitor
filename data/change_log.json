@@ -568,7 +568,7 @@
     "name": "HARPER, MICHAEL SHANE",
     "bookedAt": "2026-12-03T12:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J207",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -617,7 +617,7 @@
     "name": "FERCHEN, EZRA JOHN",
     "bookedAt": "2026-12-03T11:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J210",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
