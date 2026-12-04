@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:11:15",
+  "generatedAt": "2026-12-04T02:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 845,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 206,
-      "pct": 7.9
+      "count": 207,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -272,13 +272,13 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 177,
-      "pct": 21.1,
+      "pct": 21,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 133,
-      "pct": 15.8,
+      "count": 134,
+      "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 29,
-      "pct": 3.5,
+      "pct": 3.4,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 459,
+      "count": 461,
       "pct": 17.7,
       "label": "Skagit County District Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 164,
-      "pct": 19.5
+      "count": 165,
+      "pct": 19.6
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 17,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "M",
@@ -567,13 +567,13 @@
     },
     {
       "name": "N",
-      "count": 19,
-      "pct": 11.6
+      "count": 20,
+      "pct": 12.1
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "Q",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 669,
+      "count": 670,
       "pct": 94.6
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 44,
-    "currentLongestDaysHeld": 1022.3
+    "currentLongestDaysHeld": 1022.4
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 60,
+    "withBond": 119,
+    "noBond": 59,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18014000
+    "totalBond": 18015000
   },
   "chargesPerBooking": 3.1
 }
