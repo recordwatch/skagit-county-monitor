@@ -1,5 +1,29 @@
 [
   {
+    "id": "664999-20261203195500",
+    "nameNumber": "664999",
+    "name": "PEREA-PEREA, JUAN DIEGO",
+    "bookedAt": "2026-12-03T19:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T22:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744414-20261203165000",
     "nameNumber": "744414",
     "name": "JIMENEZ-DOMINGO, JOSE VIDAL",
@@ -79,7 +103,7 @@
     "name": "THAYER, BRINNA JEAN",
     "bookedAt": "2026-12-03T13:36:00",
     "scheduledRelease": "2026-12-04T13:36:00",
-    "location": null,
+    "location": "R202",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -275,7 +299,7 @@
     "name": "WILL, STEPHANIE LYNNE",
     "bookedAt": "2026-12-03T13:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J208",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -300,7 +324,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "PRIVATE CAMPING PROHIBITED",
+        "description": "MUNICIPALITIES CODE VIOLATION",
         "offenseDate": "2026-12-03T13:00:00",
         "incident": "26-B08669",
         "court": "BMC",
@@ -591,7 +615,7 @@
     "name": "NICKERSON, TYLER EVAN",
     "bookedAt": "2026-12-03T11:30:00",
     "scheduledRelease": null,
-    "location": "N205",
+    "location": "N201",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -1693,7 +1717,7 @@
         "offenseDate": "2026-12-03T00:00:00",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "26-1-00919-37",
+        "courtReference": "WHATCOM 26-1-00919-37",
         "bailAmount": 20000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -36938,7 +36962,7 @@
     "name": "WOOD, ASHLEY MARIE",
     "bookedAt": "2026-09-21T15:30:00",
     "scheduledRelease": "2026-11-02T16:53:04",
-    "location": "R203",
+    "location": "R211",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -42344,7 +42368,7 @@
     "name": "FLEURANTIN, DEJA RENE",
     "bookedAt": "2026-08-07T04:15:00",
     "scheduledRelease": null,
-    "location": "R206",
+    "location": "R208",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
