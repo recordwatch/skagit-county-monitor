@@ -1,10 +1,47 @@
 [
   {
+    "id": "638326-20261203151000",
+    "nameNumber": "638326",
+    "name": "ELLSWORTH, EUGENE W",
+    "bookedAt": "2026-12-03T15:10:00",
+    "scheduledRelease": "2026-12-06T15:10:00",
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T15:10:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2026-03-27T00:00:00",
+        "incident": "26-B02208",
+        "court": "SC",
+        "courtReference": "26-8-00016-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "135728-20261203133000",
     "nameNumber": "135728",
     "name": "BECERRA, BENJAMIN SERRANO",
     "bookedAt": "2026-12-03T13:30:00",
-    "scheduledRelease": "2027-02-26T13:30:00",
+    "scheduledRelease": "2027-06-06T13:30:00",
     "location": "ELECTRONIC HOME MONITORING",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
@@ -37,12 +74,85 @@
     "baseline": false
   },
   {
+    "id": "431535-20261203132000",
+    "nameNumber": "431535",
+    "name": "WILL, STEPHANIE LYNNE",
+    "bookedAt": "2026-12-03T13:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T13:06:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 6500,
+    "charges": [
+      {
+        "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+        "offenseDate": "2026-12-03T13:00:00",
+        "incident": "26-B08669",
+        "court": "BMC",
+        "courtReference": "6A0396004",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PRIVATE CAMPING PROHIBITED",
+        "offenseDate": "2026-12-03T13:00:00",
+        "incident": "26-B08669",
+        "court": "BMC",
+        "courtReference": "6A0396004",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PHYSICAL CONT VEH UNDR INFLUEN",
+        "offenseDate": "2025-10-05T00:00:00",
+        "incident": "25-B07488",
+        "court": "BMC",
+        "courtReference": "5A0103388",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PHYSICAL CONT VEH UNDR INFLUEN",
+        "offenseDate": "2025-10-05T00:00:00",
+        "incident": "25-B07488",
+        "court": "BMC",
+        "courtReference": "5A0103388",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "627674-20261203130000",
     "nameNumber": "627674",
     "name": "DELAROSA-GUTIERREZ, JOSE ANGEL",
     "bookedAt": "2026-12-03T13:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
@@ -37278,11 +37388,11 @@
     "bondTotal": 5000,
     "charges": [
       {
-        "description": "ASSAULT 3RD",
+        "description": "ASSAULT 3RD LAW ENFORCEMENT",
         "offenseDate": "2026-09-18T15:39:00",
         "incident": "26-M14114",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00532-29",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -37290,7 +37400,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 3RD",
+        "description": "ASSAULT 3RD LAW ENFORCEMENT",
         "offenseDate": "2026-09-18T15:39:00",
         "incident": "26-M14114",
         "court": "SC",
@@ -37306,7 +37416,7 @@
         "offenseDate": "2026-09-18T15:39:00",
         "incident": "26-M14114",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00532-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -37314,7 +37424,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 3RD",
+        "description": "ASSAULT 3RD LAW ENFORCEMENT",
         "offenseDate": "2026-10-12T09:30:00",
         "incident": "26-12493",
         "court": "SC",
@@ -37326,7 +37436,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 3RD",
+        "description": "ASSAULT 3RD LAW ENFORCEMENT",
         "offenseDate": "2026-10-12T09:30:00",
         "incident": "26-12493",
         "court": "SC",

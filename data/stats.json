@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T15:11:17",
+  "generatedAt": "2026-12-03T16:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 836,
-    "bookingsObserved": 633,
+    "bookingsTracked": 838,
+    "bookingsObserved": 635,
     "releasesObserved": 665,
-    "inCustody": 171,
-    "uniquePeople": 783
+    "inCustody": 173,
+    "uniquePeople": 784
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 8,
+      "booked": 10,
       "released": 15
     }
   ],
@@ -164,12 +164,12 @@
     {
       "name": "DUI",
       "count": 205,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 161,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -199,7 +199,7 @@
     {
       "name": "RECKLESS DRIVING",
       "count": 58,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -208,7 +208,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 43,
+      "count": 44,
       "pct": 1.7
     },
     {
@@ -266,25 +266,25 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 188,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 176,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 132,
-      "pct": 15.9,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 99,
-      "pct": 11.9,
+      "count": 101,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1249,
+      "count": 1250,
       "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
@@ -340,13 +340,13 @@
     {
       "name": "MVMC",
       "count": 290,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 236,
-      "pct": 9.2,
+      "count": 240,
+      "pct": 9.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -364,7 +364,7 @@
     {
       "name": "SWMC",
       "count": 76,
-      "pct": 3,
+      "pct": 2.9,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 162,
+      "count": 163,
       "pct": 19.5
     },
     {
@@ -404,20 +404,20 @@
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 62,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 62,
-      "pct": 7.5
-    },
-    {
-      "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 34,
-      "pct": 4.1
+      "pct": 7.4
     },
     {
       "name": "FELONY COMMITMENT ARREST",
+      "count": 35,
+      "pct": 4.2
+    },
+    {
+      "name": "DEPT OF CORRECTIONS HOLD",
       "count": 34,
       "pct": 4.1
     },
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 141,
-      "pct": 7.9
+      "count": 142,
+      "pct": 8
     },
     {
       "name": "Dept Of Corrections Release",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.7
     },
     {
       "name": "M",
@@ -563,34 +563,34 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "N",
-      "count": 14,
-      "pct": 8.9
+      "count": 15,
+      "pct": 9.4
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 8.9
+      "pct": 8.8
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 658,
-      "pct": 94.5
+      "count": 661,
+      "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 52.1,
-    "currentLongestDaysHeld": 1021.9
+    "currentMedianDaysHeld": 49.3,
+    "currentLongestDaysHeld": 1022
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 55,
-    "medianBond": 45000,
+    "withBond": 117,
+    "noBond": 56,
+    "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 17952000
+    "totalBond": 17958500
   },
   "chargesPerBooking": 3.1
 }
