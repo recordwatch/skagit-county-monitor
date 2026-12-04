@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:11:16",
+  "generatedAt": "2026-12-04T15:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 850,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 208,
+      "count": 209,
       "pct": 8
     },
     {
@@ -277,14 +277,14 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 134,
-      "pct": 15.9,
+      "count": 135,
+      "pct": 16,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 101,
-      "pct": 12,
+      "pct": 11.9,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 462,
+      "count": 463,
       "pct": 17.7,
       "label": "Skagit County District Court"
     },
@@ -409,7 +409,7 @@
     {
       "name": "DUI CITATION ARREST",
       "count": 63,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -428,8 +428,8 @@
     },
     {
       "name": "DUI WARRANT ARREST",
-      "count": 24,
-      "pct": 2.8
+      "count": 25,
+      "pct": 3
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -460,18 +460,18 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 846,
+      "count": 847,
       "pct": 47
     },
     {
       "name": "Sentence Complete Release",
-      "count": 184,
-      "pct": 10.2
+      "count": 185,
+      "pct": 10.3
     },
     {
       "name": "Serving Commit",
-      "count": 145,
-      "pct": 8.1
+      "count": 144,
+      "pct": 8
     },
     {
       "name": "Declined To Prosecute",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 14,
-      "pct": 8.7
+      "count": 12,
+      "pct": 7.5
     },
     {
       "name": "K",
-      "count": 18,
-      "pct": 11.2
+      "count": 20,
+      "pct": 12.4
     },
     {
       "name": "M",
@@ -638,7 +638,7 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 51.6,
+    "currentMedianDaysHeld": 51.7,
     "currentLongestDaysHeld": 1022.9
   },
   "bond": {
@@ -646,7 +646,7 @@
     "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17985000
+    "totalBond": 17994000
   },
   "chargesPerBooking": 3.1
 }

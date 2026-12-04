@@ -6,17 +6,30 @@
     "bookedAt": "2026-12-04T13:40:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-04T13:40:00",
+        "arrestType": "DUI WARRANT ARREST",
+        "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2023-01-10T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0008597",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-04T14:11:16",
     "releasedAt": null,
@@ -837,7 +850,7 @@
     "name": "FERCHEN, EZRA JOHN",
     "bookedAt": "2026-12-03T11:40:00",
     "scheduledRelease": null,
-    "location": "J210",
+    "location": "K107",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -2693,7 +2706,7 @@
     "name": "ISAAC, PRESTON JORDAYNE",
     "bookedAt": "2026-12-01T12:15:00",
     "scheduledRelease": null,
-    "location": "J204",
+    "location": "K208",
     "arrestingAgency": "SAN JUAN COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -5380,7 +5393,7 @@
     "nameNumber": "204067",
     "name": "JEDLICKA, JOSEPH FARRELL",
     "bookedAt": "2026-11-24T14:00:00",
-    "scheduledRelease": "2026-12-04T14:00:00",
+    "scheduledRelease": "2026-12-04T14:40:09",
     "location": "Q106",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
@@ -5391,7 +5404,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "NEG DRIVING 1ST (CRIMINAL)",
@@ -5401,7 +5414,7 @@
         "courtReference": "SC0072872",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -5411,9 +5424,9 @@
         "incident": "25-04160",
         "court": "DC",
         "courtReference": "5A0211211",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
