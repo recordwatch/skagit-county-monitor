@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T16:11:19",
+  "generatedAt": "2026-12-03T17:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 838,
-    "bookingsObserved": 635,
+    "bookingsTracked": 839,
+    "bookingsObserved": 636,
     "releasesObserved": 665,
-    "inCustody": 173,
-    "uniquePeople": 784
+    "inCustody": 174,
+    "uniquePeople": 785
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 10,
+      "booked": 11,
       "released": 15
     }
   ],
@@ -168,12 +168,12 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 161,
-      "pct": 6.2
+      "count": 163,
+      "pct": 6.3
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 139,
+      "count": 140,
       "pct": 5.4
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 51,
+      "count": 52,
       "pct": 2
     },
     {
@@ -213,8 +213,8 @@
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
-      "count": 42,
-      "pct": 1.6
+      "count": 43,
+      "pct": 1.7
     },
     {
       "name": "ATTEMPT TO ELUDE",
@@ -227,6 +227,11 @@
       "pct": 1.5
     },
     {
+      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+      "count": 37,
+      "pct": 1.4
+    },
+    {
       "name": "ASSAULT 4TH DEGREE",
       "count": 37,
       "pct": 1.4
@@ -234,11 +239,6 @@
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
       "count": 37,
-      "pct": 1.4
-    },
-    {
-      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 35,
       "pct": 1.4
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 176,
-      "pct": 21.1,
+      "count": 177,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -327,26 +327,26 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1250,
-      "pct": 48.5,
+      "count": 1253,
+      "pct": 48.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 458,
-      "pct": 17.8,
+      "pct": 17.7,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 290,
-      "pct": 11.2,
+      "count": 293,
+      "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 240,
-      "pct": 9.3,
+      "count": 242,
+      "pct": 9.4,
       "label": "Burlington Municipal Court"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "AMC",
       "count": 115,
-      "pct": 4.5,
+      "pct": 4.4,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 139,
-      "pct": 16.7
+      "count": 140,
+      "pct": 16.8
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 837,
+      "count": 840,
       "pct": 47
     },
     {
@@ -470,8 +470,8 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 143,
-      "pct": 8
+      "count": 144,
+      "pct": 8.1
     },
     {
       "name": "Serving Commit",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 661,
+      "count": 667,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 49.3,
+    "currentMedianDaysHeld": 48.7,
     "currentLongestDaysHeld": 1022
   },
   "bond": {
     "withBond": 117,
-    "noBond": 56,
+    "noBond": 57,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 17958500
+    "totalBond": 17982000
   },
   "chargesPerBooking": 3.1
 }
