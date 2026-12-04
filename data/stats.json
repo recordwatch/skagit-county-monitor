@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T00:11:16",
+  "generatedAt": "2026-12-04T01:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 843,
-    "bookingsObserved": 640,
+    "bookingsTracked": 845,
+    "bookingsObserved": 642,
     "releasesObserved": 667,
-    "inCustody": 176,
-    "uniquePeople": 789
+    "inCustody": 178,
+    "uniquePeople": 791
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 15,
+      "booked": 17,
       "released": 16
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 133,
-      "pct": 15.9,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 72,
-      "pct": 8.6,
+      "count": 73,
+      "pct": 8.7,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1259,
+      "count": 1260,
       "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 140,
-      "pct": 16.7
+      "count": 141,
+      "pct": 16.8
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -419,7 +419,7 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 34,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,47 +543,47 @@
     {
       "name": "J",
       "count": 13,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 3,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 17,
-      "pct": 10.5
+      "count": 19,
+      "pct": 11.6
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.4
+      "pct": 15.2
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 9.3
+      "pct": 9.1
     }
   ],
   "bailTypes": [
@@ -638,12 +638,12 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 46.3,
+    "currentMedianDaysHeld": 44,
     "currentLongestDaysHeld": 1022.3
   },
   "bond": {
     "withBond": 118,
-    "noBond": 58,
+    "noBond": 60,
     "medianBond": 40000,
     "maxBond": 1350000,
     "totalBond": 18014000

@@ -1,11 +1,72 @@
 [
   {
+    "id": "482359-20261203223000",
+    "nameNumber": "482359",
+    "name": "PATTERSON, LUKE WYATT",
+    "bookedAt": "2026-12-03T22:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-03T18:19:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "TAKING VEHICLE W/O PERM 2ND",
+        "offenseDate": "2026-12-03T18:19:00",
+        "incident": "26-W05757",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T01:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "336362-20261203223000",
+    "nameNumber": "336362",
+    "name": "THOMAS, JAY EARLE",
+    "bookedAt": "2026-12-03T22:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T01:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "664999-20261203195500",
     "nameNumber": "664999",
     "name": "PEREA-PEREA, JUAN DIEGO",
     "bookedAt": "2026-12-03T19:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -275,7 +336,7 @@
     "name": "GARCIA, ANDREW MICHAEL",
     "bookedAt": "2026-12-03T13:21:00",
     "scheduledRelease": "2027-01-11T04:21:00",
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
