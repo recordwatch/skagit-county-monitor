@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T19:11:13",
+  "generatedAt": "2026-12-03T20:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 841,
-    "bookingsObserved": 638,
+    "bookingsTracked": 842,
+    "bookingsObserved": 639,
     "releasesObserved": 666,
-    "inCustody": 175,
-    "uniquePeople": 787
+    "inCustody": 176,
+    "uniquePeople": 788
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 13,
+      "booked": 14,
       "released": 16
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 132,
+      "count": 133,
       "pct": 5.1
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 61,
-      "pct": 7.3,
+      "count": 62,
+      "pct": 7.4,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1257,
+      "count": 1259,
       "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 129,
+      "count": 130,
       "pct": 5,
       "label": "Other"
     },
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 140,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 109,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -413,8 +413,8 @@
     },
     {
       "name": "FELONY COMMITMENT ARREST",
-      "count": 35,
-      "pct": 4.2
+      "count": 36,
+      "pct": 4.3
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 844,
+      "count": 845,
       "pct": 47.2
     },
     {
       "name": "Sentence Complete Release",
       "count": 180,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 142,
-      "pct": 7.9
+      "count": 143,
+      "pct": 8
     },
     {
       "name": "Dept Of Corrections Release",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 9.5
+      "count": 17,
+      "pct": 10.6
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 16.5
+      "pct": 16.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.8
+      "pct": 15.6
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 8.9
+      "pct": 8.8
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 663,
+      "count": 667,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 48.1,
+    "currentMedianDaysHeld": 46.2,
     "currentLongestDaysHeld": 1022.1
   },
   "bond": {
     "withBond": 117,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 17974000
+    "totalBond": 18013000
   },
   "chargesPerBooking": 3.1
 }

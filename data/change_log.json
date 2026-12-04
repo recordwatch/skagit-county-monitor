@@ -1,11 +1,35 @@
 [
   {
+    "id": "744414-20261203165000",
+    "nameNumber": "744414",
+    "name": "JIMENEZ-DOMINGO, JOSE VIDAL",
+    "bookedAt": "2026-12-03T16:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T20:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "638326-20261203151000",
     "nameNumber": "638326",
     "name": "ELLSWORTH, EUGENE W",
     "bookedAt": "2026-12-03T15:10:00",
     "scheduledRelease": "2026-12-06T15:10:00",
-    "location": null,
+    "location": "N203",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -103,7 +127,7 @@
     "name": "TAYLOR, JEREK D",
     "bookedAt": "2026-12-03T13:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N203",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -187,19 +211,32 @@
     "nameNumber": "710100",
     "name": "GARCIA, ANDREW MICHAEL",
     "bookedAt": "2026-12-03T13:21:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2027-01-11T04:21:00",
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-03T13:20:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "HATE CRIME-ASSAULT",
+        "offenseDate": "2024-09-21T00:00:00",
+        "incident": "24-A06196",
+        "court": "SC",
+        "courtReference": "24-1-00878-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T19:11:13",
     "releasedAt": null,
@@ -1563,16 +1600,16 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": 40000,
     "charges": [
       {
         "description": "TAMPERING W WITNESS",
         "offenseDate": "2026-11-30T13:00:00",
         "incident": "26-14374",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00663-29",
+        "bailAmount": 20000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1582,9 +1619,9 @@
         "offenseDate": "2026-11-30T13:00:00",
         "incident": "26-14374",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00663-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1594,9 +1631,9 @@
         "offenseDate": "2026-11-30T13:00:00",
         "incident": "26-14374",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00663-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1607,7 +1644,31 @@
         "incident": "26-A07293",
         "court": "AMC",
         "courtReference": "6A0418498",
-        "bailAmount": 1000,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "TAKING VEHICLE W/O PERM 2ND",
+        "offenseDate": "2026-11-30T13:00:00",
+        "incident": "26-14374",
+        "court": "SC",
+        "courtReference": "26-1-00663-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-03T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "26-1-00919-37",
+        "bailAmount": 20000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
