@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T10:11:16",
+  "generatedAt": "2026-12-04T11:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 848,
     "bookingsObserved": 645,
-    "releasesObserved": 672,
-    "inCustody": 176,
+    "releasesObserved": 674,
+    "inCustody": 174,
     "uniquePeople": 794
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-04",
       "booked": 3,
-      "released": 6
+      "released": 8
     }
   ],
   "topCharges": [
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 100,
-      "pct": 11.9,
+      "count": 101,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1260,
-      "pct": 48.4,
+      "count": 1261,
+      "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
     {
@@ -394,12 +394,12 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 131,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 109,
-      "pct": 12.9
+      "count": 110,
+      "pct": 13
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -429,7 +429,7 @@
     {
       "name": "OTHER COUNTY HOLDS",
       "count": 24,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3
+      "pct": 3.1
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.3
+      "pct": 10.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 15,
-      "pct": 9.1
+      "count": 13,
+      "pct": 8
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.3
+      "pct": 10.4
     },
     {
       "name": "M",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.3
+      "pct": 7.4
     },
     {
       "name": "N",
       "count": 14,
-      "pct": 8.5
+      "pct": 8.6
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 17
+      "pct": 17.2
     },
     {
       "name": "Q",
       "count": 26,
-      "pct": 15.8
+      "pct": 16
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 9.1
+      "pct": 9.2
     }
   ],
   "bailTypes": [
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 639,
-    "observed": 33,
+    "observed": 35,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 669,
+    "releasedCount": 671,
     "medianDays": 1.6,
-    "meanDays": 33.2,
+    "meanDays": 33.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 248
+        "count": 249
       },
       {
         "label": "1–3 days",
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 53
+        "count": 54
       },
       {
         "label": "1–4 weeks",
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 46.7,
-    "currentLongestDaysHeld": 1022.7
+    "currentMedianDaysHeld": 49.4,
+    "currentLongestDaysHeld": 1022.8
   },
   "bond": {
-    "withBond": 115,
+    "withBond": 113,
     "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18004500
+    "totalBond": 17990500
   },
   "chargesPerBooking": 3.1
 }
