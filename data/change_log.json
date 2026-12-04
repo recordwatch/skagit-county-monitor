@@ -6,17 +6,30 @@
     "bookedAt": "2026-12-03T16:50:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-03T16:20:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2026-12-03T16:30:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00963340",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T20:11:15",
     "releasedAt": null,
@@ -65,19 +78,32 @@
     "nameNumber": "365705",
     "name": "THAYER, BRINNA JEAN",
     "bookedAt": "2026-12-03T13:36:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-04T13:36:00",
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-03T13:36:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2025-09-21T00:00:00",
+        "incident": "25-A06169",
+        "court": "AMC",
+        "courtReference": "5A0836771",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T19:11:13",
     "releasedAt": null,
@@ -152,7 +178,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "TAMPERING W/EVIDENCE-ATTEMPT",
+        "description": "TAMPERING W EVIDENCE",
         "offenseDate": "2026-12-03T12:38:00",
         "incident": "26-14503",
         "court": "SC",

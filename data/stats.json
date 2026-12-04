@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:11:15",
+  "generatedAt": "2026-12-03T21:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 842,
@@ -198,8 +198,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 58,
-      "pct": 2.2
+      "count": 59,
+      "pct": 2.3
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -266,19 +266,19 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 188,
-      "pct": 22.5,
+      "pct": 22.4,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 177,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 132,
-      "pct": 15.8,
+      "count": 133,
+      "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 62,
-      "pct": 7.4,
+      "count": 63,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 458,
+      "count": 459,
       "pct": 17.7,
       "label": "Skagit County District Court"
     },
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 115,
-      "pct": 4.4,
+      "count": 116,
+      "pct": 4.5,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 163,
-      "pct": 19.5
+      "count": 164,
+      "pct": 19.6
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 130,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -403,8 +403,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 62,
-      "pct": 7.4
+      "count": 63,
+      "pct": 7.5
     },
     {
       "name": "DUI CITATION ARREST",
@@ -434,7 +434,7 @@
     {
       "name": "DUI WARRANT ARREST",
       "count": 23,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 845,
-      "pct": 47.2
+      "pct": 47.1
     },
     {
       "name": "Sentence Complete Release",
@@ -469,13 +469,13 @@
       "pct": 10
     },
     {
-      "name": "Declined To Prosecute",
+      "name": "Serving Commit",
       "count": 144,
       "pct": 8
     },
     {
-      "name": "Serving Commit",
-      "count": 143,
+      "name": "Declined To Prosecute",
+      "count": 144,
       "pct": 8
     },
     {
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 667,
+      "count": 668,
       "pct": 94.6
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 46.2,
-    "currentLongestDaysHeld": 1022.1
+    "currentLongestDaysHeld": 1022.2
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 59,
+    "withBond": 118,
+    "noBond": 58,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18013000
+    "totalBond": 18014000
   },
   "chargesPerBooking": 3.1
 }
