@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:11:18",
+  "generatedAt": "2026-12-04T08:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 845,
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 5.4
+      "count": 10,
+      "pct": 5.9
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -568,17 +568,17 @@
     {
       "name": "N",
       "count": 21,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "R",
@@ -638,7 +638,7 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 44.2,
+    "currentMedianDaysHeld": 44.3,
     "currentLongestDaysHeld": 1022.6
   },
   "bond": {

@@ -1104,7 +1104,7 @@
     "name": "ERIKSEN, JOHN DAVID",
     "bookedAt": "2026-12-02T19:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "M107",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
