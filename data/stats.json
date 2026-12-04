@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T11:11:18",
+  "generatedAt": "2026-12-04T12:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 848,
-    "bookingsObserved": 645,
+    "bookingsTracked": 849,
+    "bookingsObserved": 646,
     "releasesObserved": 674,
-    "inCustody": 174,
+    "inCustody": 175,
     "uniquePeople": 794
   },
   "bookingsByDay": [
@@ -156,24 +156,24 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 3,
+      "booked": 4,
       "released": 8
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 207,
+      "count": 208,
       "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 165,
-      "pct": 6.3
+      "count": 167,
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 140,
+      "count": 141,
       "pct": 5.4
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 74,
-      "pct": 8.8,
+      "count": 75,
+      "pct": 8.9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 35,
-      "pct": 4.2,
+      "pct": 4.1,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1261,
-      "pct": 48.5,
+      "pct": 48.4,
       "label": "Skagit County Superior Court"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "BMC",
-      "count": 242,
+      "count": 243,
       "pct": 9.3,
       "label": "Burlington Municipal Court"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 78,
+      "count": 79,
       "pct": 3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 164,
-      "pct": 19.5
+      "pct": 19.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -427,14 +427,14 @@
       "pct": 3.2
     },
     {
-      "name": "OTHER COUNTY HOLDS",
+      "name": "DUI WARRANT ARREST",
       "count": 24,
       "pct": 2.8
     },
     {
-      "name": "DUI WARRANT ARREST",
-      "count": 23,
-      "pct": 2.7
+      "name": "OTHER COUNTY HOLDS",
+      "count": 24,
+      "pct": 2.8
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 845,
-      "pct": 47.1
+      "count": 846,
+      "pct": 47
     },
     {
       "name": "Sentence Complete Release",
-      "count": 180,
-      "pct": 10
+      "count": 183,
+      "pct": 10.2
     },
     {
       "name": "Serving Commit",
@@ -485,7 +485,7 @@
     },
     {
       "name": "Dismissed",
-      "count": 113,
+      "count": 114,
       "pct": 6.3
     },
     {
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 669,
+      "count": 670,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 49.4,
+    "currentMedianDaysHeld": 48.8,
     "currentLongestDaysHeld": 1022.8
   },
   "bond": {
-    "withBond": 113,
+    "withBond": 114,
     "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17990500
+    "totalBond": 17994000
   },
   "chargesPerBooking": 3.1
 }
