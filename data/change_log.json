@@ -42,13 +42,13 @@
     "name": "THOMAS, JAY EARLE",
     "bookedAt": "2026-12-03T22:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "WA STATE PATROL",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-03T19:23:00",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
     ],
@@ -63,7 +63,7 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       },
       {
@@ -75,7 +75,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
     ],
