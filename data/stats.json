@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T09:11:18",
+  "generatedAt": "2026-12-04T10:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 845,
-    "bookingsObserved": 642,
-    "releasesObserved": 668,
-    "inCustody": 177,
-    "uniquePeople": 791
+    "bookingsTracked": 848,
+    "bookingsObserved": 645,
+    "releasesObserved": 672,
+    "inCustody": 176,
+    "uniquePeople": 794
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 0,
-      "released": 2
+      "booked": 3,
+      "released": 6
     }
   ],
   "topCharges": [
@@ -198,7 +198,7 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 59,
+      "count": 60,
       "pct": 2.3
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1260,
-      "pct": 48.5,
+      "pct": 48.4,
       "label": "Skagit County Superior Court"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 77,
+      "count": 78,
       "pct": 3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 141,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -399,15 +399,15 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 109,
-      "pct": 13
-    },
-    {
-      "name": "DUI CITATION ARREST",
-      "count": 63,
-      "pct": 7.5
+      "pct": 12.9
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
+      "count": 64,
+      "pct": 7.6
+    },
+    {
+      "name": "DUI CITATION ARREST",
       "count": 63,
       "pct": 7.5
     },
@@ -470,8 +470,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 144,
-      "pct": 8
+      "count": 145,
+      "pct": 8.1
     },
     {
       "name": "Declined To Prosecute",
@@ -532,8 +532,8 @@
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
-      "count": 16,
-      "pct": 9.5
+      "count": 17,
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 15,
-      "pct": 8.9
+      "pct": 9.1
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.1
+      "pct": 10.3
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6
+      "pct": 6.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.1
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 21,
-      "pct": 12.5
+      "count": 14,
+      "pct": 8.5
     },
     {
       "name": "P",
-      "count": 26,
-      "pct": 15.5
+      "count": 28,
+      "pct": 17
     },
     {
       "name": "Q",
-      "count": 25,
-      "pct": 14.9
+      "count": 26,
+      "pct": 15.8
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 8.9
+      "pct": 9.1
     }
   ],
   "bailTypes": [
@@ -605,21 +605,21 @@
   ],
   "releaseSources": {
     "official": 639,
-    "observed": 29,
+    "observed": 33,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 665,
+    "releasedCount": 669,
     "medianDays": 1.6,
-    "meanDays": 33.4,
+    "meanDays": 33.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 245
+        "count": 248
       },
       {
         "label": "1–3 days",
-        "count": 178
+        "count": 179
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 44.8,
+    "currentMedianDaysHeld": 46.7,
     "currentLongestDaysHeld": 1022.7
   },
   "bond": {
-    "withBond": 119,
-    "noBond": 58,
-    "medianBond": 40000,
+    "withBond": 115,
+    "noBond": 61,
+    "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18014000
+    "totalBond": 18004500
   },
   "chargesPerBooking": 3.1
 }

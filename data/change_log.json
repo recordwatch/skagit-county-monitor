@@ -1,5 +1,90 @@
 [
   {
+    "id": "439149-20261204093000",
+    "nameNumber": "439149",
+    "name": "KUNCH, ROBERT ALLEN",
+    "bookedAt": "2026-12-04T09:30:00",
+    "scheduledRelease": "2027-01-18T09:30:00",
+    "location": "ELECTRONIC HOME MONITORING",
+    "arrestingAgency": "SEDRO WOOLLEY MUNICIPAL COURT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-04T09:30:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO WOOLLEY MUNICIPAL COURT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-05-08T00:00:00",
+        "incident": null,
+        "court": "SWMC",
+        "courtReference": "6A0082969",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO WOOLLEY MUNICIPAL COURT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "703487-20261204090000",
+    "nameNumber": "703487",
+    "name": "LAWRENCE-WILSON, ELIJAH DANTE",
+    "bookedAt": "2026-12-04T09:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "305255-20261204090000",
+    "nameNumber": "305255",
+    "name": "TENNYSON, BRITNEY LYNN",
+    "bookedAt": "2026-12-04T09:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "482359-20261203223000",
     "nameNumber": "482359",
     "name": "PATTERSON, LUKE WYATT",
@@ -79,10 +164,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T01:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T10:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -116,10 +201,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T22:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T10:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -556,10 +641,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T15:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T10:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -885,10 +970,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T03:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T10:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1007,7 +1092,7 @@
     "name": "SCHILLING, JACOB MILES",
     "bookedAt": "2026-12-02T20:20:00",
     "scheduledRelease": null,
-    "location": "N207",
+    "location": "P204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -1702,7 +1787,7 @@
     "name": "SHAW, DALE ROBERT",
     "bookedAt": "2026-12-02T13:20:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "P208",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -1739,7 +1824,7 @@
     "name": "KURO, NOAH JOEL",
     "bookedAt": "2026-12-02T13:00:00",
     "scheduledRelease": null,
-    "location": "N201",
+    "location": "Q201",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
