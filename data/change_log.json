@@ -1117,7 +1117,7 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-12-02T18:38:00",
         "incident": "26-W05752",
         "court": "SWMC",
@@ -1130,7 +1130,7 @@
       },
       {
         "description": "HOLD FOR OTHER AGNCY",
-        "offenseDate": "2026-12-02T21:30:19",
+        "offenseDate": "2026-12-02T19:15:00",
         "incident": null,
         "court": "OTHR",
         "courtReference": "DOC 21-1-00100-29",
