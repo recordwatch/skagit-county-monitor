@@ -1,11 +1,48 @@
 [
   {
+    "id": "718975-20261205014500",
+    "nameNumber": "718975",
+    "name": "CANCHORICA-UCHUYPOMA, YERSI JHORDAN",
+    "bookedAt": "2026-12-05T01:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-04T23:57:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T00:11:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00950395",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T03:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "8568-20261204222000",
     "nameNumber": "8568",
     "name": "JOHNSON, JACKIE JO",
     "bookedAt": "2026-12-04T22:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J207",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -43242,7 +43279,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43254,7 +43291,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43266,7 +43303,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Not Guilty",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43278,7 +43315,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43290,7 +43327,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43302,7 +43339,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43314,7 +43351,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Not Guilty",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -43326,7 +43363,7 @@
         "courtReference": "25-1-00336-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
