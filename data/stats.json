@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T04:28:46",
+  "generatedAt": "2026-12-05T05:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 858,
-    "bookingsObserved": 655,
+    "bookingsTracked": 859,
+    "bookingsObserved": 656,
     "releasesObserved": 683,
-    "inCustody": 175,
-    "uniquePeople": 802
+    "inCustody": 176,
+    "uniquePeople": 803
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 175,
+      "count": 173,
       "pct": 6.6
     },
     {
@@ -223,8 +223,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 38,
-      "pct": 1.4
+      "count": 40,
+      "pct": 1.5
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 75,
-      "pct": 8.8,
+      "count": 76,
+      "pct": 8.9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1271,
-      "pct": 48.2,
+      "count": 1274,
+      "pct": 48.3,
       "label": "Skagit County Superior Court"
     },
     {
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 142,
-      "pct": 16.6
+      "count": 143,
+      "pct": 16.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 45.6,
+    "currentMedianDaysHeld": 45.1,
     "currentLongestDaysHeld": 1023.5
   },
   "bond": {
     "withBond": 115,
-    "noBond": 60,
+    "noBond": 61,
     "medianBond": 40000,
     "maxBond": 1350000,
     "totalBond": 17927500
