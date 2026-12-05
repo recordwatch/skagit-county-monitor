@@ -187,7 +187,7 @@
     "name": "COOK, JASON WAYNE",
     "bookedAt": "2026-12-04T19:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -49725,7 +49725,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 7500,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "MAL MISCH 3RD DEG",
@@ -49889,9 +49889,9 @@
         "incident": "26-B00534",
         "court": "SC",
         "courtReference": "26-1-00098-29",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "ADULT FELONY REFERRAL",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -49902,8 +49902,8 @@
         "court": "SC",
         "courtReference": "26-1-00098-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "ADULT FELONY REFERRAL",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -49914,8 +49914,20 @@
         "court": "SC",
         "courtReference": "26-1-00098-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
+        "arrestType": "ADULT FELONY REFERRAL",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 3RD-CRIM NEG/SUB PAIN",
+        "offenseDate": "2026-01-11T00:00:00",
+        "incident": "26-B00534",
+        "court": "SC",
+        "courtReference": "26-1-00098-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "ADULT FELONY REFERRAL",
         "agency": "BURLINGTON POLICE DEPT"
       },
