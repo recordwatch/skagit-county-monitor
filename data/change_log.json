@@ -5,7 +5,7 @@
     "name": "SUDA, JEREMY D",
     "bookedAt": "2026-12-05T04:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -1364,7 +1364,7 @@
     "name": "WILL, STEPHANIE LYNNE",
     "bookedAt": "2026-12-03T13:20:00",
     "scheduledRelease": null,
-    "location": "J208",
+    "location": "J204",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -12025,7 +12025,7 @@
     "nameNumber": "15718",
     "name": "LADWIG, JEROMY KEITH",
     "bookedAt": "2026-11-14T14:38:00",
-    "scheduledRelease": "2026-12-04T11:52:53",
+    "scheduledRelease": "2026-12-22T17:00:00",
     "location": "K110",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -12142,7 +12142,7 @@
         "courtReference": "4A0795694",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Sentence Complete Release",
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -12154,7 +12154,7 @@
         "courtReference": "4A0795695",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Sentence Complete Release",
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
