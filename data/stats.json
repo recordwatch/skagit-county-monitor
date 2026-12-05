@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T16:11:16",
+  "generatedAt": "2026-12-04T17:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 850,
     "bookingsObserved": 647,
-    "releasesObserved": 680,
-    "inCustody": 170,
+    "releasesObserved": 681,
+    "inCustody": 169,
     "uniquePeople": 795
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-04",
       "booked": 5,
-      "released": 14
+      "released": 15
     }
   ],
   "topCharges": [
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1265,
+      "count": 1266,
       "pct": 48.5,
       "label": "Skagit County Superior Court"
     },
@@ -461,12 +461,12 @@
     {
       "name": "Own Recognizance Release",
       "count": 848,
-      "pct": 47.1
+      "pct": 47
     },
     {
       "name": "Sentence Complete Release",
-      "count": 185,
-      "pct": 10.3
+      "count": 187,
+      "pct": 10.4
     },
     {
       "name": "Serving Commit",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,12 +548,12 @@
     {
       "name": "K",
       "count": 20,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 13,
-      "pct": 8.2
+      "count": 14,
+      "pct": 8.8
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 17.6
+      "pct": 17.5
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 671,
+      "count": 670,
       "pct": 94.6
     },
     {
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 639,
-    "observed": 41,
+    "observed": 42,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 677,
+    "releasedCount": 678,
     "medianDays": 1.6,
     "meanDays": 32.9,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 249
+        "count": 250
       },
       {
         "label": "1–3 days",
@@ -638,15 +638,15 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 53.1,
+    "currentMedianDaysHeld": 53.2,
     "currentLongestDaysHeld": 1023
   },
   "bond": {
-    "withBond": 113,
+    "withBond": 112,
     "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17984000
+    "totalBond": 17964000
   },
   "chargesPerBooking": 3.1
 }

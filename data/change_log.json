@@ -5,7 +5,7 @@
     "name": "PEREA-LOPEZ, ROMALDO",
     "bookedAt": "2026-12-04T13:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
@@ -42,7 +42,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -263,10 +263,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T01:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T17:11:14",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -44834,7 +44834,7 @@
     "nameNumber": "626930",
     "name": "CRANE, NATHAN REES",
     "bookedAt": "2026-07-10T15:00:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-04T16:38:35",
     "location": "K101",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
@@ -44845,7 +44845,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ANIMAL CRUELTY 1ST",
@@ -44853,9 +44853,21 @@
         "incident": "26-M04242",
         "court": "SC",
         "courtReference": "26-1-00196-29",
-        "bailAmount": 20000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2026-03-29T00:00:00",
+        "incident": "26-M04242",
+        "court": "SC",
+        "courtReference": "26-1-00196-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
