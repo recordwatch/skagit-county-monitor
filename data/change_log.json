@@ -1,5 +1,54 @@
 [
   {
+    "id": "58897-20261204192500",
+    "nameNumber": "58897",
+    "name": "COOK, JASON WAYNE",
+    "bookedAt": "2026-12-04T19:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-04T18:56:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+        "offenseDate": "2026-12-04T18:56:00",
+        "incident": "26-M17694",
+        "court": "MVMC",
+        "courtReference": "6A0426450",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-04T18:56:00",
+        "incident": "26-M17694",
+        "court": "MVMC",
+        "courtReference": "6A0426450",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T21:11:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "607040-20261204145000",
     "nameNumber": "607040",
     "name": "LI, YUN",
@@ -5712,10 +5761,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T10:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-04T21:11:13",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -18594,7 +18643,7 @@
     "nameNumber": "88370",
     "name": "WEIDE, BRADLEY TAYLOR",
     "bookedAt": "2026-11-04T14:55:00",
-    "scheduledRelease": "2026-12-04T12:00:35",
+    "scheduledRelease": "2026-12-04T20:43:55",
     "location": "P201",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "DUI WARRANT ARREST",
