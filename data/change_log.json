@@ -1,5 +1,126 @@
 [
   {
+    "id": "185166-20261205035500",
+    "nameNumber": "185166",
+    "name": "ESQUIVEL-BERNAL, OSCAR",
+    "bookedAt": "2026-12-05T03:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-05T03:14:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 24000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-05T03:14:00",
+        "incident": "26-B08716",
+        "court": "BMC",
+        "courtReference": "6A0419659",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2026-11-23T00:00:00",
+        "incident": "26-W05446",
+        "court": "SC",
+        "courtReference": "26-1-00633-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-11-23T00:00:00",
+        "incident": "26-W05446",
+        "court": "SC",
+        "courtReference": "26-1-00633-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PHYSICAL CONT VEH UNDR INFLUEN",
+        "offenseDate": "2026-04-21T00:00:00",
+        "incident": "26-B02918",
+        "court": "BMC",
+        "courtReference": "6A0221615",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": "2025-10-29T00:00:00",
+        "incident": "25-M17436",
+        "court": "MVMC",
+        "courtReference": "5A0886891",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-05-12T00:00:00",
+        "incident": "26-M06700",
+        "court": "MVMC",
+        "courtReference": "6A0316025",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2025-10-07T00:00:00",
+        "incident": "25-B07552",
+        "court": "BMC",
+        "courtReference": "5A0848085",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-04-21T00:00:00",
+        "incident": "26-B02918",
+        "court": "BMC",
+        "courtReference": "6A0221616",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T06:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "424709-20261205033000",
     "nameNumber": "424709",
     "name": "MARLEY, MALLARI KATHRYN",
@@ -152,7 +273,7 @@
     "name": "CANCHORICA-UCHUYPOMA, YERSI JHORDAN",
     "bookedAt": "2026-12-05T01:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
