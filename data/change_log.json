@@ -6,17 +6,30 @@
     "bookedAt": "2026-12-05T04:00:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-05T02:07:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T01:51:00",
+        "incident": "26-14558",
+        "court": "DC",
+        "courtReference": "6A0449502",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-05T07:11:20",
     "releasedAt": null,
@@ -248,7 +261,7 @@
     "name": "BURTON, JOSHUA EUGENE",
     "bookedAt": "2026-12-05T02:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -847,7 +860,7 @@
     "name": "TENNYSON, BRITNEY LYNN",
     "bookedAt": "2026-12-04T09:00:00",
     "scheduledRelease": null,
-    "location": "J211",
+    "location": "J206",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
