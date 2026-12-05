@@ -1,5 +1,29 @@
 [
   {
+    "id": "8568-20261204222000",
+    "nameNumber": "8568",
+    "name": "JOHNSON, JACKIE JO",
+    "bookedAt": "2026-12-04T22:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-04T21:34:41",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T23:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "637554-20261204195400",
     "nameNumber": "637554",
     "name": "HARPER, MICHAEL SHANE",
@@ -15,8 +39,33 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-04T19:21:00",
+        "incident": "26-M17695",
+        "court": "MVMC",
+        "courtReference": "6A0405308",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-04T19:21:00",
+        "incident": "26-M17695",
+        "court": "MVMC",
+        "courtReference": "6A0405308",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-04T22:11:20",
     "releasedAt": null,
@@ -8028,7 +8077,7 @@
     "name": "PAVLIUK, DMYTRO D",
     "bookedAt": "2026-11-19T14:20:00",
     "scheduledRelease": "2027-02-16T14:20:00",
-    "location": "P204",
+    "location": "P203",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [

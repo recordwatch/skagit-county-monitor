@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T22:11:20",
+  "generatedAt": "2026-12-04T23:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 853,
-    "bookingsObserved": 650,
+    "bookingsTracked": 854,
+    "bookingsObserved": 651,
     "releasesObserved": 683,
-    "inCustody": 170,
-    "uniquePeople": 797
+    "inCustody": 171,
+    "uniquePeople": 798
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 8,
+      "booked": 9,
       "released": 17
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 167,
+      "count": 168,
       "pct": 6.4
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 189,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 178,
-      "pct": 21,
+      "pct": 20.9,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 101,
-      "pct": 11.9,
+      "count": 102,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 295,
+      "count": 297,
       "pct": 11.3,
       "label": "Mount Vernon Municipal Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 167,
-      "pct": 19.7
+      "count": 168,
+      "pct": 19.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 110,
-      "pct": 13
+      "pct": 12.9
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 675,
+      "count": 677,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 52,
-    "currentLongestDaysHeld": 1023.2
+    "currentMedianDaysHeld": 50.6,
+    "currentLongestDaysHeld": 1023.3
   },
   "bond": {
-    "withBond": 112,
+    "withBond": 113,
     "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17897500
+    "totalBond": 17899500
   },
   "chargesPerBooking": 3.1
 }
