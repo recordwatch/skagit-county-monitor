@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T13:11:14",
+  "generatedAt": "2026-12-05T14:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 862,
-    "bookingsObserved": 659,
+    "bookingsTracked": 863,
+    "bookingsObserved": 660,
     "releasesObserved": 684,
-    "inCustody": 178,
-    "uniquePeople": 805
+    "inCustody": 179,
+    "uniquePeople": 806
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 7,
+      "booked": 8,
       "released": 0
     }
   ],
@@ -227,12 +227,12 @@
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 38,
-      "pct": 1.4
+      "name": "RESISTING ARREST",
+      "count": 39,
+      "pct": 1.5
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 38,
       "pct": 1.4
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 189,
-      "pct": 22,
+      "count": 190,
+      "pct": 22.1,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 137,
-      "pct": 16,
+      "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 76,
-      "pct": 8.9,
+      "pct": 8.8,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1278,
-      "pct": 48.2,
+      "count": 1280,
+      "pct": 48.3,
       "label": "Skagit County Superior Court"
     },
     {
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 143,
-      "pct": 16.7
+      "count": 144,
+      "pct": 16.8
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 43.8,
-    "currentLongestDaysHeld": 1023.8
+    "currentMedianDaysHeld": 42.7,
+    "currentLongestDaysHeld": 1023.9
   },
   "bond": {
     "withBond": 116,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 40000,
     "maxBond": 1350000,
     "totalBond": 17951500
