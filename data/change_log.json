@@ -10,7 +10,7 @@
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
       {
-        "arrestDate": "2026-12-05T13:29:57",
+        "arrestDate": "2026-12-05T11:52:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -18,7 +18,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "MAL MISCH 1ST DEG",
+        "description": "MAL MISCH 1ST >5000",
         "offenseDate": "2026-12-05T12:20:00",
         "incident": "26-M17723",
         "court": "SC",
@@ -2717,7 +2717,7 @@
     "name": "SHAW, DALE ROBERT",
     "bookedAt": "2026-12-02T13:20:00",
     "scheduledRelease": null,
-    "location": "P208",
+    "location": "P204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -3316,7 +3316,7 @@
     "name": "KHAN, MOHAMMED IMTIYAAZ",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
-    "location": "K206",
+    "location": "K205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -18421,7 +18421,7 @@
     "nameNumber": "672334",
     "name": "PELTIER, BRADLEY GARDNER",
     "bookedAt": "2026-11-05T16:00:00",
-    "scheduledRelease": "2026-12-05T16:00:00",
+    "scheduledRelease": "2026-12-05T14:54:16",
     "location": "P206",
     "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "PAROLE/PROB VIOLATION",
@@ -18442,7 +18442,7 @@
         "courtReference": "23-1-00847-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "PAROLE/PROB VIOLATION",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -18454,7 +18454,7 @@
         "courtReference": "23-1-00847-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "PAROLE/PROB VIOLATION",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -18466,7 +18466,7 @@
         "courtReference": "23-1-00847-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "PAROLE/PROB VIOLATION",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -18478,7 +18478,7 @@
         "courtReference": "23-1-00847-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "PAROLE/PROB VIOLATION",
         "agency": "SKAGIT COUNTY JAIL"
       }
@@ -46875,7 +46875,7 @@
     "name": "DELAFUENTE, LORENZO EZEKIEL",
     "bookedAt": "2026-06-24T19:15:00",
     "scheduledRelease": null,
-    "location": "K205",
+    "location": "M110",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [

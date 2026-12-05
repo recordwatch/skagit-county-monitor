@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:11:16",
+  "generatedAt": "2026-12-05T15:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 863,
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 188,
-      "pct": 10.3
+      "count": 192,
+      "pct": 10.5
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 147,
-      "pct": 8.1
+      "count": 143,
+      "pct": 7.8
     },
     {
       "name": "Dept Of Corrections Release",
@@ -547,13 +547,13 @@
     },
     {
       "name": "K",
-      "count": 19,
-      "pct": 11.2
+      "count": 18,
+      "pct": 10.7
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 5.9
+      "count": 11,
+      "pct": 6.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
