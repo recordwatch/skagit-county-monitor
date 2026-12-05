@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:11:15",
+  "generatedAt": "2026-12-05T10:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 862,
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 181,
-      "pct": 21.1,
+      "count": 180,
+      "pct": 21,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 104,
-      "pct": 12.1,
+      "count": 105,
+      "pct": 12.2,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 170,
-      "pct": 19.8
+      "count": 169,
+      "pct": 19.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 131,
-      "pct": 15.3
+      "count": 132,
+      "pct": 15.4
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 7.8
+      "count": 14,
+      "pct": 8.4
     },
     {
       "name": "K",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 18,
-      "pct": 10.8
+      "count": 16,
+      "pct": 9.6
     },
     {
       "name": "P",
-      "count": 28,
-      "pct": 16.9
+      "count": 30,
+      "pct": 18
     },
     {
       "name": "Q",
       "count": 24,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "R",
