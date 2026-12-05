@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T21:11:13",
+  "generatedAt": "2026-12-04T22:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 852,
-    "bookingsObserved": 649,
+    "bookingsTracked": 853,
+    "bookingsObserved": 650,
     "releasesObserved": 683,
-    "inCustody": 169,
+    "inCustody": 170,
     "uniquePeople": 797
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 7,
+      "booked": 8,
       "released": 17
     }
   ],
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 188,
-      "pct": 22.2,
+      "count": 189,
+      "pct": 22.3,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 166,
-      "pct": 19.6
+      "count": 167,
+      "pct": 19.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 53.3,
+    "currentMedianDaysHeld": 52,
     "currentLongestDaysHeld": 1023.2
   },
   "bond": {
     "withBond": 112,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17897500
