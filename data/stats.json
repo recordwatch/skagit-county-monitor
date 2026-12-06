@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T19:11:16",
+  "generatedAt": "2026-12-05T20:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 864,
-    "bookingsObserved": 661,
+    "bookingsTracked": 865,
+    "bookingsObserved": 662,
     "releasesObserved": 687,
-    "inCustody": 177,
+    "inCustody": 178,
     "uniquePeople": 807
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 9,
+      "booked": 10,
       "released": 3
     }
   ],
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 29,
-      "pct": 3.4,
+      "count": 30,
+      "pct": 3.5,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 169,
+      "count": 170,
       "pct": 19.7
     },
     {
@@ -409,7 +409,7 @@
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 65,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -419,7 +419,7 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 34,
-      "pct": 4
+      "pct": 3.9
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 45.3,
+    "currentMedianDaysHeld": 44.1,
     "currentLongestDaysHeld": 1024.1
   },
   "bond": {
     "withBond": 116,
-    "noBond": 61,
+    "noBond": 62,
     "medianBond": 40000,
     "maxBond": 1350000,
     "totalBond": 17951500

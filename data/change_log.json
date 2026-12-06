@@ -1,5 +1,29 @@
 [
   {
+    "id": "319370-20261205190000",
+    "nameNumber": "319370",
+    "name": "WILBUR, SEAN ANTHONY",
+    "bookedAt": "2026-12-05T19:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-05T18:23:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T20:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "721180-20261205142000",
     "nameNumber": "721180",
     "name": "SHARK, AUSTIN MICHEAL",
