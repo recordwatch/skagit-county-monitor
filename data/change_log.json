@@ -1,11 +1,35 @@
 [
   {
+    "id": "721180-20261205142000",
+    "nameNumber": "721180",
+    "name": "SHARK, AUSTIN MICHEAL",
+    "bookedAt": "2026-12-05T14:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T16:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "100097-20261205122000",
     "nameNumber": "100097",
     "name": "VINCENT, TREVOR ASHLEY",
     "bookedAt": "2026-12-05T12:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -3316,7 +3340,7 @@
     "name": "KHAN, MOHAMMED IMTIYAAZ",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
-    "location": "K205",
+    "location": "K206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -8859,7 +8883,7 @@
     "name": "SELL, KENNETH LEE DERRICK",
     "bookedAt": "2026-11-19T12:55:00",
     "scheduledRelease": null,
-    "location": "P208",
+    "location": "P206",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -18483,10 +18507,10 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-05T19:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-05T16:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
