@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T05:11:17",
+  "generatedAt": "2026-12-06T06:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 870,
-    "bookingsObserved": 667,
+    "bookingsTracked": 871,
+    "bookingsObserved": 668,
     "releasesObserved": 687,
-    "inCustody": 183,
-    "uniquePeople": 812
+    "inCustody": 184,
+    "uniquePeople": 813
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 217,
-      "pct": 8.1
+      "count": 218,
+      "pct": 8.2
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 192,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 138,
-      "pct": 15.9,
+      "count": 139,
+      "pct": 16,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 480,
+      "count": 481,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 70,
-      "pct": 8.1
+      "count": 71,
+      "pct": 8.2
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -567,23 +567,23 @@
     },
     {
       "name": "N",
-      "count": 22,
-      "pct": 12.6
+      "count": 23,
+      "pct": 13.1
     },
     {
       "name": "P",
       "count": 29,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "Q",
       "count": 24,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     }
   ],
   "bailTypes": [
@@ -604,8 +604,8 @@
     }
   ],
   "releaseSources": {
-    "official": 672,
-    "observed": 15,
+    "official": 675,
+    "observed": 12,
     "reportOnly": 40
   },
   "stay": {
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 39.5,
-    "currentLongestDaysHeld": 1024.5
+    "currentMedianDaysHeld": 39,
+    "currentLongestDaysHeld": 1024.6
   },
   "bond": {
     "withBond": 120,
-    "noBond": 63,
+    "noBond": 64,
     "medianBond": 35000,
     "maxBond": 1350000,
     "totalBond": 17965000
