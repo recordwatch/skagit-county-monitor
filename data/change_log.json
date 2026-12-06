@@ -1,5 +1,42 @@
 [
   {
+    "id": "707600-20261205212500",
+    "nameNumber": "707600",
+    "name": "FLORES-GONZALEZ, RICARDO",
+    "bookedAt": "2026-12-05T21:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-05T20:03:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T20:06:00",
+        "incident": "26-M17738",
+        "court": "MVMC",
+        "courtReference": "6A0405309",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T00:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "717754-20261205203500",
     "nameNumber": "717754",
     "name": "JUAREZ-LOPEZ, ISRAEL",
@@ -54,7 +91,7 @@
     "name": "LUND, JOHN RYAN",
     "bookedAt": "2026-12-05T20:06:00",
     "scheduledRelease": "2026-12-08T04:06:00",
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -21934,7 +21971,7 @@
     "nameNumber": "184936",
     "name": "BEGAY, AARON LARRY",
     "bookedAt": "2026-10-30T23:30:00",
-    "scheduledRelease": "2026-12-05T23:30:00",
+    "scheduledRelease": "2026-12-05T23:45:09",
     "location": "Q202",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -22068,7 +22105,7 @@
         "courtReference": "6A0349043",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -22080,7 +22117,7 @@
         "courtReference": "6A0325791",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -22092,7 +22129,7 @@
         "courtReference": "4A0627400",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
