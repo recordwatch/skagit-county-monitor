@@ -5,7 +5,7 @@
     "name": "GARCIA-GONZALEZ, LORENA",
     "bookedAt": "2026-12-06T01:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R205",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -90,7 +90,7 @@
     "name": "ROJAS-MARTINEZ, SALVADOR",
     "bookedAt": "2026-12-06T01:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N207",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
