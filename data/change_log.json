@@ -5,7 +5,7 @@
     "name": "FLORES-GONZALEZ, RICARDO",
     "bookedAt": "2026-12-05T21:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -42,7 +42,7 @@
     "name": "JUAREZ-LOPEZ, ISRAEL",
     "bookedAt": "2026-12-05T20:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -90,14 +90,14 @@
     "nameNumber": "125621",
     "name": "LUND, JOHN RYAN",
     "bookedAt": "2026-12-05T20:06:00",
-    "scheduledRelease": "2026-12-08T04:06:00",
+    "scheduledRelease": "2026-12-07T16:06:00",
     "location": "N202",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
-    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-05T19:21:00",
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
@@ -112,7 +112,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
@@ -124,7 +124,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
@@ -136,7 +136,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
@@ -147,8 +147,8 @@
         "courtReference": "5A0155457",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
@@ -160,7 +160,7 @@
         "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
@@ -172,7 +172,7 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
