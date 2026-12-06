@@ -4,8 +4,8 @@
     "nameNumber": "721180",
     "name": "SHARK, AUSTIN MICHEAL",
     "bookedAt": "2026-12-05T14:20:00",
-    "scheduledRelease": "2026-12-08T14:20:00",
-    "location": null,
+    "scheduledRelease": "2026-12-07T20:20:00",
+    "location": "N204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -25,7 +25,7 @@
         "courtReference": "6A0330520",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:11:16",
+  "generatedAt": "2026-12-05T18:08:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 864,
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 143,
-      "pct": 7.8
+      "count": 144,
+      "pct": 7.9
     },
     {
       "name": "Dept Of Corrections Release",
@@ -486,7 +486,7 @@
     {
       "name": "Dismissed",
       "count": 116,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "Amended",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,12 +543,12 @@
     {
       "name": "J",
       "count": 14,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "K",
       "count": 18,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "M",
@@ -567,23 +567,23 @@
     },
     {
       "name": "N",
-      "count": 19,
-      "pct": 11.2
+      "count": 20,
+      "pct": 11.8
     },
     {
       "name": "P",
       "count": 29,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "Q",
       "count": 24,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 9.5
+      "pct": 9.4
     }
   ],
   "bailTypes": [
@@ -638,8 +638,8 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 42.8,
-    "currentLongestDaysHeld": 1024
+    "currentMedianDaysHeld": 42.9,
+    "currentLongestDaysHeld": 1024.1
   },
   "bond": {
     "withBond": 116,
