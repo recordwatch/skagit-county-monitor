@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T11:11:13",
+  "generatedAt": "2026-12-06T12:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 871,
-    "bookingsObserved": 668,
+    "bookingsTracked": 872,
+    "bookingsObserved": 669,
     "releasesObserved": 687,
-    "inCustody": 184,
-    "uniquePeople": 813
+    "inCustody": 185,
+    "uniquePeople": 814
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 133,
+      "count": 134,
       "pct": 5
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 30,
-      "pct": 3.5,
+      "count": 31,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "TC",
-      "count": 21,
+      "count": 22,
       "pct": 0.8,
       "label": "TC"
     },
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 132,
-      "pct": 15.2
+      "count": 133,
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -414,7 +414,7 @@
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 36,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 703,
-      "pct": 94.7
+      "count": 704,
+      "pct": 94.8
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 39.2,
+    "currentMedianDaysHeld": 38.7,
     "currentLongestDaysHeld": 1024.8
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 64,
     "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 17965000
+    "totalBond": 17966500
   },
   "chargesPerBooking": 3.1
 }
