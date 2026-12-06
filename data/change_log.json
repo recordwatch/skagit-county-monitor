@@ -1,5 +1,90 @@
 [
   {
+    "id": "461220-20261206014500",
+    "nameNumber": "461220",
+    "name": "GARCIA-GONZALEZ, LORENA",
+    "bookedAt": "2026-12-06T01:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-05T23:20:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T02:43:33",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "692606-20261206013000",
+    "nameNumber": "692606",
+    "name": "ROJAS-MARTINEZ, SALVADOR",
+    "bookedAt": "2026-12-06T01:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-05T23:19:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T23:19:00",
+        "incident": "26-14580",
+        "court": "DC",
+        "courtReference": "6A0449655",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-05T23:19:00",
+        "incident": "26-14580",
+        "court": "DC",
+        "courtReference": "6A0449655",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2025-05-18T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "5A0024146",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T02:43:33",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "707600-20261205212500",
     "nameNumber": "707600",
     "name": "FLORES-GONZALEZ, RICARDO",

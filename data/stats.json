@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T02:11:14",
+  "generatedAt": "2026-12-06T02:43:33",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 868,
-    "bookingsObserved": 665,
+    "bookingsTracked": 870,
+    "bookingsObserved": 667,
     "releasesObserved": 687,
-    "inCustody": 181,
-    "uniquePeople": 810
+    "inCustody": 183,
+    "uniquePeople": 812
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 0,
+      "booked": 2,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 215,
+      "count": 216,
       "pct": 8.1
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 125,
+      "count": 126,
       "pct": 4.7
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 60,
+      "count": 61,
       "pct": 2.3
     },
     {
@@ -271,20 +271,20 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 181,
-      "pct": 20.9,
+      "count": 182,
+      "pct": 21,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 137,
+      "count": 138,
       "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 106,
-      "pct": 12.3,
+      "pct": 12.2,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 35,
-      "pct": 4.1,
+      "pct": 4,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SC",
       "count": 1280,
-      "pct": 48.1,
+      "pct": 48,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 472,
-      "pct": 17.7,
+      "count": 475,
+      "pct": 17.8,
       "label": "Skagit County District Court"
     },
     {
@@ -384,17 +384,17 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 171,
-      "pct": 19.8
+      "pct": 19.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 144,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 132,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 68,
-      "pct": 7.9
+      "count": 70,
+      "pct": 8.1
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 698,
+      "count": 699,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 39.6,
+    "currentMedianDaysHeld": 39.4,
     "currentLongestDaysHeld": 1024.4
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 63,
-    "medianBond": 37500,
+    "withBond": 119,
+    "noBond": 64,
+    "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 17959000
+    "totalBond": 17961500
   },
   "chargesPerBooking": 3.1
 }
