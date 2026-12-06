@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:11:15",
+  "generatedAt": "2026-12-05T17:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 864,
@@ -227,14 +227,14 @@
       "pct": 1.5
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 39,
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 38,
-      "pct": 1.4
+      "name": "RESISTING ARREST",
+      "count": 39,
+      "pct": 1.5
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 190,
-      "pct": 22.1,
+      "count": 191,
+      "pct": 22.2,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 180,
-      "pct": 21,
+      "pct": 20.9,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 64,
-      "pct": 7.5,
+      "pct": 7.4,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1280,
-      "pct": 48.3,
+      "pct": 48.2,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 307,
+      "count": 308,
       "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
@@ -389,12 +389,12 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 144,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 132,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 64,
-      "pct": 7.5
+      "count": 65,
+      "pct": 7.6
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 692,
-      "pct": 94.8
+      "count": 691,
+      "pct": 94.7
     },
     {
       "name": "SCRAM With Bail",
@@ -599,8 +599,8 @@
     },
     {
       "name": "Cash Only",
-      "count": 5,
-      "pct": 0.7
+      "count": 6,
+      "pct": 0.8
     }
   ],
   "releaseSources": {

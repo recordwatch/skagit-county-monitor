@@ -4,19 +4,32 @@
     "nameNumber": "721180",
     "name": "SHARK, AUSTIN MICHEAL",
     "bookedAt": "2026-12-05T14:20:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-08T14:20:00",
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-05T14:20:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-07-01T00:00:00",
+        "incident": "26-M09586",
+        "court": "MVMC",
+        "courtReference": "6A0330520",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-05T16:11:15",
     "releasedAt": null,
@@ -141,7 +154,7 @@
       },
       {
         "description": "IDENTITY THEFT 2ND",
-        "offenseDate": "2026-11-23T00:00:00",
+        "offenseDate": "2026-11-10T00:00:00",
         "incident": "26-W05446",
         "court": "SC",
         "courtReference": "26-1-00633-29",
@@ -153,7 +166,7 @@
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-        "offenseDate": "2026-11-23T00:00:00",
+        "offenseDate": "2026-11-10T00:00:00",
         "incident": "26-W05446",
         "court": "SC",
         "courtReference": "26-1-00633-29",
@@ -194,7 +207,7 @@
         "court": "MVMC",
         "courtReference": "6A0316025",
         "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
@@ -774,7 +787,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": null,
-    "location": "N202",
+    "location": "N203",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
