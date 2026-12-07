@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:20:46",
+  "generatedAt": "2026-12-07T03:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 873,
@@ -174,7 +174,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 149,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -183,8 +183,8 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 126,
-      "pct": 4.7
+      "count": 129,
+      "pct": 4.8
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -208,7 +208,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 46,
+      "count": 47,
       "pct": 1.7
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 39,
+      "count": 40,
       "pct": 1.5
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1284,
-      "pct": 48,
+      "count": 1287,
+      "pct": 47.9,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 481,
-      "pct": 18,
+      "pct": 17.9,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 312,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "OTHR",
       "count": 130,
-      "pct": 4.9,
+      "pct": 4.8,
       "label": "Other"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 79,
-      "pct": 3,
+      "count": 85,
+      "pct": 3.2,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 704,
-      "pct": 94.6
+      "count": 711,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
@@ -599,8 +599,8 @@
     },
     {
       "name": "Cash Only",
-      "count": 7,
-      "pct": 0.9
+      "count": 9,
+      "pct": 1.2
     }
   ],
   "releaseSources": {
@@ -638,15 +638,15 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 39.8,
+    "currentMedianDaysHeld": 39.9,
     "currentLongestDaysHeld": 1025.4
   },
   "bond": {
-    "withBond": 121,
-    "noBond": 63,
+    "withBond": 122,
+    "noBond": 62,
     "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 17967000
+    "totalBond": 18068500
   },
   "chargesPerBooking": 3.1
 }
