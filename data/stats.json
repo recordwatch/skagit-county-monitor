@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:11:21",
+  "generatedAt": "2026-12-07T05:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 873,
@@ -212,13 +212,13 @@
       "pct": 1.7
     },
     {
-      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "name": "RESISTING ARREST",
       "count": 43,
       "pct": 1.6
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 42,
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 43,
       "pct": 1.6
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1287,
+      "count": 1286,
       "pct": 47.8,
       "label": "Skagit County Superior Court"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 89,
+      "count": 90,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -567,23 +567,23 @@
     },
     {
       "name": "N",
-      "count": 22,
-      "pct": 12.6
+      "count": 23,
+      "pct": 13.1
     },
     {
       "name": "P",
       "count": 29,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "Q",
       "count": 24,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     }
   ],
   "bailTypes": [
@@ -646,7 +646,7 @@
     "noBond": 62,
     "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 18088500
+    "totalBond": 18098500
   },
   "chargesPerBooking": 3.1
 }

@@ -5,7 +5,7 @@
     "name": "SAM, ADAM EVERETT",
     "bookedAt": "2026-12-07T01:36:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -15,7 +15,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 121500,
+    "bondTotal": 131500,
     "charges": [
       {
         "description": "RESISTING ARREST",
@@ -54,12 +54,12 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
       {
-        "description": "MATERIAL WITNESS",
-        "offenseDate": "2000-10-27T00:00:00",
-        "incident": null,
-        "court": "SC",
-        "courtReference": "26-1-00005-29",
-        "bailAmount": 50000,
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-01-06T00:00:00",
+        "incident": "25-W06369",
+        "court": "SWMC",
+        "courtReference": "6a0098602",
+        "bailAmount": 10000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -67,11 +67,11 @@
       },
       {
         "description": "MATERIAL WITNESS",
-        "offenseDate": "2026-12-07T01:36:00",
+        "offenseDate": "2026-10-27T00:00:00",
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00005-29",
-        "bailAmount": null,
+        "bailAmount": 50000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -139,7 +139,7 @@
       },
       {
         "description": "FT OBEY POLICE OFFICER",
-        "offenseDate": null,
+        "offenseDate": "2026-09-03T00:00:00",
         "incident": "26-W04276",
         "court": "SWMC",
         "courtReference": "6A0152875",
