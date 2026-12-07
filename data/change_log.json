@@ -418,7 +418,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -426,8 +426,8 @@
         "incident": "26-SP1901",
         "court": "TC",
         "courtReference": "6A0446613",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 2500,
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
