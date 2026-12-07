@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T10:11:16",
+  "generatedAt": "2026-12-07T11:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 873,
-    "bookingsObserved": 670,
+    "bookingsTracked": 874,
+    "bookingsObserved": 671,
     "releasesObserved": 690,
-    "inCustody": 183,
-    "uniquePeople": 815
+    "inCustody": 184,
+    "uniquePeople": 816
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 177,
-      "pct": 6.6
+      "count": 176,
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 134,
+      "count": 135,
       "pct": 5
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 90,
-      "pct": 3.3
+      "count": 91,
+      "pct": 3.4
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -228,8 +228,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 41,
-      "pct": 1.5
+      "count": 42,
+      "pct": 1.6
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 35,
-      "pct": 4,
+      "count": 36,
+      "pct": 4.1,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "OTHR",
-      "count": 130,
-      "pct": 4.8,
+      "count": 131,
+      "pct": 4.9,
       "label": "Other"
     },
     {
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 110,
-      "pct": 12.7
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -418,8 +418,8 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 34,
-      "pct": 3.9
+      "count": 35,
+      "pct": 4
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 15,
-      "pct": 8.6
+      "count": 14,
+      "pct": 8
     },
     {
       "name": "K",
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 11,
-      "pct": 6.3
+      "count": 12,
+      "pct": 6.9
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 40.7,
-    "currentLongestDaysHeld": 1025.7
+    "currentMedianDaysHeld": 40.2,
+    "currentLongestDaysHeld": 1025.8
   },
   "bond": {
     "withBond": 122,
-    "noBond": 61,
+    "noBond": 62,
     "medianBond": 35000,
     "maxBond": 1350000,
     "totalBond": 18098500
