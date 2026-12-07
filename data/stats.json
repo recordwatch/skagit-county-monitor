@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:11:18",
+  "generatedAt": "2026-12-07T12:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 874,
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 176,
-      "pct": 6.5
+      "count": 177,
+      "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -460,28 +460,28 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 848,
-      "pct": 46.4
+      "count": 861,
+      "pct": 46.7
     },
     {
       "name": "Sentence Complete Release",
       "count": 195,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "Declined To Prosecute",
-      "count": 148,
-      "pct": 8.1
+      "count": 151,
+      "pct": 8.2
     },
     {
       "name": "Serving Commit",
       "count": 142,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 118,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "Dismissed",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 715,
-      "pct": 94.5
+      "count": 707,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1025.8
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 62,
-    "medianBond": 35000,
+    "withBond": 118,
+    "noBond": 66,
+    "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18098500
+    "totalBond": 18089500
   },
   "chargesPerBooking": 3.1
 }
