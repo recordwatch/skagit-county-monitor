@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T06:11:16",
+  "generatedAt": "2026-12-07T07:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 873,
     "bookingsObserved": 670,
-    "releasesObserved": 689,
-    "inCustody": 184,
+    "releasesObserved": 690,
+    "inCustody": 183,
     "uniquePeople": 815
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-07",
       "booked": 1,
-      "released": 0
+      "released": 1
     }
   ],
   "topCharges": [
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 9.7
+      "pct": 9.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -557,8 +557,8 @@
     },
     {
       "name": "MALE INMATE WORKER (E103)",
-      "count": 3,
-      "pct": 1.7
+      "count": 2,
+      "pct": 1.1
     },
     {
       "name": "MALE WORK RELEASE (E102)",
@@ -568,22 +568,22 @@
     {
       "name": "N",
       "count": 23,
-      "pct": 13.1
+      "pct": 13.2
     },
     {
       "name": "P",
       "count": 29,
-      "pct": 16.6
+      "pct": 16.7
     },
     {
       "name": "Q",
       "count": 24,
-      "pct": 13.7
+      "pct": 13.8
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 9.7
+      "pct": 9.8
     }
   ],
   "bailTypes": [
@@ -605,13 +605,13 @@
   ],
   "releaseSources": {
     "official": 677,
-    "observed": 12,
+    "observed": 13,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 686,
+    "releasedCount": 687,
     "medianDays": 1.6,
-    "meanDays": 32.8,
+    "meanDays": 32.7,
     "buckets": [
       {
         "label": "< 1 day",
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 55
+        "count": 56
       },
       {
         "label": "1–4 weeks",
@@ -638,12 +638,12 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 40,
+    "currentMedianDaysHeld": 40.6,
     "currentLongestDaysHeld": 1025.6
   },
   "bond": {
     "withBond": 122,
-    "noBond": 62,
+    "noBond": 61,
     "medianBond": 35000,
     "maxBond": 1350000,
     "totalBond": 18098500
