@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:11:17",
+  "generatedAt": "2026-12-07T04:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 873,
@@ -183,13 +183,13 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 129,
+      "count": 130,
       "pct": 4.8
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
       "count": 90,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -217,14 +217,14 @@
       "pct": 1.6
     },
     {
-      "name": "ATTEMPT TO ELUDE",
+      "name": "RESISTING ARREST",
       "count": 42,
       "pct": 1.6
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 41,
-      "pct": 1.5
+      "name": "ATTEMPT TO ELUDE",
+      "count": 42,
+      "pct": 1.6
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1287,
-      "pct": 47.9,
+      "pct": 47.8,
       "label": "Skagit County Superior Court"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 85,
-      "pct": 3.2,
+      "count": 89,
+      "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 711,
-      "pct": 94.4
+      "count": 715,
+      "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 39.9,
-    "currentLongestDaysHeld": 1025.4
+    "currentLongestDaysHeld": 1025.5
   },
   "bond": {
     "withBond": 122,
     "noBond": 62,
     "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 18068500
+    "totalBond": 18088500
   },
   "chargesPerBooking": 3.1
 }
