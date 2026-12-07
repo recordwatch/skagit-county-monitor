@@ -31,6 +31,19 @@ roster, tracks bookings and releases, and serves a static site.
 - "Name Number" is a **per-person** number (also the VINE offender ID). A
   booking's `id` is `<nameNumber>-<incarceration datetime digits>`; the
   roster and release report share it, so releases match exactly.
+- The county sometimes corrects an incarceration time after posting it
+  (earlier or later; once a year typed as 2004). People already in custody
+  are also matched by name number: a new time at or before the previous run
+  (`status.json` `lastUpdated`) updates `bookedAt` in place (the `id` keeps
+  the original time); a time after it is a new booking and the old one is
+  released. A blank or unparseable time keeps the booking and its last good
+  time. Release report rows are matched by the stored `id` or by the id of
+  the current `bookedAt`. A report row is not added as report-only when it's
+  the same stay as one we hold (same person, booked before we first saw ours
+  and released after ours began), which happens when the county corrects the
+  time after release. Before this (fixed 2026-12-07) corrections logged false
+  releases plus duplicates; the existing ones (7 groups, one a chain of 3,
+  and one report-only duplicate) are merged by `repairCorrectedBookings()`.
 - Dates are `HH:MM:SS MM/DD/YY` (2-digit year) Pacific; stored as
   `YYYY-MM-DDTHH:MM:SS`, so they sort as strings.
 - Charge columns are read **by header name**, because the release report
