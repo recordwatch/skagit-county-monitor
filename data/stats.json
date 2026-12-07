@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:11:18",
+  "generatedAt": "2026-12-07T13:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 874,
@@ -460,33 +460,33 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 861,
-      "pct": 46.7
+      "count": 876,
+      "pct": 47.1
     },
     {
       "name": "Sentence Complete Release",
       "count": 195,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "Declined To Prosecute",
       "count": 151,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "Serving Commit",
       "count": 142,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 118,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "Dismissed",
       "count": 116,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "Amended",
@@ -496,12 +496,12 @@
     {
       "name": "Bail Bond Release",
       "count": 79,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "Shuttle Release",
       "count": 38,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "Pending Transport",
@@ -516,7 +516,7 @@
     {
       "name": "Superior Court Summon Release",
       "count": 12,
-      "pct": 0.7
+      "pct": 0.6
     }
   ],
   "housingUnits": [
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -567,29 +567,29 @@
     },
     {
       "name": "N",
-      "count": 22,
-      "pct": 12.6
+      "count": 23,
+      "pct": 13.1
     },
     {
       "name": "P",
       "count": 29,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "R",
       "count": 17,
-      "pct": 9.8
+      "pct": 9.7
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 707,
+      "count": 702,
       "pct": 94.4
     },
     {
@@ -638,15 +638,15 @@
         "count": 44
       }
     ],
-    "currentMedianDaysHeld": 40.2,
+    "currentMedianDaysHeld": 40.3,
     "currentLongestDaysHeld": 1025.8
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 66,
-    "medianBond": 40000,
+    "withBond": 115,
+    "noBond": 69,
+    "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18089500
+    "totalBond": 18069000
   },
   "chargesPerBooking": 3.1
 }
