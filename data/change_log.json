@@ -18,18 +18,6 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "DWLS/R 3RD DEGREE",
-        "offenseDate": "2026-12-06T23:32:00",
-        "incident": "26-W05807",
-        "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SEDRO-WOOLLEY POLICE DEPT"
-      },
-      {
         "description": "RESISTING ARREST",
         "offenseDate": "2026-12-06T23:32:00",
         "incident": "26-W05807",
@@ -59,6 +47,18 @@
         "incident": "26-W05807",
         "court": "SC",
         "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "MATERIAL WITNESS",
+        "offenseDate": "2000-10-27T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "26-1-00005-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,

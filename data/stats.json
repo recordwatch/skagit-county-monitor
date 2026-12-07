@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:11:16",
+  "generatedAt": "2026-12-07T02:20:46",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 873,
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 127,
+      "count": 126,
       "pct": 4.7
     },
     {
