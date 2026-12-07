@@ -1372,8 +1372,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-04T21:11:13",
-    "releasedAt": "2026-12-06T17:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-06T16:30:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1839,8 +1839,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-03T16:11:19",
-    "releasedAt": "2026-12-06T16:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-06T15:10:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
