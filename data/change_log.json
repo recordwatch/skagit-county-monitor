@@ -782,7 +782,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 5500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -790,8 +790,8 @@
         "incident": "25-M17830",
         "court": "MVMC",
         "courtReference": "5A0906880",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -802,8 +802,8 @@
         "incident": "25-M14606",
         "court": "MVMC",
         "courtReference": "5A0413438",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -814,8 +814,8 @@
         "incident": "25-M14502",
         "court": "MVMC",
         "courtReference": "5A0796016",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -828,7 +828,7 @@
         "courtReference": "5A0155457",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -838,8 +838,8 @@
         "incident": "24-11628",
         "court": "DC",
         "courtReference": "PA0009446",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -851,7 +851,7 @@
         "court": "DC",
         "courtReference": "PA0009446",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -960,10 +960,10 @@
         "offenseDate": "2026-12-05T12:20:00",
         "incident": "26-M17723",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00672-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -972,10 +972,10 @@
         "offenseDate": "2026-12-05T12:20:00",
         "incident": "26-M17723",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00672-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -1039,7 +1039,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 24000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -1047,9 +1047,9 @@
         "incident": "26-B08716",
         "court": "BMC",
         "courtReference": "6A0419659",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1083,9 +1083,9 @@
         "incident": "26-B02918",
         "court": "BMC",
         "courtReference": "6A0221615",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1095,9 +1095,9 @@
         "incident": "25-M17436",
         "court": "MVMC",
         "courtReference": "5A0886891",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1107,9 +1107,9 @@
         "incident": "26-M06700",
         "court": "MVMC",
         "courtReference": "6A0316025",
-        "bailAmount": 1000,
-        "bailType": "Cash Only",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1119,9 +1119,9 @@
         "incident": "25-B07552",
         "court": "BMC",
         "courtReference": "5A0848085",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1131,9 +1131,9 @@
         "incident": "26-B02918",
         "court": "BMC",
         "courtReference": "6A0221616",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -2882,79 +2882,6 @@
     "baseline": false
   },
   {
-    "id": "537161-20261202214000",
-    "nameNumber": "537161",
-    "name": "HINTON, REUBEN KENDALL",
-    "bookedAt": "2026-12-02T21:40:00",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "SKAGIT COUNTY JAIL",
-    "arrestType": "MISDEMEANOR WARRANT ARREST",
-    "arrests": [
-      {
-        "arrestDate": "2026-12-02T21:40:00",
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
-      }
-    ],
-    "bondTotal": 20500,
-    "charges": [
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "offenseDate": "2021-10-24T00:00:00",
-        "incident": "21-15315",
-        "court": "DC",
-        "courtReference": "1A0196461",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "offenseDate": "2021-10-24T00:00:00",
-        "incident": "21-15315",
-        "court": "DC",
-        "courtReference": "1A0196461",
-        "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
-      },
-      {
-        "description": "NO CONTACT/PROTECT ORDR VIOL",
-        "offenseDate": "2021-11-11T00:00:00",
-        "incident": "21-16198",
-        "court": "DC",
-        "courtReference": "C00067364",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
-      },
-      {
-        "description": "THEFT THIRD",
-        "offenseDate": "2019-12-18T00:00:00",
-        "incident": "19-W07083",
-        "court": "SWMC",
-        "courtReference": "SC0072213",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY JAIL"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-12-02T23:11:16",
-    "releasedAt": "2026-12-03T03:11:16",
-    "releaseSource": "observed",
-    "baseline": false
-  },
-  {
     "id": "279188-20261202202000",
     "nameNumber": "279188",
     "name": "SCHILLING, JACOB MILES",
@@ -3067,7 +2994,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -3075,9 +3002,9 @@
         "incident": "26-W05752",
         "court": "SWMC",
         "courtReference": "6A0448767",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -3101,11 +3028,11 @@
     "baseline": false
   },
   {
-    "id": "61985-20261202180000",
+    "id": "61985-20261202130000",
     "nameNumber": "61985",
     "name": "VIRDEN, JAMES JAY",
     "bookedAt": "2026-12-02T18:00:00",
-    "scheduledRelease": "2027-09-08T18:00:00",
+    "scheduledRelease": "2027-08-19T18:00:00",
     "location": "J111",
     "arrestingAgency": "SKAGIT COUNTY JAIL",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
@@ -3192,7 +3119,7 @@
       }
     ],
     "status": "in_custody",
-    "firstSeen": "2026-12-02T21:11:15",
+    "firstSeen": "2026-12-02T19:11:14",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -3295,7 +3222,7 @@
     "baseline": false
   },
   {
-    "id": "537161-20261202164000",
+    "id": "537161-20261202214000",
     "nameNumber": "537161",
     "name": "HINTON, REUBEN KENDALL",
     "bookedAt": "2026-12-02T16:40:00",
@@ -3362,7 +3289,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-12-03T03:11:16",
+    "firstSeen": "2026-12-02T23:11:16",
     "releasedAt": "2026-12-03T13:40:00",
     "releaseSource": "official",
     "baseline": false
@@ -3781,30 +3708,6 @@
     "firstSeen": "2026-12-02T16:11:18",
     "releasedAt": null,
     "releaseSource": null,
-    "baseline": false
-  },
-  {
-    "id": "61985-20261202130000",
-    "nameNumber": "61985",
-    "name": "VIRDEN, JAMES JAY",
-    "bookedAt": "2026-12-02T13:00:00",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
-    "arrests": [
-      {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
-      }
-    ],
-    "bondTotal": null,
-    "charges": [],
-    "status": "released",
-    "firstSeen": "2026-12-02T19:11:14",
-    "releasedAt": "2026-12-02T21:11:15",
-    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -6913,7 +6816,7 @@
     "baseline": false
   },
   {
-    "id": "63670-20261124171400",
+    "id": "63670-20261124160000",
     "nameNumber": "63670",
     "name": "DAY, CORINNE TUEFAWN",
     "bookedAt": "2026-11-24T17:14:00",
@@ -6956,7 +6859,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-24T23:11:17",
+    "firstSeen": "2026-11-24T19:59:01",
     "releasedAt": "2026-12-02T11:33:33",
     "releaseSource": "official",
     "baseline": false
@@ -7008,55 +6911,6 @@
     "firstSeen": "2026-11-24T18:11:17",
     "releasedAt": "2026-11-25T10:13:21",
     "releaseSource": "official",
-    "baseline": false
-  },
-  {
-    "id": "63670-20261124160000",
-    "nameNumber": "63670",
-    "name": "DAY, CORINNE TUEFAWN",
-    "bookedAt": "2026-11-24T16:00:00",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
-    "arrests": [
-      {
-        "arrestDate": "2026-11-24T16:33:00",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
-      }
-    ],
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "VIOL OF DV PROTECTION ORDER",
-        "offenseDate": "2026-11-24T16:33:00",
-        "incident": "26-SP1849",
-        "court": "TC",
-        "courtReference": "6A0445782",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
-      },
-      {
-        "description": "VIOL OF DV PROTECTION ORDER",
-        "offenseDate": "2026-11-24T16:33:00",
-        "incident": "26-SP1849",
-        "court": "TC",
-        "courtReference": "6A0445782",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-24T19:59:01",
-    "releasedAt": "2026-11-24T23:11:17",
-    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -10943,7 +10797,7 @@
     "baseline": false
   },
   {
-    "id": "743719-20261117124500",
+    "id": "743719-20261117122409",
     "nameNumber": "743719",
     "name": "ALCALA, ERICK",
     "bookedAt": "2026-11-17T12:45:00",
@@ -10974,83 +10828,9 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-17T16:11:16",
+    "firstSeen": "2026-11-17T13:11:19",
     "releasedAt": "2026-11-18T11:37:51",
     "releaseSource": "official",
-    "baseline": false
-  },
-  {
-    "id": "743719-20261117122409",
-    "nameNumber": "743719",
-    "name": "ALCALA, ERICK",
-    "bookedAt": "2026-11-17T12:24:09",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
-    "arrests": [
-      {
-        "arrestDate": "2026-11-17T12:34:41",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
-      }
-    ],
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "CARY/EXH/DRAW DANGEROUS WEAPON",
-        "offenseDate": "2026-11-17T12:37:25",
-        "incident": "26-M16897",
-        "court": "MVMC",
-        "courtReference": "6A0396173",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-17T13:11:19",
-    "releasedAt": "2026-11-17T14:11:14",
-    "releaseSource": "observed",
-    "baseline": false
-  },
-  {
-    "id": "743719-20261117120500",
-    "nameNumber": "743719",
-    "name": "ALCALA, ERICK",
-    "bookedAt": "2026-11-17T12:05:00",
-    "scheduledRelease": null,
-    "location": "M103",
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
-    "arrests": [
-      {
-        "arrestDate": "2026-11-17T12:34:41",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
-      }
-    ],
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "CARY/EXH/DRAW DANGEROUS WEAPON",
-        "offenseDate": "2026-11-17T11:43:00",
-        "incident": "26-M16897",
-        "court": "MVMC",
-        "courtReference": "6A0396173",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-17T14:11:14",
-    "releasedAt": "2026-11-17T16:11:16",
-    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -19834,30 +19614,6 @@
     "baseline": false
   },
   {
-    "id": "703022-20261105104946",
-    "nameNumber": "703022",
-    "name": "CASTRO-PERALES, DIEGO",
-    "bookedAt": "2026-11-05T10:49:46",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
-    "arrests": [
-      {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
-      }
-    ],
-    "bondTotal": null,
-    "charges": [],
-    "status": "released",
-    "firstSeen": "2026-11-05T11:11:21",
-    "releasedAt": "2026-11-05T13:11:17",
-    "releaseSource": "observed",
-    "baseline": false
-  },
-  {
     "id": "346446-20261105100000",
     "nameNumber": "346446",
     "name": "DELAFUENTE, GRACIE MARIE",
@@ -19895,7 +19651,7 @@
     "baseline": false
   },
   {
-    "id": "703022-20261105092500",
+    "id": "703022-20261105104946",
     "nameNumber": "703022",
     "name": "CASTRO-PERALES, DIEGO",
     "bookedAt": "2026-11-05T09:25:00",
@@ -19950,7 +19706,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-05T13:11:17",
+    "firstSeen": "2026-11-05T11:11:21",
     "releasedAt": "2026-11-22T16:00:00",
     "releaseSource": "official",
     "baseline": false
@@ -31281,30 +31037,6 @@
     "id": "685982-20261015122103",
     "nameNumber": "685982",
     "name": "BENBROOK, SCOTT ALAN",
-    "bookedAt": "2026-10-15T12:21:03",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
-    "arrests": [
-      {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
-      }
-    ],
-    "bondTotal": null,
-    "charges": [],
-    "status": "released",
-    "firstSeen": "2026-10-15T13:11:16",
-    "releasedAt": "2026-10-15T14:11:17",
-    "releaseSource": "observed",
-    "baseline": false
-  },
-  {
-    "id": "685982-20261015115500",
-    "nameNumber": "685982",
-    "name": "BENBROOK, SCOTT ALAN",
     "bookedAt": "2026-10-15T11:55:00",
     "scheduledRelease": null,
     "location": "N107",
@@ -31333,7 +31065,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-15T14:11:17",
+    "firstSeen": "2026-10-15T13:11:16",
     "releasedAt": "2026-10-16T17:00:00",
     "releaseSource": "official",
     "baseline": false
@@ -31670,48 +31402,10 @@
     "baseline": false
   },
   {
-    "id": "691841-20261015023600",
-    "nameNumber": "691841",
-    "name": "LEPTICH, NANCY ANN",
-    "bookedAt": "2026-10-15T02:36:00",
-    "scheduledRelease": null,
-    "releasedAt": "2026-10-15T10:55:39",
-    "location": null,
-    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
-    "arrests": [
-      {
-        "arrestDate": "2026-10-15T00:22:00",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
-      }
-    ],
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "ASSAULT 4TH DEGREE DV",
-        "offenseDate": "2026-10-14T23:47:00",
-        "incident": "26-12601",
-        "court": "DC",
-        "courtReference": "6A0166056",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-17T07:06:00",
-    "releaseSource": "official",
-    "fromReleaseReport": true,
-    "baseline": false
-  },
-  {
     "id": "691841-20261015013200",
     "nameNumber": "691841",
     "name": "LEPTICH, NANCY ANN",
-    "bookedAt": "2026-10-15T01:32:00",
+    "bookedAt": "2026-10-15T02:36:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
@@ -31794,7 +31488,7 @@
     "baseline": false
   },
   {
-    "id": "455992-20261014231000",
+    "id": "455992-20041014231000",
     "nameNumber": "455992",
     "name": "WILLIAMS, JOSHUA KARL",
     "bookedAt": "2026-10-14T23:10:00",
@@ -31837,7 +31531,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-15T10:11:15",
+    "firstSeen": "2026-10-15T02:11:14",
     "releasedAt": "2026-10-15T16:21:31",
     "releaseSource": "official",
     "baseline": false
@@ -54600,54 +54294,5 @@
     "releasedAt": null,
     "releaseSource": null,
     "baseline": true
-  },
-  {
-    "id": "455992-20041014231000",
-    "nameNumber": "455992",
-    "name": "WILLIAMS, JOSHUA KARL",
-    "bookedAt": "2004-10-14T23:10:00",
-    "scheduledRelease": null,
-    "location": "N103",
-    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
-    "arrestType": "INVESTIGATIVE HOLD",
-    "arrests": [
-      {
-        "arrestDate": "2026-10-14T20:55:00",
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SEDRO-WOOLLEY POLICE DEPT"
-      }
-    ],
-    "bondTotal": 1000,
-    "charges": [
-      {
-        "description": "FAIL TO REGISTER/SEX OFFENDER",
-        "offenseDate": "2026-10-14T13:06:00",
-        "incident": "26-W04841",
-        "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SEDRO-WOOLLEY POLICE DEPT"
-      },
-      {
-        "description": "FALSE STATEMENT TO PUB SERVANT",
-        "offenseDate": "2026-10-05T00:00:00",
-        "incident": "26-W04820",
-        "court": "SWMC",
-        "courtReference": "6A0083374",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SEDRO-WOOLLEY POLICE DEPT"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-15T02:11:14",
-    "releasedAt": "2026-10-15T10:11:15",
-    "releaseSource": "observed",
-    "baseline": false
   }
 ]
