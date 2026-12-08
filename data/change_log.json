@@ -370,7 +370,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 22000,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
@@ -414,9 +414,9 @@
         "incident": "26-B06766",
         "court": "BMC",
         "courtReference": "6A0379969",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -426,9 +426,9 @@
         "incident": "26-B06766",
         "court": "BMC",
         "courtReference": "6A0379970",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -11301,7 +11301,7 @@
     "nameNumber": "646199",
     "name": "DIAS, CHARLES ANTHONY",
     "bookedAt": "2026-11-17T11:55:00",
-    "scheduledRelease": "2026-12-08T13:00:00",
+    "scheduledRelease": "2026-12-08T13:01:58",
     "location": "P207",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -11430,7 +11430,7 @@
         "courtReference": "6A0332269",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
