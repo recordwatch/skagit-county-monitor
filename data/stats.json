@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:45:55",
+  "generatedAt": "2026-12-08T03:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 874,
@@ -173,7 +173,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 150,
+      "count": 151,
       "pct": 5.6
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 182,
-      "pct": 20.9,
+      "count": 183,
+      "pct": 21,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 139,
-      "pct": 16,
+      "pct": 15.9,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 482,
+      "count": 484,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
@@ -393,18 +393,18 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 132,
-      "pct": 15.2
+      "count": 133,
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
       "count": 112,
-      "pct": 12.9
+      "pct": 12.8
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 71,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 693,
+      "count": 695,
       "pct": 94.7
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1026.4
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 61,
-    "medianBond": 45000,
+    "withBond": 117,
+    "noBond": 60,
+    "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18008500
+    "totalBond": 18011500
   },
   "chargesPerBooking": 3.1
 }
