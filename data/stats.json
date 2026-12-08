@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:11:19",
+  "generatedAt": "2026-12-08T07:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 875,
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 218,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 135,
+      "count": 136,
       "pct": 5
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 132,
+      "count": 133,
       "pct": 4.9,
       "label": "Other"
     },
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 197,
-      "pct": 10.4
+      "count": 198,
+      "pct": 10.5
     },
     {
       "name": "Declined To Prosecute",
@@ -475,13 +475,13 @@
     },
     {
       "name": "Serving Commit",
-      "count": 145,
-      "pct": 7.7
+      "count": 141,
+      "pct": 7.4
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 124,
-      "pct": 6.6
+      "count": 127,
+      "pct": 6.7
     },
     {
       "name": "Dismissed",
@@ -500,17 +500,17 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 38,
-      "pct": 2
-    },
-    {
-      "name": "Pending Transport",
-      "count": 18,
-      "pct": 1
+      "count": 41,
+      "pct": 2.2
     },
     {
       "name": "Sanction Release",
-      "count": 15,
+      "count": 16,
+      "pct": 0.8
+    },
+    {
+      "name": "Pending Transport",
+      "count": 16,
       "pct": 0.8
     },
     {
@@ -638,7 +638,7 @@
         "count": 43
       }
     ],
-    "currentMedianDaysHeld": 47.7,
+    "currentMedianDaysHeld": 47.8,
     "currentLongestDaysHeld": 1026.6
   },
   "bond": {
