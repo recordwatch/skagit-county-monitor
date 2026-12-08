@@ -1,5 +1,102 @@
 [
   {
+    "id": "568098-20261207181500",
+    "nameNumber": "568098",
+    "name": "ARANT, ANTONIO RAYMOND",
+    "bookedAt": "2026-12-07T18:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "703718-20261207161500",
+    "nameNumber": "703718",
+    "name": "LUNDQUIST, LOCHLAN WARD",
+    "bookedAt": "2026-12-07T16:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA DEPT FISH AND WILDLIFE",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-07T16:00:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA DEPT FISH AND WILDLIFE"
+      }
+    ],
+    "bondTotal": 4000,
+    "charges": [
+      {
+        "description": "AVOID WL CHECK STATION/INSPEC -ATTEMPT",
+        "offenseDate": "2026-12-07T16:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00737747",
+        "bailAmount": 4000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA DEPT FISH AND WILDLIFE"
+      },
+      {
+        "description": "REC FISH 2ND RULE VIOL POSSES FISH",
+        "offenseDate": "2026-12-07T16:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00737747",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA DEPT FISH AND WILDLIFE"
+      },
+      {
+        "description": "REC FISH 2ND RULE VIOL POSSES FISH",
+        "offenseDate": "2026-12-07T16:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00737747",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA DEPT FISH AND WILDLIFE"
+      },
+      {
+        "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+        "offenseDate": "2026-12-07T16:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00737747",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA DEPT FISH AND WILDLIFE"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "344381-20261207134500",
     "nameNumber": "344381",
     "name": "MANKE, BRADLY JAMES",
@@ -926,7 +1023,7 @@
         "courtReference": "6A0330520",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -1698,16 +1795,16 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
         "offenseDate": "2026-12-03T23:40:00",
         "incident": "26-A07332",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00674-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
@@ -1719,7 +1816,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
@@ -1731,7 +1828,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
@@ -1743,8 +1840,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
       }
@@ -22408,7 +22505,7 @@
     "nameNumber": "184936",
     "name": "BEGAY, AARON LARRY",
     "bookedAt": "2026-10-30T23:30:00",
-    "scheduledRelease": "2026-12-05T23:45:09",
+    "scheduledRelease": "2026-12-06T23:30:00",
     "location": "Q202",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -50847,7 +50944,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "MAL MISCH 3RD DEG",
@@ -50999,9 +51096,9 @@
         "incident": "26-02124",
         "court": "SC",
         "courtReference": "26-1-00097-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
