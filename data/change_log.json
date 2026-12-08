@@ -1,5 +1,54 @@
 [
   {
+    "id": "549536-20261208064500",
+    "nameNumber": "549536",
+    "name": "FAGAN, NAOMI ROSE",
+    "bookedAt": "2026-12-08T06:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-08T03:23:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T03:07:00",
+        "incident": "26-W05826",
+        "court": "SWMC",
+        "courtReference": "6A0450094",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-08T03:07:00",
+        "incident": "26-W05826",
+        "court": "SWMC",
+        "courtReference": "6A0450093",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T08:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "513289-20261208002500",
     "nameNumber": "513289",
     "name": "CYRUS, CHARLE KATHIRANE",
