@@ -164,10 +164,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T02:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -859,10 +859,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T02:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1294,7 +1294,7 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "bondTotal": 3000,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -1314,9 +1314,9 @@
         "incident": "26-SP1892",
         "court": "DC",
         "courtReference": "6A0423299",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -1822,7 +1822,7 @@
     "name": "JOHNSON, JACKIE JO",
     "bookedAt": "2026-12-04T22:20:00",
     "scheduledRelease": null,
-    "location": "J207",
+    "location": "R201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -1832,7 +1832,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 29500,
+    "bondTotal": 17000,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -1840,7 +1840,7 @@
         "incident": "26-B02370",
         "court": "BMC",
         "courtReference": "6A0247655",
-        "bailAmount": 2500,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1852,7 +1852,7 @@
         "incident": "26-M08102",
         "court": "MVMC",
         "courtReference": "6A0288025",
-        "bailAmount": 5000,
+        "bailAmount": 10000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1900,7 +1900,7 @@
         "incident": "25-M11120",
         "court": "MVMC",
         "courtReference": "5A0505354",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1912,7 +1912,7 @@
         "incident": "25-M11228",
         "court": "MVMC",
         "courtReference": "5A0605773",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1924,7 +1924,7 @@
         "incident": "25-M12089",
         "court": "MVMC",
         "courtReference": "5A0680878",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1936,7 +1936,7 @@
         "incident": "25-M14211",
         "court": "MVMC",
         "courtReference": "5A0796012",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2814,7 +2814,7 @@
     "name": "WILL, STEPHANIE LYNNE",
     "bookedAt": "2026-12-03T13:20:00",
     "scheduledRelease": null,
-    "location": "J204",
+    "location": "R201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -2824,7 +2824,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 30000,
+    "bondTotal": 16000,
     "charges": [
       {
         "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
@@ -2832,7 +2832,7 @@
         "incident": "26-B08669",
         "court": "BMC",
         "courtReference": "6A0396004",
-        "bailAmount": 1500,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2856,7 +2856,7 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103388",
-        "bailAmount": 5000,
+        "bailAmount": 12000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2868,7 +2868,7 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103389",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2880,7 +2880,7 @@
         "incident": "26-B02350",
         "court": "BMC",
         "courtReference": "6A0224027",
-        "bailAmount": 2500,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2904,7 +2904,7 @@
         "incident": "25-M19341",
         "court": "MVMC",
         "courtReference": "5A0926610",
-        "bailAmount": 5000,
+        "bailAmount": 300,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2916,7 +2916,7 @@
         "incident": "26-M00013",
         "court": "MVMC",
         "courtReference": "6A0009349",
-        "bailAmount": 5000,
+        "bailAmount": 100,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2928,7 +2928,7 @@
         "incident": "26-M00860",
         "court": "MVMC",
         "courtReference": "6A0128301",
-        "bailAmount": 5000,
+        "bailAmount": 100,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",

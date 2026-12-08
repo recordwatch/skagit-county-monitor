@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T12:11:16",
+  "generatedAt": "2026-12-08T13:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 876,
     "bookingsObserved": 673,
-    "releasesObserved": 709,
-    "inCustody": 167,
+    "releasesObserved": 711,
+    "inCustody": 165,
     "uniquePeople": 825
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-08",
       "booked": 3,
-      "released": 11
+      "released": 13
     }
   ],
   "topCharges": [
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 908,
+      "count": 909,
       "pct": 47.7
     },
     {
       "name": "Sentence Complete Release",
       "count": 199,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
@@ -476,7 +476,7 @@
     {
       "name": "Serving Commit",
       "count": 140,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "Dept Of Corrections Release",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 11,
-      "pct": 7
+      "count": 9,
+      "pct": 5.8
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.3
+      "pct": 6.4
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.7
     },
     {
       "name": "N",
-      "count": 12,
-      "pct": 7.6
+      "count": 10,
+      "pct": 6.4
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 17.7
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.1
+      "pct": 17.3
     },
     {
       "name": "R",
-      "count": 15,
-      "pct": 9.5
+      "count": 17,
+      "pct": 10.9
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 689,
+      "count": 688,
       "pct": 94.6
     },
     {
@@ -605,21 +605,21 @@
   ],
   "releaseSources": {
     "official": 694,
-    "observed": 15,
+    "observed": 17,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 706,
+    "releasedCount": 708,
     "medianDays": 1.7,
-    "meanDays": 22.5,
+    "meanDays": 22.4,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 249
+        "count": 250
       },
       {
         "label": "1–3 days",
-        "count": 198
+        "count": 199
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 47
       }
     ],
-    "currentMedianDaysHeld": 48.9,
+    "currentMedianDaysHeld": 52.8,
     "currentLongestDaysHeld": 1026.8
   },
   "bond": {
     "withBond": 115,
-    "noBond": 52,
+    "noBond": 50,
     "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 17955500
+    "totalBond": 17928500
   },
   "chargesPerBooking": 3.1
 }
