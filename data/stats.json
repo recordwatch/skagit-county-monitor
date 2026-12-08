@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T11:11:15",
+  "generatedAt": "2026-12-08T12:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 876,
     "bookingsObserved": 673,
-    "releasesObserved": 706,
-    "inCustody": 170,
+    "releasesObserved": 709,
+    "inCustody": 167,
     "uniquePeople": 825
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-08",
       "booked": 3,
-      "released": 8
+      "released": 11
     }
   ],
   "topCharges": [
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 907,
+      "count": 908,
       "pct": 47.7
     },
     {
@@ -496,7 +496,7 @@
     {
       "name": "Bail Bond Release",
       "count": 79,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "Shuttle Release",
@@ -528,12 +528,12 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.2
+      "pct": 1.3
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.6
+      "pct": 10.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,55 +542,55 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 8.1
+      "count": 11,
+      "pct": 7
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 10.6
+      "pct": 10.8
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.2
+      "pct": 6.3
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 2,
-      "pct": 1.2
+      "pct": 1.3
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.5
+      "pct": 7.6
     },
     {
       "name": "N",
       "count": 12,
-      "pct": 7.5
+      "pct": 7.6
     },
     {
       "name": "P",
-      "count": 29,
-      "pct": 18
+      "count": 28,
+      "pct": 17.7
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 16.8
+      "pct": 17.1
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 9.3
+      "pct": 9.5
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 690,
-      "pct": 94.7
+      "count": 689,
+      "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 694,
-    "observed": 12,
+    "observed": 15,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 703,
+    "releasedCount": 706,
     "medianDays": 1.7,
-    "meanDays": 22.4,
+    "meanDays": 22.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 247
+        "count": 249
       },
       {
         "label": "1–3 days",
@@ -635,18 +635,18 @@
       },
       {
         "label": "3+ months",
-        "count": 46
+        "count": 47
       }
     ],
-    "currentMedianDaysHeld": 48.4,
+    "currentMedianDaysHeld": 48.9,
     "currentLongestDaysHeld": 1026.8
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 54,
-    "medianBond": 45000,
+    "withBond": 115,
+    "noBond": 52,
+    "medianBond": 40000,
     "maxBond": 1350000,
-    "totalBond": 18005500
+    "totalBond": 17955500
   },
   "chargesPerBooking": 3.1
 }

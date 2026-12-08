@@ -91,10 +91,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T02:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -348,10 +348,10 @@
         "agency": "WA DEPT FISH AND WILDLIFE"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T20:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -652,7 +652,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 50000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "RESISTING ARREST",
@@ -708,9 +708,9 @@
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00005-29",
-        "bailAmount": 50000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -4159,7 +4159,7 @@
         "offenseDate": "2026-12-03T00:00:00",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "WHATCOM 26-1-00919-37",
+        "courtReference": "26-1-00919-37",
         "bailAmount": 20000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -44397,10 +44397,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T12:11:16",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
