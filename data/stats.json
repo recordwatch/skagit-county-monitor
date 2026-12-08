@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:58:01",
+  "generatedAt": "2026-12-07T16:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 868,
@@ -460,18 +460,18 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 885,
-      "pct": 47.3
+      "count": 896,
+      "pct": 47.6
     },
     {
       "name": "Sentence Complete Release",
       "count": 196,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
       "count": 151,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "Serving Commit",
@@ -589,18 +589,18 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 693,
-      "pct": 94.4
+      "count": 683,
+      "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.5
+      "pct": 4.6
     },
     {
       "name": "Cash Only",
-      "count": 8,
-      "pct": 1.1
+      "count": 7,
+      "pct": 1
     }
   ],
   "releaseSources": {
@@ -646,7 +646,7 @@
     "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 18070500
+    "totalBond": 17990500
   },
   "chargesPerBooking": 3.1
 }
