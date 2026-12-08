@@ -1,5 +1,53 @@
 [
   {
+    "id": "513289-20261208002500",
+    "nameNumber": "513289",
+    "name": "CYRUS, CHARLE KATHIRANE",
+    "bookedAt": "2026-12-08T00:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T02:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "218190-20261208002500",
+    "nameNumber": "218190",
+    "name": "FRANCE, JOSHUA AARON",
+    "bookedAt": "2026-12-08T00:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T02:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "108683-20261207204500",
     "nameNumber": "108683",
     "name": "AGUILAR, JESUS R",
@@ -1061,9 +1109,14 @@
         "arrestDate": "2026-12-05T18:23:00",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "arrestDate": "2026-12-08T01:04:05",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -1073,6 +1126,18 @@
         "courtReference": "6A0446613",
         "bailAmount": 2500,
         "bailType": "Cash Only",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-02T21:00:00",
+        "incident": "26-SP1892",
+        "court": "DC",
+        "courtReference": "6A0423299",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
