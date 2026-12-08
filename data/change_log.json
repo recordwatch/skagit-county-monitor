@@ -1,9 +1,9 @@
 [
   {
-    "id": "568098-20261207181500",
-    "nameNumber": "568098",
-    "name": "ARANT, ANTONIO RAYMOND",
-    "bookedAt": "2026-12-07T18:15:00",
+    "id": "318609-20261207200000",
+    "nameNumber": "318609",
+    "name": "HOINES, AARON MICHAEL",
+    "bookedAt": "2026-12-07T20:00:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": null,
@@ -17,6 +17,43 @@
     ],
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T21:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "568098-20261207181500",
+    "nameNumber": "568098",
+    "name": "ARANT, ANTONIO RAYMOND",
+    "bookedAt": "2026-12-07T18:15:00",
+    "scheduledRelease": "2027-02-04T16:15:00",
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-07T18:15:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-10-05T00:00:00",
+        "incident": "23-13192",
+        "court": "SC",
+        "courtReference": "24-1-00230-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T20:11:14",
     "releasedAt": null,
@@ -1028,10 +1065,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T16:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-07T21:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1795,7 +1832,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -1814,7 +1851,7 @@
         "offenseDate": "2026-12-03T23:40:00",
         "incident": "26-A07332",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00674-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -1826,7 +1863,7 @@
         "offenseDate": "2026-12-04T04:57:00",
         "incident": "26-A07332",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00674-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -1842,6 +1879,30 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": "Declined To Prosecute",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2025-04-26T00:00:00",
+        "incident": "25-A02883",
+        "court": "SC",
+        "courtReference": "25-1-00510-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2025-04-26T00:00:00",
+        "incident": "25-A02883",
+        "court": "SC",
+        "courtReference": "25-1-00510-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
       }
@@ -16743,7 +16804,7 @@
     "name": "TUCKER, JEREMY RYAN",
     "bookedAt": "2026-11-09T11:30:00",
     "scheduledRelease": null,
-    "location": "P107",
+    "location": "P108",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [

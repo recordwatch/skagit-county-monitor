@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T20:11:14",
+  "generatedAt": "2026-12-07T21:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 870,
-    "bookingsObserved": 667,
-    "releasesObserved": 696,
+    "bookingsTracked": 871,
+    "bookingsObserved": 668,
+    "releasesObserved": 697,
     "inCustody": 174,
-    "uniquePeople": 820
+    "uniquePeople": 821
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 7,
-      "released": 16
+      "booked": 8,
+      "released": 17
     }
   ],
   "topCharges": [
@@ -252,13 +252,13 @@
       "pct": 1.2
     },
     {
-      "name": "DWLS/R 1ST DEGREE",
+      "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
       "count": 31,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
-      "name": "DWLS/R 2ND DEGREE",
-      "count": 30,
+      "name": "DWLS/R 1ST DEGREE",
+      "count": 31,
       "pct": 1.1
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 182,
-      "pct": 21,
+      "pct": 20.9,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "SKAGIT COUNTY JAIL",
-      "count": 12,
-      "pct": 1.4,
+      "count": 13,
+      "pct": 1.5,
       "label": "SKAGIT COUNTY JAIL"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1293,
-      "pct": 48,
+      "count": 1296,
+      "pct": 48.1,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 481,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Skagit County District Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 168,
-      "pct": 19.4
+      "pct": 19.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 67,
-      "pct": 7.7
+      "count": 68,
+      "pct": 7.8
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 896,
-      "pct": 47.6
+      "pct": 47.5
     },
     {
       "name": "Sentence Complete Release",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 143,
+      "count": 144,
       "pct": 7.6
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 18,
-      "pct": 11
+      "pct": 11.1
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,12 +548,12 @@
     {
       "name": "K",
       "count": 18,
-      "pct": 11
+      "pct": 11.1
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.1
+      "pct": 6.2
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,29 +567,29 @@
     },
     {
       "name": "N",
-      "count": 16,
-      "pct": 9.8
+      "count": 15,
+      "pct": 9.3
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 17.2
+      "pct": 17.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.4
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 9.2
+      "pct": 9.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 690,
+      "count": 692,
       "pct": 94.5
     },
     {
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 676,
-    "observed": 20,
+    "observed": 21,
     "reportOnly": 39
   },
   "stay": {
-    "releasedCount": 693,
+    "releasedCount": 694,
     "medianDays": 1.7,
     "meanDays": 20.9,
     "buckets": [
@@ -619,7 +619,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 194
+        "count": 195
       },
       {
         "label": "3–7 days",
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 50.2,
-    "currentLongestDaysHeld": 1026.1
+    "currentLongestDaysHeld": 1026.2
   },
   "bond": {
     "withBond": 116,
     "noBond": 58,
     "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17999500
+    "totalBond": 18009500
   },
   "chargesPerBooking": 3.1
 }
