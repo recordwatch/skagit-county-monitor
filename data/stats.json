@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:14:54",
+  "generatedAt": "2026-12-08T15:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 876,
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 200,
-      "pct": 10.5
+      "count": 202,
+      "pct": 10.6
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 139,
-      "pct": 7.3
+      "count": 137,
+      "pct": 7.2
     },
     {
       "name": "Dept Of Corrections Release",
