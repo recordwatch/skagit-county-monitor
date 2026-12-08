@@ -20356,7 +20356,7 @@
     "nameNumber": "88370",
     "name": "WEIDE, BRADLEY TAYLOR",
     "bookedAt": "2026-11-04T14:55:00",
-    "scheduledRelease": "2026-12-04T20:43:55",
+    "scheduledRelease": "2026-12-08T04:31:58",
     "location": "P201",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "DUI WARRANT ARREST",
@@ -24993,7 +24993,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "FAIL TO COMPLY",
+        "description": "TRIBAL CODE VIOLATION",
         "offenseDate": "2026-09-04T00:00:00",
         "incident": "26-SP0775",
         "court": "TC",
@@ -25017,7 +25017,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "FAIL TO COMPLY",
+        "description": "TRIBAL CODE VIOLATION",
         "offenseDate": "2026-09-04T00:00:00",
         "incident": "26-SP0775",
         "court": "TC",
