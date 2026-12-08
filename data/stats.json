@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:11:17",
+  "generatedAt": "2026-12-08T01:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 872,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1296,
-      "pct": 48,
+      "count": 1297,
+      "pct": 48.1,
       "label": "Skagit County Superior Court"
     },
     {
