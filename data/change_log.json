@@ -5,7 +5,7 @@
     "name": "SWANEY, JOCILYNN ANN MARIE",
     "bookedAt": "2026-12-09T01:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J107",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -116,7 +116,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2026-12-08T18:05:00",
         "incident": "26-M17883",
         "court": "MVMC",

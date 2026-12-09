@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:11:15",
+  "generatedAt": "2026-12-09T04:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 881,
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 90,
+      "count": 91,
       "pct": 3.3
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 39,
+      "count": 38,
       "pct": 1.4
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 6.5
+      "count": 11,
+      "pct": 7.1
     },
     {
       "name": "K",
@@ -573,12 +573,12 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "R",
@@ -638,8 +638,8 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 49.5,
-    "currentLongestDaysHeld": 1027.4
+    "currentMedianDaysHeld": 49.6,
+    "currentLongestDaysHeld": 1027.5
   },
   "bond": {
     "withBond": 114,
