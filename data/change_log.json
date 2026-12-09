@@ -1,5 +1,66 @@
 [
   {
+    "id": "702606-20261209103555",
+    "nameNumber": "702606",
+    "name": "WHARTON, ALYK WILLIAM",
+    "bookedAt": "2026-12-09T10:35:55",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "SUPERIOR COURT SUMMONS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-09T10:35:55",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2025-08-17T00:00:00",
+        "incident": "26-05468",
+        "court": "SC",
+        "courtReference": "26-1-005458",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Superior Court Summon Release",
+        "arrestType": "SUPERIOR COURT SUMMONS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T11:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "690724-20261209093000",
+    "nameNumber": "690724",
+    "name": "BUNTON, ROBERT CHRISTOPHER",
+    "bookedAt": "2026-12-09T09:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T11:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "255403-20261209061000",
     "nameNumber": "255403",
     "name": "TALBOT, BRITTANY ROSE",
@@ -140,10 +201,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T03:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T11:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -324,10 +385,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T18:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T11:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -373,10 +434,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T08:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T11:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -4542,7 +4603,7 @@
         "courtReference": "25-8-00040-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sanction Release",
         "arrestType": "FELONY COMMITMENT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -13599,7 +13660,7 @@
     "name": "LADWIG, JEROMY KEITH",
     "bookedAt": "2026-11-14T14:38:00",
     "scheduledRelease": "2026-12-22T17:00:00",
-    "location": "K110",
+    "location": "P107",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -24000,7 +24061,7 @@
     "name": "VOYCE, JAMES EZRA II",
     "bookedAt": "2026-10-29T15:50:00",
     "scheduledRelease": null,
-    "location": "J101",
+    "location": null,
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
