@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:11:19",
+  "generatedAt": "2026-12-09T09:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 883,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 223,
-      "pct": 8.2
+      "count": 222,
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -213,7 +213,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 43,
+      "count": 44,
       "pct": 1.6
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1303,
-      "pct": 47.8,
+      "count": 1304,
+      "pct": 47.9,
       "label": "Skagit County Superior Court"
     },
     {
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 204,
-      "pct": 10.7
+      "count": 206,
+      "pct": 10.8
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 139,
-      "pct": 7.3
+      "count": 137,
+      "pct": 7.2
     },
     {
       "name": "Dept Of Corrections Release",
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 48.8,
-    "currentLongestDaysHeld": 1027.6
+    "currentLongestDaysHeld": 1027.7
   },
   "bond": {
     "withBond": 114,
