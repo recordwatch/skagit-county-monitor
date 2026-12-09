@@ -201,10 +201,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T00:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T10:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -238,10 +238,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T20:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T10:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -297,7 +297,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -305,9 +305,9 @@
         "incident": "26-A07397",
         "court": "AMC",
         "courtReference": "6A0428779",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       },
