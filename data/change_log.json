@@ -679,7 +679,7 @@
     "name": "HOINES, AARON MICHAEL",
     "bookedAt": "2026-12-07T20:00:00",
     "scheduledRelease": "2026-12-17T20:00:00",
-    "location": "N108",
+    "location": "P208",
     "arrestingAgency": "ISLAND COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -20961,7 +20961,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -20969,9 +20969,9 @@
         "incident": "20-W06255",
         "court": "SWMC",
         "courtReference": "SC0072472",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },

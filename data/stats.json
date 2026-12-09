@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:11:16",
+  "generatedAt": "2026-12-09T14:18:02",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 887,
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 206,
-      "pct": 10.7
+      "count": 207,
+      "pct": 10.8
     },
     {
       "name": "Declined To Prosecute",
@@ -567,13 +567,13 @@
     },
     {
       "name": "N",
-      "count": 9,
-      "pct": 6
+      "count": 8,
+      "pct": 5.3
     },
     {
       "name": "P",
-      "count": 27,
-      "pct": 17.9
+      "count": 28,
+      "pct": 18.5
     },
     {
       "name": "Q",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 682,
+      "count": 681,
       "pct": 94.5
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1027.9
   },
   "bond": {
-    "withBond": 110,
-    "noBond": 52,
+    "withBond": 109,
+    "noBond": 53,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17845500
+    "totalBond": 17840500
   },
   "chargesPerBooking": 3.1
 }
