@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:11:18",
+  "generatedAt": "2026-12-08T21:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 879,
@@ -233,7 +233,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 38,
+      "count": 39,
       "pct": 1.4
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1299,
-      "pct": 47.9,
+      "pct": 47.8,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 310,
-      "pct": 11.4,
+      "count": 311,
+      "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 9,
-      "pct": 6
+      "count": 10,
+      "pct": 6.6
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "M",
@@ -573,17 +573,17 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.6
+      "pct": 10.5
     }
   ],
   "bailTypes": [
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 53.1,
-    "currentLongestDaysHeld": 1027.1
+    "currentLongestDaysHeld": 1027.2
   },
   "bond": {
     "withBond": 113,

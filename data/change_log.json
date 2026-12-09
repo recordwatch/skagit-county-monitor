@@ -16,7 +16,20 @@
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-08T18:05:00",
+        "incident": "26-M17883",
+        "court": "MVMC",
+        "courtReference": "6A0433310",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-08T20:11:18",
     "releasedAt": null,
@@ -66,7 +79,7 @@
     "name": "SEXTON, CASSANDRA MICHELLE",
     "bookedAt": "2026-12-08T17:09:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J210",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -20582,7 +20595,7 @@
     "nameNumber": "88370",
     "name": "WEIDE, BRADLEY TAYLOR",
     "bookedAt": "2026-11-04T14:55:00",
-    "scheduledRelease": "2026-12-08T04:31:58",
+    "scheduledRelease": "2026-12-08T20:28:38",
     "location": "P201",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "DUI WARRANT ARREST",
