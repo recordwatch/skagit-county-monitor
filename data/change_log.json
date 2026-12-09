@@ -42,14 +42,14 @@
     "name": "PREWITT, RYAN LEE",
     "bookedAt": "2026-12-08T17:40:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "OTHER AGNCY BIL",
+    "location": "N203",
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
       {
         "arrestDate": "2026-12-08T17:40:00",
         "arrestType": "OTHER COUNTY HOLDS",
-        "agency": "OTHER AGNCY BIL"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": null,
@@ -64,7 +64,7 @@
         "bailType": null,
         "disposition": null,
         "arrestType": "OTHER COUNTY HOLDS",
-        "agency": "OTHER AGNCY BIL"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "status": "in_custody",
@@ -81,11 +81,11 @@
     "scheduledRelease": null,
     "location": "J210",
     "arrestingAgency": "ANACORTES POLICE DEPT",
-    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-08T16:21:00",
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
@@ -100,19 +100,19 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "DWLS/R 3RD DEGREE",
         "offenseDate": "2026-11-16T00:00:00",
-        "incident": null,
+        "incident": "26-07063",
         "court": "AMC",
         "courtReference": "6A0417376",
         "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
@@ -1590,7 +1590,7 @@
     "nameNumber": "185166",
     "name": "ESQUIVEL-BERNAL, OSCAR",
     "bookedAt": "2026-12-05T03:55:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-09T08:00:00",
     "location": "P205",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -1659,7 +1659,7 @@
         "courtReference": "5A0886891",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1671,7 +1671,7 @@
         "courtReference": "6A0316025",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },

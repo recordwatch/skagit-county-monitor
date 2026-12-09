@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:11:18",
+  "generatedAt": "2026-12-08T22:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 879,
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 184,
-      "pct": 21,
+      "count": 185,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 170,
-      "pct": 19.4
+      "count": 171,
+      "pct": 19.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 134,
-      "pct": 15.3
+      "count": 133,
+      "pct": 15.1
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 913,
-      "pct": 47.7
+      "count": 911,
+      "pct": 47.6
     },
     {
       "name": "Sentence Complete Release",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 137,
-      "pct": 7.2
+      "count": 139,
+      "pct": 7.3
     },
     {
       "name": "Dept Of Corrections Release",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,22 +563,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "N",
-      "count": 8,
-      "pct": 5.3
+      "count": 9,
+      "pct": 5.9
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.8
+      "pct": 17.6
     },
     {
       "name": "R",
@@ -638,7 +638,7 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 53.1,
+    "currentMedianDaysHeld": 53.2,
     "currentLongestDaysHeld": 1027.2
   },
   "bond": {
