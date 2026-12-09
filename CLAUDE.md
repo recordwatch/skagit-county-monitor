@@ -65,8 +65,25 @@ roster, tracks bookings and releases, and serves a static site.
   counted.
 - Court codes: SC Superior, DC District, BMC/MVMC/AMC/SWMC = Burlington /
   Mount Vernon / Anacortes / Sedro-Woolley Municipal; TC and UTC unknown.
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+- Safety: if the roster comes back empty, or more than 15% **and** more than
+  5 of the people in custody last run are missing from it by name number,
+  the run exits non-zero without marking anyone released (was a 50% head
+  count drop until 2026-12-09). 15%, not the 10% Lewis and Clark use: a
+  backtest of 1,652 runs (2026-10-01..12-09) found a real hour with 18 of
+  197 people (9.1%) released after a normal 1-hour gap. A trip writes
+  nothing, so it repeats every run until handled: for a real large drop, run
+  the workflow by hand with `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`).
+  An empty roster is never accepted.
+- Layout checks (`layoutProblems()` in `scrapers/skagit.js`, added
+  2026-12-09), because name cells are read by position: every name row must
+  have 5 cells ending in the name number, every person needs the
+  Incarceration Date / Scheduled Release (report: Release date) / Jail
+  Housing Location labels and an Arrest Date block, and every charges header
+  must have the columns the parser reads. A changed roster fails the run
+  with nothing written; a changed release report logs it and release times
+  fall back to `observed` (retried for 3 days).
+- Tests: `npm test` (layout checks, and end-to-end runs of `scrape.js`
+  against built pages in a throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
