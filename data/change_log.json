@@ -67,10 +67,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T11:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -79,7 +79,7 @@
     "name": "TALBOT, BRITTANY ROSE",
     "bookedAt": "2026-12-09T06:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R203",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -4633,10 +4633,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T14:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T13:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
