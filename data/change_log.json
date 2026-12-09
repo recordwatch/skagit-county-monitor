@@ -1,5 +1,66 @@
 [
   {
+    "id": "289142-20261208225000",
+    "nameNumber": "289142",
+    "name": "YANEZ, EDUARDO RAYMUNDO",
+    "bookedAt": "2026-12-08T22:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-08T18:36:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T18:36:00",
+        "incident": "26-A07398",
+        "court": "AMC",
+        "courtReference": "6A0120869",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-08T18:36:00",
+        "incident": "26-A07398",
+        "court": "AMC",
+        "courtReference": "6A0120869",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "DUTY TO IDENTIFY/SIGN NOI",
+        "offenseDate": "2026-12-08T18:36:00",
+        "incident": "26-A07398",
+        "court": "AMC",
+        "courtReference": "6A0120869",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T00:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "743926-20261208180500",
     "nameNumber": "743926",
     "name": "MWAIPOPO, TUM HANS",
@@ -4743,7 +4804,7 @@
     "name": "KHAN, MOHAMMED IMTIYAAZ",
     "bookedAt": "2026-12-01T13:30:00",
     "scheduledRelease": "2027-03-07T21:30:00",
-    "location": "K206",
+    "location": "M107",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [

@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-08T23:11:15",
+  "generatedAt": "2026-12-09T00:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 879,
-    "bookingsObserved": 676,
+    "bookingsTracked": 880,
+    "bookingsObserved": 677,
     "releasesObserved": 716,
-    "inCustody": 163,
-    "uniquePeople": 827
+    "inCustody": 164,
+    "uniquePeople": 828
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-09",
-      "booked": 15,
-      "released": 24
-    },
     {
       "date": "2026-11-10",
       "booked": 10,
@@ -156,14 +151,19 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 6,
+      "booked": 7,
       "released": 18
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 219,
+      "count": 220,
       "pct": 8.1
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 132,
+      "count": 133,
       "pct": 4.9
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 185,
-      "pct": 21.1,
+      "pct": 21,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 65,
-      "pct": 7.4,
+      "count": 66,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -340,13 +340,13 @@
     {
       "name": "MVMC",
       "count": 311,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
       "count": 254,
-      "pct": 9.4,
+      "pct": 9.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 120,
-      "pct": 4.4,
+      "count": 123,
+      "pct": 4.5,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -399,12 +399,12 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 112,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 72,
-      "pct": 8.2
+      "count": 73,
+      "pct": 8.3
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -547,13 +547,13 @@
     },
     {
       "name": "K",
-      "count": 17,
-      "pct": 11
+      "count": 16,
+      "pct": 10.4
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 6.5
+      "count": 11,
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -638,12 +638,12 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 53.2,
+    "currentMedianDaysHeld": 51.3,
     "currentLongestDaysHeld": 1027.3
   },
   "bond": {
     "withBond": 113,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17863000
