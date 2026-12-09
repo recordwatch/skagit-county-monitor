@@ -1,5 +1,42 @@
 [
   {
+    "id": "465140-20261208174000",
+    "nameNumber": "465140",
+    "name": "PREWITT, RYAN LEE",
+    "bookedAt": "2026-12-08T17:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "OTHER AGNCY BIL",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-08T17:40:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": null,
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "26-1-02012-6",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T19:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "301664-20261208170900",
     "nameNumber": "301664",
     "name": "SEXTON, CASSANDRA MICHELLE",
@@ -419,7 +456,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
@@ -427,9 +464,9 @@
         "incident": "26-W04443",
         "court": "SC",
         "courtReference": "26-1-00513-29",
-        "bailAmount": 20000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -440,8 +477,8 @@
         "court": "SC",
         "courtReference": "26-1-00513-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -452,8 +489,8 @@
         "court": "SC",
         "courtReference": "26-1-00513-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },

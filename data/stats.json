@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T18:11:17",
+  "generatedAt": "2026-12-08T19:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 877,
-    "bookingsObserved": 674,
+    "bookingsTracked": 878,
+    "bookingsObserved": 675,
     "releasesObserved": 715,
-    "inCustody": 162,
+    "inCustody": 163,
     "uniquePeople": 826
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 4,
+      "booked": 5,
       "released": 17
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 136,
+      "count": 137,
       "pct": 5
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 139,
-      "pct": 15.9,
+      "pct": 15.8,
       "label": "WA STATE PATROL"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 133,
+      "count": 134,
       "pct": 4.9,
       "label": "Other"
     },
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 145,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -428,8 +428,8 @@
     },
     {
       "name": "OTHER COUNTY HOLDS",
-      "count": 25,
-      "pct": 2.9
+      "count": 26,
+      "pct": 3
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -495,8 +495,8 @@
     },
     {
       "name": "Bail Bond Release",
-      "count": 79,
-      "pct": 4.1
+      "count": 82,
+      "pct": 4.3
     },
     {
       "name": "Shuttle Release",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 686,
+      "count": 683,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 53.7,
+    "currentMedianDaysHeld": 53.1,
     "currentLongestDaysHeld": 1027.1
   },
   "bond": {
-    "withBond": 114,
-    "noBond": 48,
-    "medianBond": 45000,
+    "withBond": 113,
+    "noBond": 50,
+    "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17888000
+    "totalBond": 17868000
   },
   "chargesPerBooking": 3.1
 }
