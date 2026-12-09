@@ -30,10 +30,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T11:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -43,17 +43,30 @@
     "bookedAt": "2026-12-09T09:30:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-09T09:30:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "THEFT 2ND DEGREE",
+        "offenseDate": "2023-07-21T00:00:00",
+        "incident": "23-B05541",
+        "court": "SC",
+        "courtReference": "23-1-00753-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Felony Book And Release",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-09T11:11:16",
     "releasedAt": null,
@@ -139,7 +152,7 @@
     "name": "LOVE, DEONDRE JEVON",
     "bookedAt": "2026-12-09T04:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -4615,7 +4628,7 @@
         "courtReference": "25-8-00040-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sanction Release",
         "arrestType": "FELONY COMMITMENT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -24206,10 +24219,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-29T17:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-09T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {

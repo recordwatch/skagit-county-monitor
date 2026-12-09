@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T11:11:16",
+  "generatedAt": "2026-12-09T12:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 885,
     "bookingsObserved": 682,
-    "releasesObserved": 721,
-    "inCustody": 164,
+    "releasesObserved": 723,
+    "inCustody": 162,
     "uniquePeople": 833
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-09",
       "booked": 5,
-      "released": 5
+      "released": 7
     }
   ],
   "topCharges": [
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 193,
-      "pct": 21.9,
+      "pct": 21.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -283,14 +283,14 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 106,
-      "pct": 12,
+      "count": 107,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 80,
-      "pct": 9.1,
+      "pct": 9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1305,
+      "count": 1306,
       "pct": 47.9,
       "label": "Skagit County Superior Court"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 171,
-      "pct": 19.4
+      "pct": 19.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 112,
-      "pct": 12.7
+      "count": 113,
+      "pct": 12.8
     },
     {
       "name": "DUI CITATION ARREST",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 912,
-      "pct": 47.6
+      "pct": 47.5
     },
     {
       "name": "Sentence Complete Release",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 136,
-      "pct": 7.1
+      "count": 135,
+      "pct": 7
     },
     {
       "name": "Dept Of Corrections Release",
@@ -505,7 +505,7 @@
     },
     {
       "name": "Sanction Release",
-      "count": 17,
+      "count": 18,
       "pct": 0.9
     },
     {
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -543,12 +543,12 @@
     {
       "name": "J",
       "count": 7,
-      "pct": 4.7
+      "pct": 4.6
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "M",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "N",
-      "count": 9,
-      "pct": 6
+      "count": 10,
+      "pct": 6.6
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.6
     }
   ],
   "bailTypes": [
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 712,
-    "observed": 9,
+    "observed": 11,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 718,
+    "releasedCount": 720,
     "medianDays": 1.6,
     "meanDays": 22.3,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 255
+        "count": 256
       },
       {
         "label": "1–3 days",
@@ -631,22 +631,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 78
+        "count": 79
       },
       {
         "label": "3+ months",
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 51.8,
+    "currentMedianDaysHeld": 54.5,
     "currentLongestDaysHeld": 1027.8
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 53,
+    "withBond": 110,
+    "noBond": 52,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17860500
+    "totalBond": 17845500
   },
   "chargesPerBooking": 3.1
 }
