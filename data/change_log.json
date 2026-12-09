@@ -1,5 +1,29 @@
 [
   {
+    "id": "743926-20261208180500",
+    "nameNumber": "743926",
+    "name": "MWAIPOPO, TUM HANS",
+    "bookedAt": "2026-12-08T18:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-08T17:45:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T20:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "465140-20261208174000",
     "nameNumber": "465140",
     "name": "PREWITT, RYAN LEE",
@@ -519,10 +543,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T15:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T20:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -20569,7 +20593,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -20613,9 +20637,9 @@
         "incident": "23-B01535",
         "court": "BMC",
         "courtReference": "3A0150600",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
