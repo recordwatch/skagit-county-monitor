@@ -1,5 +1,54 @@
 [
   {
+    "id": "301664-20261208170900",
+    "nameNumber": "301664",
+    "name": "SEXTON, CASSANDRA MICHELLE",
+    "bookedAt": "2026-12-08T17:09:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-08T16:21:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-08T16:21:00",
+        "incident": "26-A07397",
+        "court": "AMC",
+        "courtReference": "6A0428779",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-16T00:00:00",
+        "incident": null,
+        "court": "AMC",
+        "courtReference": "6A0417376",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T18:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "549536-20261208064500",
     "nameNumber": "549536",
     "name": "FAGAN, NAOMI ROSE",
@@ -201,10 +250,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T00:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T18:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -4092,7 +4141,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 40000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "TAMPERING W WITNESS",
@@ -4100,7 +4149,7 @@
         "incident": "26-14374",
         "court": "SC",
         "courtReference": "26-1-00663-29",
-        "bailAmount": 20000,
+        "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
