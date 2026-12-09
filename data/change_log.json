@@ -5,7 +5,7 @@
     "name": "YANEZ, EDUARDO RAYMUNDO",
     "bookedAt": "2026-12-08T22:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -4286,7 +4286,7 @@
         "courtReference": "26-1-00663-29",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -4345,6 +4345,18 @@
         "court": "OTHR",
         "courtReference": "26-1-00919-37",
         "bailAmount": 20000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "INTIMIDATING A WITNESS",
+        "offenseDate": "2026-11-30T13:00:00",
+        "incident": "26-14374",
+        "court": "SC",
+        "courtReference": "26-1-00663-29",
+        "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",

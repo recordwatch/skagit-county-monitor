@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:11:16",
+  "generatedAt": "2026-12-09T02:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 880,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1299,
+      "count": 1300,
       "pct": 47.8,
       "label": "Skagit County Superior Court"
     },
@@ -470,7 +470,7 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 156,
+      "count": 157,
       "pct": 8.2
     },
     {
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 16,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "M",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "N",
-      "count": 10,
-      "pct": 6.5
+      "count": 11,
+      "pct": 7.1
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "Q",
       "count": 27,
-      "pct": 17.5
+      "pct": 17.4
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.4
+      "pct": 10.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 682,
+      "count": 683,
       "pct": 94.6
     },
     {
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 51.4,
-    "currentLongestDaysHeld": 1027.3
+    "currentLongestDaysHeld": 1027.4
   },
   "bond": {
     "withBond": 113,
