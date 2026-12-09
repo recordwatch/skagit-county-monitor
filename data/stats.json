@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T13:11:17",
+  "generatedAt": "2026-12-09T14:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 885,
-    "bookingsObserved": 682,
+    "bookingsTracked": 887,
+    "bookingsObserved": 684,
     "releasesObserved": 725,
-    "inCustody": 160,
+    "inCustody": 162,
     "uniquePeople": 833
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 5,
+      "booked": 7,
       "released": 9
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 137,
-      "pct": 5
+      "count": 138,
+      "pct": 5.1
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -272,7 +272,7 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 187,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 36,
-      "pct": 4.1,
+      "count": 37,
+      "pct": 4.2,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1306,
+      "count": 1307,
       "pct": 47.9,
       "label": "Skagit County Superior Court"
     },
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 134,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -412,14 +412,14 @@
       "pct": 7.7
     },
     {
-      "name": "FELONY COMMITMENT ARREST",
+      "name": "DEPT OF CORRECTIONS HOLD",
       "count": 36,
       "pct": 4.1
     },
     {
-      "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 35,
-      "pct": 4
+      "name": "FELONY COMMITMENT ARREST",
+      "count": 36,
+      "pct": 4.1
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -638,12 +638,12 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 56.6,
-    "currentLongestDaysHeld": 1027.8
+    "currentMedianDaysHeld": 54.6,
+    "currentLongestDaysHeld": 1027.9
   },
   "bond": {
     "withBond": 110,
-    "noBond": 50,
+    "noBond": 52,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17845500
