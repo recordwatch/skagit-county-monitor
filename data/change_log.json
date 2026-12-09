@@ -1,5 +1,42 @@
 [
   {
+    "id": "676372-20261209015000",
+    "nameNumber": "676372",
+    "name": "SWANEY, JOCILYNN ANN MARIE",
+    "bookedAt": "2026-12-09T01:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-09T01:26:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-11-25T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "C00069330",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T03:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "289142-20261208225000",
     "nameNumber": "289142",
     "name": "YANEZ, EDUARDO RAYMUNDO",
