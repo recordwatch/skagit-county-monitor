@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T06:11:16",
+  "generatedAt": "2026-12-09T07:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 881,
-    "bookingsObserved": 678,
+    "bookingsTracked": 883,
+    "bookingsObserved": 680,
     "releasesObserved": 716,
-    "inCustody": 165,
-    "uniquePeople": 829
+    "inCustody": 167,
+    "uniquePeople": 831
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 1,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -638,12 +638,12 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 49.6,
+    "currentMedianDaysHeld": 48.8,
     "currentLongestDaysHeld": 1027.6
   },
   "bond": {
     "withBond": 114,
-    "noBond": 51,
+    "noBond": 53,
     "medianBond": 45000,
     "maxBond": 1350000,
     "totalBond": 17868000

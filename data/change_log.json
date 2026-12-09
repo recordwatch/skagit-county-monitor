@@ -1,5 +1,53 @@
 [
   {
+    "id": "255403-20261209061000",
+    "nameNumber": "255403",
+    "name": "TALBOT, BRITTANY ROSE",
+    "bookedAt": "2026-12-09T06:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T07:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "744600-20261209044500",
+    "nameNumber": "744600",
+    "name": "LOVE, DEONDRE JEVON",
+    "bookedAt": "2026-12-09T04:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T07:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "676372-20261209015000",
     "nameNumber": "676372",
     "name": "SWANEY, JOCILYNN ANN MARIE",
