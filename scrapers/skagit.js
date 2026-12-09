@@ -65,6 +65,41 @@ export function bookingId(nameNumber, bookedAt) {
   return `${nameNumber}-${(bookedAt || '').replace(/\D/g, '')}`;
 }
 
+// Columns the parser needs in every charges table. The roster also needs
+// Disposition; the release report doesn't have it.
+const CHARGE_COLUMNS = ['Offense Date', 'Offense Description', 'Related Incident', 'Court',
+  'Court Reference', 'Bail Amount', 'Bail Type'];
+
+// Checks the page still has the layout the parser reads, because the name
+// cells are read by position. Returns a list of problems (empty = fine).
+// kind: 'roster' or 'release'.
+function layoutProblems($, kind) {
+  const problems = [];
+  const rows = $('tr[id$="Name"]').toArray();
+  if (rows.length === 0) return ['no name rows (tr#<number>Name) found'];
+  const releaseLabel = kind === 'roster' ? 'Scheduled Release' : 'Release date';
+  const needColumns = kind === 'roster' ? [...CHARGE_COLUMNS, 'Disposition'] : CHARGE_COLUMNS;
+  let badName = 0, badSummary = 0, noArrest = 0, badColumns = 0;
+  for (const row of rows) {
+    const num = ($(row).attr('id') || '').replace(/Name$/, '');
+    const cells = $(row).children('td').toArray().map(td => clean($(td).text()));
+    // last, first, middle, suffix, Name Number
+    if (cells.length !== 5 || cells[4] !== num) badName++;
+    const detail = $(`tr[id="${num}"]`);
+    const firstCells = detail.find('tr').toArray().map(tr => $(tr).children('td').toArray().map(td => clean($(td).text())));
+    const labels = new Set(firstCells.map(t => t[0]));
+    if (!['Incarceration Date:', `${releaseLabel}:`, 'Jail Housing Location:'].every(l => labels.has(l))) badSummary++;
+    if (!firstCells.some(t => (t[1] || '').replace(/\s*:$/, '').trim() === 'Arrest Date')) noArrest++;
+    const headers = firstCells.filter(t => t[1] === 'Offense Date');
+    if (headers.some(h => !needColumns.every(c => h.includes(c)))) badColumns++;
+  }
+  if (badName) problems.push(`${badName} of ${rows.length} name rows don't have 5 cells ending in the name number`);
+  if (badSummary) problems.push(`${badSummary} of ${rows.length} people lack Incarceration Date / ${releaseLabel} / Jail Housing Location`);
+  if (noArrest) problems.push(`${noArrest} of ${rows.length} people have no Arrest Date block`);
+  if (badColumns) problems.push(`${badColumns} of ${rows.length} people have a charges header without ${needColumns.join(', ')}`);
+  return problems;
+}
+
 // The roster and the release report share one layout: a name row
 // (tr#<num>Name) followed by a hidden detail row (tr#<num>.DetailOff).
 // The detail holds a summary table (incarceration date, scheduled release or
@@ -74,9 +109,10 @@ export function bookingId(nameNumber, bookedAt) {
 //
 // Arrest Location is deliberately not kept: it is often a street address,
 // and data/ is published.
-export function parseReport(html) {
+export function parseReport(html, kind = 'roster') {
   const $ = cheerio.load(html);
   const people = [];
+  const problems = layoutProblems($, kind);
 
   $('tr[id$="Name"]').each((_, row) => {
     const nameNumber = ($(row).attr('id') || '').replace(/Name$/, '');
@@ -151,7 +187,7 @@ export function parseReport(html) {
   const run = $('body').text().match(/Report Run on (\d{2})\/(\d{2})\/(\d{2}) at (\d{2}:\d{2}:\d{2})/);
   const reportRunAt = run ? `20${run[3]}-${run[1]}-${run[2]}T${run[4]}` : null;
 
-  return { people, reportRunAt };
+  return { people, reportRunAt, problems };
 }
 
 // Set ROSTER_HTML_FILE / RELEASES_HTML_FILE to parse saved copies instead of
@@ -160,15 +196,25 @@ async function load(url, fileEnv) {
   return process.env[fileEnv] ? fs.readFileSync(process.env[fileEnv], 'utf-8') : getWithRetry(url);
 }
 
+// A roster with a changed layout fails the run before anything is written.
 export async function fetchRoster() {
-  return parseReport(await load(ROSTER_URL, 'ROSTER_HTML_FILE'));
+  const result = parseReport(await load(ROSTER_URL, 'ROSTER_HTML_FILE'), 'roster');
+  if (result.problems.length) throw new Error(`Roster layout changed: ${result.problems.join('; ')}`);
+  return result;
 }
 
 // The release report covers the past 48 hours and is regenerated once a day
 // at 6 a.m. Non-fatal: on failure, release times fall back to "when we noticed".
 export async function fetchReleaseReport() {
   try {
-    return parseReport(await load(RELEASES_URL, 'RELEASES_HTML_FILE'));
+    const result = parseReport(await load(RELEASES_URL, 'RELEASES_HTML_FILE'), 'release');
+    // An empty report (nobody released in 48 hours) is fine; anything else
+    // that doesn't match the layout is not used.
+    if (result.problems.length && result.people.length) {
+      throw new Error(`Release report layout changed: ${result.problems.join('; ')}`);
+    }
+    if (!result.people.length) console.error('Release report lists nobody; release times fall back to observed.');
+    return result;
   } catch (err) {
     console.error('Release report fetch failed:', err.message);
     return { people: [], reportRunAt: null };
