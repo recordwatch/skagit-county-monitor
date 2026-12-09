@@ -193,10 +193,10 @@
         "offenseDate": "2026-12-07T20:15:00",
         "incident": "26-M17834",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00675-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -4571,10 +4571,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T21:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T17:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -8242,10 +8242,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-23T10:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-08T17:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
