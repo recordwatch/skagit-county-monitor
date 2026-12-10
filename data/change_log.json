@@ -1,5 +1,42 @@
 [
   {
+    "id": "732146-20261210132000",
+    "nameNumber": "732146",
+    "name": "HALL, KEVIN DENNIS",
+    "bookedAt": "2026-12-10T13:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-10T12:43:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-10T12:43:00",
+        "incident": "26-14764",
+        "court": "DC",
+        "courtReference": "6A0450983",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T15:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "729379-20261210130000",
     "nameNumber": "729379",
     "name": "CARDENAS, ARTURO ESPINOSA",
@@ -612,7 +649,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -624,7 +661,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -636,7 +673,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -648,7 +685,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -17122,10 +17159,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-10T16:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T15:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -27856,7 +27893,7 @@
     "nameNumber": "733149",
     "name": "HANCOCK, MATTHEW GREGORY",
     "bookedAt": "2026-10-23T21:30:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-22T21:30:00",
     "location": "Q208",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -27867,7 +27904,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 25000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT-2 STRNGULTN/SUFFOCATN-DV",
@@ -27875,9 +27912,9 @@
         "incident": "25-12929",
         "court": "SC",
         "courtReference": "26-1-00590-29",
-        "bailAmount": 25000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -27888,8 +27925,20 @@
         "court": "SC",
         "courtReference": "26-1-00590-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 3RD - BODILY HARM BY WEAPON",
+        "offenseDate": "2026-10-23T00:00:00",
+        "incident": "26-12929",
+        "court": "SC",
+        "courtReference": "26-1-00590-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -37182,7 +37231,7 @@
     "name": "MARTINEZ, CHRISTOPHER GABRIEL",
     "bookedAt": "2026-10-06T20:50:00",
     "scheduledRelease": null,
-    "location": "J104",
+    "location": "M101",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -51435,7 +51484,7 @@
     "nameNumber": "629698",
     "name": "TORRES-MEJIA, GONZALO",
     "bookedAt": "2026-04-11T06:05:00",
-    "scheduledRelease": "2027-01-05T06:00:00",
+    "scheduledRelease": "2027-01-05T05:00:00",
     "location": "MALE WORK RELEASE (E102)",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
