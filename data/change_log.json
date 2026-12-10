@@ -1,5 +1,42 @@
 [
   {
+    "id": "519232-20261209210500",
+    "nameNumber": "519232",
+    "name": "HOBBS, TERRY LEE",
+    "bookedAt": "2026-12-09T21:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-09T19:29:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-09T19:29:00",
+        "incident": "26-W05854",
+        "court": "SWMC",
+        "courtReference": "6A0445293",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T23:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "470285-20261209170000",
     "nameNumber": "470285",
     "name": "FAUST, JAMES FRED",

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T22:11:16",
+  "generatedAt": "2026-12-09T23:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 890,
-    "bookingsObserved": 687,
+    "bookingsTracked": 891,
+    "bookingsObserved": 688,
     "releasesObserved": 726,
-    "inCustody": 164,
-    "uniquePeople": 836
+    "inCustody": 165,
+    "uniquePeople": 837
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 10,
+      "booked": 11,
       "released": 10
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 223,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -232,12 +232,12 @@
       "pct": 1.5
     },
     {
-      "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 38,
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 39,
       "pct": 1.4
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "PROTECTION ORDER VIOLATION-DV",
       "count": 38,
       "pct": 1.4
     },
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 80,
-      "pct": 9,
+      "count": 81,
+      "pct": 9.1,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 90,
+      "count": 91,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 173,
-      "pct": 19.5
+      "count": 174,
+      "pct": 19.6
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -489,13 +489,13 @@
       "pct": 6.1
     },
     {
-      "name": "Amended",
+      "name": "Bail Bond Release",
       "count": 83,
       "pct": 4.3
     },
     {
-      "name": "Bail Bond Release",
-      "count": 82,
+      "name": "Amended",
+      "count": 83,
       "pct": 4.3
     },
     {
@@ -638,12 +638,12 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 52.2,
-    "currentLongestDaysHeld": 1028.2
+    "currentMedianDaysHeld": 50.4,
+    "currentLongestDaysHeld": 1028.3
   },
   "bond": {
     "withBond": 111,
-    "noBond": 53,
+    "noBond": 54,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17844000
