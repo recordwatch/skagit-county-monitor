@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:11:17",
+  "generatedAt": "2026-12-10T05:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 892,
@@ -480,8 +480,8 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 127,
-      "pct": 6.6
+      "count": 129,
+      "pct": 6.7
     },
     {
       "name": "Dismissed",
