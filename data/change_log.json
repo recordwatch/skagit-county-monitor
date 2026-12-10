@@ -116,7 +116,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-12-09T12:20:00",
         "incident": "26-M17913",
         "court": "MVMC",
@@ -189,7 +189,7 @@
     "name": "SIMMONS, RILEY MICHAEL",
     "bookedAt": "2026-12-09T11:45:00",
     "scheduledRelease": null,
-    "location": "N102",
+    "location": "N104",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
