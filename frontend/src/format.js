@@ -21,6 +21,15 @@ export function formatDateTime(ts) {
   return ts ? `${formatDate(ts)} ${formatTime(ts)}`.trim() : ''
 }
 
+export function dayHeading(ts) {
+  if (!ts) return 'Date unknown'
+  const d = new Date(`${ts.slice(0, 10)}T00:00:00`)
+  if (isNaN(d)) return ts
+  const opts = { weekday: 'long', month: 'long', day: 'numeric' }
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric'
+  return d.toLocaleDateString('en-US', opts)
+}
+
 // Date-only strings ("2026-09-22") parse as UTC in JS; add a time so they
 // parse as local midnight like full timestamps do.
 function toDate(ts) {
