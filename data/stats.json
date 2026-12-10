@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T15:11:18",
+  "generatedAt": "2026-12-09T16:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 887,
-    "bookingsObserved": 684,
+    "bookingsTracked": 888,
+    "bookingsObserved": 685,
     "releasesObserved": 726,
-    "inCustody": 161,
-    "uniquePeople": 833
+    "inCustody": 162,
+    "uniquePeople": 834
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 7,
+      "booked": 8,
       "released": 10
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 181,
-      "pct": 6.6
+      "count": 182,
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 193,
-      "pct": 21.8,
+      "count": 194,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 311,
-      "pct": 11.4,
+      "count": 313,
+      "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "TC",
-      "count": 20,
-      "pct": 0.7,
+      "count": 21,
+      "pct": 0.8,
       "label": "TC"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 171,
-      "pct": 19.3
+      "count": 172,
+      "pct": 19.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,12 +399,12 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 113,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 74,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 11,
-      "pct": 7.3
+      "count": 12,
+      "pct": 8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -577,8 +577,8 @@
     },
     {
       "name": "Q",
-      "count": 27,
-      "pct": 18
+      "count": 26,
+      "pct": 17.3
     },
     {
       "name": "R",
@@ -590,7 +590,7 @@
     {
       "name": "Cash/Bond Accepted",
       "count": 681,
-      "pct": 94.5
+      "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
@@ -599,8 +599,8 @@
     },
     {
       "name": "Cash Only",
-      "count": 7,
-      "pct": 1
+      "count": 8,
+      "pct": 1.1
     }
   ],
   "releaseSources": {
@@ -638,12 +638,12 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 55.3,
-    "currentLongestDaysHeld": 1027.9
+    "currentMedianDaysHeld": 54.6,
+    "currentLongestDaysHeld": 1028
   },
   "bond": {
     "withBond": 109,
-    "noBond": 52,
+    "noBond": 53,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17840500
