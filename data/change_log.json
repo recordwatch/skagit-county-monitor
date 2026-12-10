@@ -1,9 +1,9 @@
 [
   {
-    "id": "34366-20261210094000",
-    "nameNumber": "34366",
-    "name": "MARQUIS-BOSTON, KEALY MARIE",
-    "bookedAt": "2026-12-10T09:40:00",
+    "id": "160746-20261210100000",
+    "nameNumber": "160746",
+    "name": "SYLVIA, LUKE GEORGE",
+    "bookedAt": "2026-12-10T10:00:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": null,
@@ -17,6 +17,67 @@
     ],
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T12:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "34366-20261210094000",
+    "nameNumber": "34366",
+    "name": "MARQUIS-BOSTON, KEALY MARIE",
+    "bookedAt": "2026-12-10T09:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-10T09:17:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-05-18T00:00:00",
+        "incident": "26-05681",
+        "court": "DC",
+        "courtReference": "C00069587",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-05-31T00:00:00",
+        "incident": "26-06343",
+        "court": "DC",
+        "courtReference": "C00069349",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION ATTEMPT",
+        "offenseDate": "2026-07-21T00:00:00",
+        "incident": "26-08738",
+        "court": "DC",
+        "courtReference": "C00069593",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T11:11:18",
     "releasedAt": null,
@@ -66,10 +127,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T01:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -164,10 +225,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T18:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -201,10 +262,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T17:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -250,10 +311,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T16:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -508,10 +569,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T07:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T12:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
