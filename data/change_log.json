@@ -1,5 +1,42 @@
 [
   {
+    "id": "739790-20261209155500",
+    "nameNumber": "739790",
+    "name": "ALDRICH, STEPHANIE ELAINE",
+    "bookedAt": "2026-12-09T15:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-09T15:55:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2024-10-02T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0009475",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T17:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "689553-20261209125500",
     "nameNumber": "689553",
     "name": "CRISE, JUSTIN THOMAS",
@@ -54,7 +91,7 @@
     "name": "CRUZ-GARCIA, SAUL",
     "bookedAt": "2026-12-09T11:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N207",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -91,7 +128,7 @@
     "name": "SIMMONS, RILEY MICHAEL",
     "bookedAt": "2026-12-09T11:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N102",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
