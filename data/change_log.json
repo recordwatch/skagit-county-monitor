@@ -1,5 +1,54 @@
 [
   {
+    "id": "743748-20261210001500",
+    "nameNumber": "743748",
+    "name": "MUTHOMI, LEWIS",
+    "bookedAt": "2026-12-10T00:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-09T23:38:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-16T00:00:00",
+        "incident": "26-A07066",
+        "court": "AMC",
+        "courtReference": "6A0287804",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-16T00:00:00",
+        "incident": "26-A07066",
+        "court": "AMC",
+        "courtReference": "6A0287804",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T01:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "519232-20261209210500",
     "nameNumber": "519232",
     "name": "HOBBS, TERRY LEE",

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T00:11:15",
+  "generatedAt": "2026-12-10T01:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 891,
-    "bookingsObserved": 688,
+    "bookingsTracked": 892,
+    "bookingsObserved": 689,
     "releasesObserved": 727,
-    "inCustody": 164,
+    "inCustody": 165,
     "uniquePeople": 837
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 0,
+      "booked": 1,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 223,
-      "pct": 8.1
+      "count": 224,
+      "pct": 8.2
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 134,
+      "count": 135,
       "pct": 4.9
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 66,
-      "pct": 7.4,
+      "count": 67,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 123,
-      "pct": 4.5,
+      "count": 125,
+      "pct": 4.6,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 174,
-      "pct": 19.6
+      "pct": 19.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 135,
-      "pct": 15.2
+      "count": 136,
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 685,
+      "count": 687,
       "pct": 94.4
     },
     {
@@ -638,15 +638,15 @@
         "count": 48
       }
     ],
-    "currentMedianDaysHeld": 52.3,
+    "currentMedianDaysHeld": 50.4,
     "currentLongestDaysHeld": 1028.3
   },
   "bond": {
-    "withBond": 111,
+    "withBond": 112,
     "noBond": 53,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17844000
+    "totalBond": 17854000
   },
   "chargesPerBooking": 3.1
 }
