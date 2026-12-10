@@ -94,7 +94,7 @@ test('placeholder page: problem', () => {
 
 // ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
 
-function scrapeWith(n, rosterHtml, { env = {}, releasesHtml = page([], 'release') } = {}) {
+function scrapeWith(n, rosterHtml, { env = {}, releasesHtml = page([], 'release'), edit = l => l } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'skagit-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: `${100001 + i}-20261203201500`, nameNumber: String(100001 + i), name: `LAST${i + 1}, FIRST`,
@@ -102,7 +102,7 @@ function scrapeWith(n, rosterHtml, { env = {}, releasesHtml = page([], 'release'
     firstSeen: '2026-12-03T20:47:00', releasedAt: null, baseline: false,
   }));
   fs.mkdirSync(path.join(dir, 'data'));
-  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
+  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(edit(log)));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
   fs.writeFileSync(path.join(dir, 'roster.html'), rosterHtml);
   fs.writeFileSync(path.join(dir, 'releases.html'), releasesHtml);
@@ -114,7 +114,7 @@ function scrapeWith(n, rosterHtml, { env = {}, releasesHtml = page([], 'release'
   const after = JSON.parse(fs.readFileSync(path.join(dir, 'data/change_log.json'), 'utf8'));
   fs.rmSync(dir, { recursive: true, force: true });
   const released = after.filter(e => e.status === 'released');
-  return { code, out, rows: after.length, released: released.length, official: released.filter(e => e.releaseSource === 'official').length };
+  return { code, out, after, rows: after.length, released: released.length, official: released.filter(e => e.releaseSource === 'official').length };
 }
 
 test('guard: 9 of 100 leave (a busy court hour) -> run goes through', () => {
@@ -174,4 +174,42 @@ test('release report: good layout gives official; changed layout falls back to o
   assert.match(bad.out, /Release report layout changed/);
   assert.equal(bad.released, 1);
   assert.equal(bad.official, 0);
+});
+
+// ── Reappearance: a booking marked released is listed again ──────────────────
+
+const releasedFirst = (reversals) => log => log.map((e, i) => i === 0
+  ? { ...e, status: 'released', releasedAt: '2026-12-08T09:30:00', releaseSource: 'observed', ...(reversals ? { releaseReversals: reversals } : {}) }
+  : e);
+
+test('reappearance: release undone, kept in releaseReversals, REAPPEARED logged, no duplicate', () => {
+  const r = scrapeWith(3, page(people(1, 3)), { edit: releasedFirst() });
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /REAPPEARED: LAST1, FIRST \(100001\), released 2026-12-08T09:30:00 \(observed\)/);
+  assert.equal(r.rows, 3);
+  const e = r.after.find(x => x.nameNumber === '100001');
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.releaseSource, null);
+  assert.equal(e.releaseReversals.length, 1);
+  assert.equal(e.releaseReversals[0].releasedAt, '2026-12-08T09:30:00');
+  assert.equal(e.releaseReversals[0].releaseSource, 'observed');
+  assert.match(e.releaseReversals[0].reversedAt, /^\d{4}-\d{2}-\d{2}T/);
+});
+
+test('reappearance a second time: earlier reversal kept, new one added after it', () => {
+  const earlier = { releasedAt: '2026-12-05T08:00:00', releaseSource: 'official', reversedAt: '2026-12-05T09:00:00' };
+  const r = scrapeWith(3, page(people(1, 3)), { edit: releasedFirst([earlier]) });
+  assert.equal(r.code, 0, r.out);
+  const e = r.after.find(x => x.nameNumber === '100001');
+  assert.equal(e.releaseReversals.length, 2);
+  assert.deepEqual(e.releaseReversals[0], earlier);
+  assert.equal(e.releaseReversals[1].releasedAt, '2026-12-08T09:30:00');
+});
+
+test('someone simply still in custody: no REAPPEARED line, no releaseReversals', () => {
+  const r = scrapeWith(3, page(people(1, 3)));
+  assert.equal(r.code, 0, r.out);
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.equal(r.after.some(e => 'releaseReversals' in e), false);
 });
