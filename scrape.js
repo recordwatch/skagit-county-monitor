@@ -224,6 +224,17 @@ async function run() {
       continue;
     }
 
+    // Listed again after we marked it released: undo the release, but keep
+    // it in releaseReversals (oldest first) so the history shows it.
+    // Before 2026-12-10 the release was silently erased.
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${inmate.name} (${inmate.nameNumber}), released ${existing.releasedAt} (${existing.releaseSource})`);
+      existing.releaseReversals = [
+        ...(existing.releaseReversals || []),
+        { releasedAt: existing.releasedAt, releaseSource: existing.releaseSource, reversedAt: now },
+      ];
+    }
+
     // Still in custody: refresh fields that change during a stay. Keep old
     // charges if the page shows none, so a flaky render never wipes good data.
     existing.status = 'in_custody';

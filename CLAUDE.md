@@ -1,5 +1,12 @@
 # Skagit Jail Roster — Project Context
 
+## Pending verification
+Built and merged but not yet seen in production. Remove an item once it's
+confirmed, noting the date and evidence.
+1. **Reappearance** (added 2026-12-10): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
 ## What it is
 A public jail roster monitor for Skagit County, WA, built from the same
 template as `recordwatch/clark-county-monitor`, `lewis-county-monitor` and
@@ -82,8 +89,13 @@ roster, tracks bookings and releases, and serves a static site.
   must have the columns the parser reads. A changed roster fails the run
   with nothing written; a changed release report logs it and release times
   fall back to `observed` (retried for 3 days).
-- Tests: `npm test` (layout checks, and end-to-end runs of `scrape.js`
-  against built pages in a throwaway `DATA_DIR`).
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
+  in `releaseReversals` (`{ releasedAt, releaseSource, reversedAt }`, oldest
+  first; added 2026-12-10, same as Clark, Lewis and Cowlitz). Before that the
+  release was silently erased. 0 reversals in the data then.
+- Tests: `npm test` (layout checks, the guard and reappearance: end-to-end
+  runs of `scrape.js` against built pages in a throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
