@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:11:17",
+  "generatedAt": "2026-12-11T01:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 900,
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.4
+      "pct": 11.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 6.7
+      "count": 11,
+      "pct": 7.3
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "M",
       "count": 12,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,7 +563,7 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "N",
@@ -573,12 +573,12 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 659,
+      "count": 661,
       "pct": 94.4
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1029.3
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 57,
+    "withBond": 103,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17528500
+    "totalBond": 17530500
   },
   "chargesPerBooking": 3.1
 }

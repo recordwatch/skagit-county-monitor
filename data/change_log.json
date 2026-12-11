@@ -5,7 +5,7 @@
     "name": "BJORKLUND, SAMUEL NELS",
     "bookedAt": "2026-12-10T19:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -15,7 +15,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -23,8 +23,8 @@
         "incident": "26-14779",
         "court": "DC",
         "courtReference": "6A0224867",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -36,7 +36,7 @@
         "court": "DC",
         "courtReference": "6A0224867",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
