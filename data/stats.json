@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T03:11:16",
+  "generatedAt": "2026-12-11T04:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 900,
-    "bookingsObserved": 697,
+    "bookingsTracked": 901,
+    "bookingsObserved": 698,
     "releasesObserved": 741,
-    "inCustody": 159,
+    "inCustody": 160,
     "uniquePeople": 843
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 191,
-      "pct": 21.2,
+      "count": 192,
+      "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 126,
-      "pct": 4.5,
+      "count": 128,
+      "pct": 4.6,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 147,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 68,
-      "pct": 7.6
+      "count": 69,
+      "pct": 7.7
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -638,12 +638,12 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 56.8,
-    "currentLongestDaysHeld": 1029.4
+    "currentMedianDaysHeld": 56.1,
+    "currentLongestDaysHeld": 1029.5
   },
   "bond": {
     "withBond": 103,
-    "noBond": 56,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17530500

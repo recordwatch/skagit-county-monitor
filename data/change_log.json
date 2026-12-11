@@ -1,5 +1,54 @@
 [
   {
+    "id": "263881-20261211024500",
+    "nameNumber": "263881",
+    "name": "VAGEN, SAMANTHA ROSE",
+    "bookedAt": "2026-12-11T02:45:00",
+    "scheduledRelease": "2026-12-14T02:45:00",
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-11T02:45:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ANTIHARASSMENT PO VIOLATION",
+        "offenseDate": "2024-10-20T00:00:00",
+        "incident": "24-A06935",
+        "court": "AMC",
+        "courtReference": "4A0823499",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ANTIHARASSMENT PO VIOLATION",
+        "offenseDate": "2024-12-09T00:00:00",
+        "incident": "24-A08018",
+        "court": "AMC",
+        "courtReference": "4A0871831",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T04:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "696785-20261210191500",
     "nameNumber": "696785",
     "name": "BJORKLUND, SAMUEL NELS",
