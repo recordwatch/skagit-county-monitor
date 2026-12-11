@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T17:11:16",
+  "generatedAt": "2026-12-10T18:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 897,
     "bookingsObserved": 694,
-    "releasesObserved": 739,
-    "inCustody": 158,
+    "releasesObserved": 741,
+    "inCustody": 156,
     "uniquePeople": 841
   },
   "bookingsByDay": [
@@ -157,19 +157,19 @@
     {
       "date": "2026-12-10",
       "booked": 6,
-      "released": 12
+      "released": 14
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 225,
+      "count": 226,
       "pct": 8.2
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 183,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -179,7 +179,7 @@
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 139,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -222,6 +222,11 @@
       "pct": 1.6
     },
     {
+      "name": "PROTECTION ORDER VIOLATION-DV",
+      "count": 42,
+      "pct": 1.5
+    },
+    {
       "name": "ATTEMPT TO ELUDE",
       "count": 42,
       "pct": 1.5
@@ -234,11 +239,6 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 39,
-      "pct": 1.4
-    },
-    {
-      "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 38,
       "pct": 1.4
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1309,
-      "pct": 47.6,
+      "count": 1314,
+      "pct": 47.7,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 497,
-      "pct": 18.1,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 315,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.7
+      "pct": 11.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 6,
-      "pct": 4.1
+      "count": 7,
+      "pct": 4.9
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.3
+      "pct": 10.4
     },
     {
       "name": "M",
@@ -568,34 +568,34 @@
     {
       "name": "N",
       "count": 6,
-      "pct": 4.1
+      "pct": 4.2
     },
     {
       "name": "P",
-      "count": 27,
-      "pct": 18.6
+      "count": 26,
+      "pct": 18.1
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 17.2
+      "pct": 17.4
     },
     {
       "name": "R",
-      "count": 16,
-      "pct": 11
+      "count": 15,
+      "pct": 10.4
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 689,
-      "pct": 94.8
+      "count": 693,
+      "pct": 94.7
     },
     {
       "name": "SCRAM With Bail",
-      "count": 33,
-      "pct": 4.5
+      "count": 34,
+      "pct": 4.6
     },
     {
       "name": "Cash Only",
@@ -605,13 +605,13 @@
   ],
   "releaseSources": {
     "official": 722,
-    "observed": 17,
+    "observed": 19,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 736,
+    "releasedCount": 738,
     "medianDays": 1.6,
-    "meanDays": 22,
+    "meanDays": 22.1,
     "buckets": [
       {
         "label": "< 1 day",
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 62
+        "count": 63
       },
       {
         "label": "1–4 weeks",
@@ -635,18 +635,18 @@
       },
       {
         "label": "3+ months",
-        "count": 48
+        "count": 49
       }
     ],
     "currentMedianDaysHeld": 59.2,
-    "currentLongestDaysHeld": 1029
+    "currentLongestDaysHeld": 1029.1
   },
   "bond": {
     "withBond": 107,
-    "noBond": 51,
+    "noBond": 49,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17791500
+    "totalBond": 17931500
   },
   "chargesPerBooking": 3.1
 }

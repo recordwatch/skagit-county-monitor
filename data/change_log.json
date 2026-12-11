@@ -140,7 +140,7 @@
     "name": "MARQUIS-BOSTON, KEALY MARIE",
     "bookedAt": "2026-12-10T09:40:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J105",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -153,7 +153,7 @@
     "bondTotal": 8000,
     "charges": [
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-05-18T00:00:00",
         "incident": "26-05681",
         "court": "DC",
@@ -165,7 +165,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-05-31T00:00:00",
         "incident": "26-06343",
         "court": "DC",
@@ -177,7 +177,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "PROTECTION ORDER VIOLATION ATTEMPT",
+        "description": "PROTECTION ORDER VIOLATION ATTEMPT-DV",
         "offenseDate": "2026-07-21T00:00:00",
         "incident": "26-08738",
         "court": "DC",
@@ -189,7 +189,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-08-07T00:00:00",
         "incident": "26-09531",
         "court": "DC",
@@ -201,7 +201,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-08-07T00:00:00",
         "incident": "26-09531",
         "court": "DC",
@@ -1876,10 +1876,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T12:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T18:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -3117,7 +3117,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": 60000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -3125,7 +3125,7 @@
         "incident": "26-A07332",
         "court": "SC",
         "courtReference": "26-1-00674-29",
-        "bailAmount": 10000,
+        "bailAmount": 50000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -3185,6 +3185,54 @@
         "incident": "25-A02883",
         "court": "SC",
         "courtReference": "25-1-00510-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-03T23:40:00",
+        "incident": "26-A07332",
+        "court": "SC",
+        "courtReference": "26-1-00674-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-03T23:40:00",
+        "incident": "26-A07332",
+        "court": "SC",
+        "courtReference": "26-1-00674-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-03T23:40:00",
+        "incident": "26-A07332",
+        "court": "SC",
+        "courtReference": "26-1-00674-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "TAMPERING W WITNESS",
+        "offenseDate": "2026-12-03T23:40:00",
+        "incident": "26-A07332",
+        "court": "SC",
+        "courtReference": "26-1-00674-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -7733,7 +7781,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 100000,
+    "bondTotal": 200000,
     "charges": [
       {
         "description": "VEHICULAR HOMICIDE",
@@ -7741,7 +7789,7 @@
         "incident": "26-14216",
         "court": "SC",
         "courtReference": "INV",
-        "bailAmount": 100000,
+        "bailAmount": 200000,
         "bailType": "SCRAM With Bail",
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
@@ -7749,6 +7797,18 @@
       },
       {
         "description": "VEHICULAR HOMICIDE UNDER INFLUENCE INTOXICATING LIQUOR/DRUG",
+        "offenseDate": "2026-11-25T19:20:00",
+        "incident": "26-14216",
+        "court": "SC",
+        "courtReference": "26-1-00652-29",
+        "bailAmount": null,
+        "bailType": "SCRAM With Bail",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DUI",
         "offenseDate": "2026-11-25T19:20:00",
         "incident": "26-14216",
         "court": "SC",
@@ -45109,10 +45169,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T18:11:17",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
