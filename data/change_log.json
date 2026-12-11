@@ -186,7 +186,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DWLS/R 1ST DEGREE",
@@ -242,9 +242,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "BENTON J21Y06027",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": "Pending Transport",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
