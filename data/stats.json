@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:11:17",
+  "generatedAt": "2026-12-10T23:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 900,
@@ -217,17 +217,17 @@
       "pct": 1.6
     },
     {
+      "name": "ATTEMPT TO ELUDE",
+      "count": 43,
+      "pct": 1.6
+    },
+    {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 43,
       "pct": 1.6
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 42,
-      "pct": 1.5
-    },
-    {
-      "name": "ATTEMPT TO ELUDE",
       "count": 42,
       "pct": 1.5
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1322,
+      "count": 1323,
       "pct": 47.8,
       "label": "Skagit County Superior Court"
     },
@@ -461,17 +461,17 @@
     {
       "name": "Own Recognizance Release",
       "count": 922,
-      "pct": 47
+      "pct": 46.5
     },
     {
       "name": "Sentence Complete Release",
       "count": 207,
-      "pct": 10.6
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
       "count": 162,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "Serving Commit",
@@ -481,17 +481,17 @@
     {
       "name": "Dept Of Corrections Release",
       "count": 129,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "Dismissed",
-      "count": 124,
+      "count": 125,
       "pct": 6.3
     },
     {
       "name": "Amended",
-      "count": 88,
-      "pct": 4.5
+      "count": 98,
+      "pct": 4.9
     },
     {
       "name": "Bail Bond Release",
@@ -505,8 +505,8 @@
     },
     {
       "name": "Pending Transport",
-      "count": 20,
-      "pct": 1
+      "count": 32,
+      "pct": 1.6
     },
     {
       "name": "Sanction Release",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 680,
-      "pct": 94.6
+      "count": 659,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
       "count": 34,
-      "pct": 4.7
+      "pct": 4.9
     },
     {
       "name": "Cash Only",
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 56.6,
-    "currentLongestDaysHeld": 1029.2
+    "currentLongestDaysHeld": 1029.3
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 56,
+    "withBond": 102,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17601500
+    "totalBond": 17528500
   },
   "chargesPerBooking": 3.1
 }

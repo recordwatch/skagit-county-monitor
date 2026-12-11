@@ -10,9 +10,9 @@
     "arrestType": null,
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-10T18:04:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": null,
@@ -12185,7 +12185,7 @@
         "offenseDate": "2026-11-18T06:36:00",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "HOLD",
+        "courtReference": "ISLAND C20-00195",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -34564,7 +34564,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 23500,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
@@ -34572,9 +34572,9 @@
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00572-29",
-        "bailAmount": 20000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34585,7 +34585,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
@@ -34597,7 +34597,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
@@ -34608,9 +34608,9 @@
         "incident": "24-13115",
         "court": "SC",
         "courtReference": "24-1-00861-29",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34621,8 +34621,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34633,8 +34633,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34645,8 +34645,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34657,8 +34657,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34669,8 +34669,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34681,8 +34681,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34693,8 +34693,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34705,8 +34705,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34717,8 +34717,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34729,8 +34729,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34741,8 +34741,8 @@
         "court": "SC",
         "courtReference": "24-1-00861-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -34791,6 +34791,18 @@
         "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2026-10-12T05:21:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "24-1-00861-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       }
@@ -40498,7 +40510,7 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "bondTotal": 50000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
@@ -40506,9 +40518,9 @@
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00486-29",
-        "bailAmount": 50000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "DEPARTMENT OF CORRECTIONS"
       },
@@ -40519,8 +40531,8 @@
         "court": "SC",
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "DEPARTMENT OF CORRECTIONS"
       },
@@ -40532,7 +40544,7 @@
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40556,7 +40568,7 @@
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40640,7 +40652,7 @@
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40651,8 +40663,8 @@
         "court": "SC",
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40663,8 +40675,8 @@
         "court": "SC",
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40675,8 +40687,8 @@
         "court": "SC",
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -40687,8 +40699,8 @@
         "court": "SC",
         "courtReference": "26-1-00486-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
