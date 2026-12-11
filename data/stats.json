@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T14:11:20",
+  "generatedAt": "2026-12-11T15:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 905,
-    "bookingsObserved": 702,
+    "bookingsTracked": 906,
+    "bookingsObserved": 703,
     "releasesObserved": 746,
-    "inCustody": 159,
-    "uniquePeople": 846
+    "inCustody": 160,
+    "uniquePeople": 847
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 5,
+      "booked": 6,
       "released": 5
     }
   ],
@@ -214,7 +214,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 46,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "ATTEMPT TO ELUDE",
@@ -243,7 +243,7 @@
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
-      "count": 33,
+      "count": 34,
       "pct": 1.2
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 108,
-      "pct": 11.9,
+      "count": 109,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 71,
-      "pct": 7.9,
+      "pct": 7.8,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1323,
+      "count": 1325,
       "pct": 47.5,
       "label": "Skagit County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "MVMC",
       "count": 322,
-      "pct": 11.6,
+      "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -389,7 +389,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 147,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 114,
-      "pct": 12.6
+      "count": 115,
+      "pct": 12.7
     },
     {
       "name": "DUI CITATION ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 653,
+      "count": 655,
       "pct": 94.4
     },
     {
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 57.3,
+    "currentMedianDaysHeld": 56.6,
     "currentLongestDaysHeld": 1029.9
   },
   "bond": {
-    "withBond": 102,
+    "withBond": 103,
     "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17509500
+    "totalBond": 17514500
   },
   "chargesPerBooking": 3.1
 }

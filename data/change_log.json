@@ -1,5 +1,54 @@
 [
   {
+    "id": "696600-20261211141000",
+    "nameNumber": "696600",
+    "name": "CLARK, ZACKARY ALLEN",
+    "bookedAt": "2026-12-11T14:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-11T14:10:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-01-10T00:00:00",
+        "incident": "26-B00246",
+        "court": "SC",
+        "courtReference": "26-1-00091-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "TRAFFIC STOLEN PROP 1ST",
+        "offenseDate": "2026-01-10T00:00:00",
+        "incident": "26-B00246",
+        "court": "SC",
+        "courtReference": "26-1-00091-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T15:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "282976-20261211094500",
     "nameNumber": "282976",
     "name": "CALDWELL, SETH THOMAS",
