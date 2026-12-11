@@ -30,17 +30,42 @@
     "bookedAt": "2026-12-10T18:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-10T17:06:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-10T17:06:00",
+        "incident": "26-14778",
+        "court": "DC",
+        "courtReference": "6A0031271",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-10T17:06:00",
+        "incident": "26-14778",
+        "court": "DC",
+        "courtReference": "6A0031271",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T21:11:16",
     "releasedAt": null,
@@ -53,7 +78,7 @@
     "name": "VANDERSTOEP, LEAH NICOLE",
     "bookedAt": "2026-12-10T16:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J207",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -189,13 +214,13 @@
     "bookedAt": "2026-12-10T12:20:00",
     "scheduledRelease": null,
     "location": "R205",
-    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-10T12:20:00",
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": 5000,
@@ -210,7 +235,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -222,7 +247,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -2990,7 +3015,7 @@
         "incident": "26-M08102",
         "court": "MVMC",
         "courtReference": "6A0288025",
-        "bailAmount": 10000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3014,7 +3039,7 @@
         "incident": "26-M13982",
         "court": "MVMC",
         "courtReference": "6A0316036",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3038,7 +3063,7 @@
         "incident": "25-M11120",
         "court": "MVMC",
         "courtReference": "5A0505354",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3050,7 +3075,7 @@
         "incident": "25-M11228",
         "court": "MVMC",
         "courtReference": "5A0605773",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3062,7 +3087,7 @@
         "incident": "25-M12089",
         "court": "MVMC",
         "courtReference": "5A0680878",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3074,7 +3099,7 @@
         "incident": "25-M14211",
         "court": "MVMC",
         "courtReference": "5A0796012",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -4042,7 +4067,7 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103388",
-        "bailAmount": 12000,
+        "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -4054,7 +4079,7 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103389",
-        "bailAmount": 1000,
+        "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -4066,7 +4091,7 @@
         "incident": "26-B02350",
         "court": "BMC",
         "courtReference": "6A0224027",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -4078,7 +4103,7 @@
         "incident": "26-B05831",
         "court": "BMC",
         "courtReference": "6A0340816",
-        "bailAmount": 1000,
+        "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -42799,7 +42824,7 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "bondTotal": 50000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 3RD LAW ENFORCEMENT",
@@ -42807,9 +42832,9 @@
         "incident": "25-B04109",
         "court": "SC",
         "courtReference": "25-1-00391-29",
-        "bailAmount": 50000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -42868,8 +42893,8 @@
         "court": "SC",
         "courtReference": "25-1-00391-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -42880,8 +42905,20 @@
         "court": "SC",
         "courtReference": "25-1-00391-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "FALSE STATEMENT TO PUB SERVANT",
+        "offenseDate": "2025-04-15T00:00:00",
+        "incident": "25-SP0486",
+        "court": "DC",
+        "courtReference": "PA0009061",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       }
@@ -50114,7 +50151,7 @@
         "agency": "DRUG TASK FORCE"
       }
     ],
-    "bondTotal": 250000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "COMMUNITY CUSTODY VIOLATOR",
@@ -50122,9 +50159,9 @@
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00293-29",
-        "bailAmount": 250000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "DEPARTMENT OF CORRECTIONS"
       },
@@ -50147,8 +50184,8 @@
         "court": "SC",
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -50159,8 +50196,8 @@
         "court": "SC",
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -50171,8 +50208,8 @@
         "court": "SC",
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -50183,8 +50220,8 @@
         "court": "SC",
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       }
