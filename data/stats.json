@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T18:11:17",
+  "generatedAt": "2026-12-10T19:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 897,
-    "bookingsObserved": 694,
+    "bookingsTracked": 898,
+    "bookingsObserved": 695,
     "releasesObserved": 741,
-    "inCustody": 156,
-    "uniquePeople": 841
+    "inCustody": 157,
+    "uniquePeople": 842
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 6,
+      "booked": 7,
       "released": 14
     }
   ],
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1314,
+      "count": 1317,
       "pct": 47.7,
       "label": "Skagit County Superior Court"
     },
@@ -461,12 +461,12 @@
     {
       "name": "Own Recognizance Release",
       "count": 922,
-      "pct": 47.5
+      "pct": 47.4
     },
     {
       "name": "Sentence Complete Release",
       "count": 207,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "Declined To Prosecute",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 137,
+      "count": 139,
       "pct": 7.1
     },
     {
@@ -489,12 +489,12 @@
       "pct": 6.1
     },
     {
-      "name": "Bail Bond Release",
-      "count": 83,
-      "pct": 4.3
+      "name": "Amended",
+      "count": 86,
+      "pct": 4.4
     },
     {
-      "name": "Amended",
+      "name": "Bail Bond Release",
       "count": 83,
       "pct": 4.3
     },
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,12 +543,12 @@
     {
       "name": "J",
       "count": 7,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "M",
@@ -567,35 +567,35 @@
     },
     {
       "name": "N",
-      "count": 6,
-      "pct": 4.2
+      "count": 7,
+      "pct": 4.8
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 18.1
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 17.4
+      "pct": 17.2
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 10.4
+      "pct": 10.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 693,
+      "count": 691,
       "pct": 94.7
     },
     {
       "name": "SCRAM With Bail",
       "count": 34,
-      "pct": 4.6
+      "pct": 4.7
     },
     {
       "name": "Cash Only",
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1029.1
   },
   "bond": {
-    "withBond": 107,
-    "noBond": 49,
+    "withBond": 106,
+    "noBond": 51,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17931500
+    "totalBond": 17921500
   },
   "chargesPerBooking": 3.1
 }
