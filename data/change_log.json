@@ -5,7 +5,7 @@
     "name": "CALDWELL, SETH THOMAS",
     "bookedAt": "2026-12-11T09:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -54,7 +54,7 @@
     "name": "HARPER, MICHAEL SHANE",
     "bookedAt": "2026-12-11T09:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N203",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -3619,7 +3619,7 @@
     "nameNumber": "504392",
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-30T18:00:00",
     "location": "M203",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -3749,6 +3749,18 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-03-31T00:00:00",
+        "incident": "26-03562",
+        "court": "DC",
+        "courtReference": "6A0042895",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
       }
@@ -13645,7 +13657,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 26000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -13677,9 +13689,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00211507",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "BOND SURR/REVOC ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -13690,8 +13702,8 @@
         "court": "DC",
         "courtReference": "T00211507",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "BOND SURR/REVOC ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -13701,9 +13713,9 @@
         "incident": "15-04814",
         "court": "DC",
         "courtReference": "5Z0349883",
-        "bailAmount": 15000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "BOND SURR/REVOC ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -21351,7 +21363,7 @@
     "name": "ESTEBAN-NICOLAS, RUDY",
     "bookedAt": "2026-11-05T14:10:00",
     "scheduledRelease": null,
-    "location": "MALE WORK RELEASE (E102)",
+    "location": "P106",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
