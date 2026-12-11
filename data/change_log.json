@@ -6,8 +6,8 @@
     "bookedAt": "2026-12-10T19:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-10T18:04:00",
@@ -16,7 +16,32 @@
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-10T18:04:00",
+        "incident": "26-14779",
+        "court": "DC",
+        "courtReference": "6A0224867",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MAL MISCH 3RD DEG",
+        "offenseDate": "2026-12-10T18:04:00",
+        "incident": "26-14779",
+        "court": "DC",
+        "courtReference": "6A0224867",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T21:11:16",
     "releasedAt": null,
@@ -29,7 +54,7 @@
     "name": "SHOCKEY, NICHOLAS WADE",
     "bookedAt": "2026-12-10T18:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -42,7 +67,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2026-12-10T17:06:00",
         "incident": "26-14778",
         "court": "DC",
@@ -54,7 +79,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "DISORDERLY CONDUCT",
+        "description": "DISORDERLY CONDUCT DVPA",
         "offenseDate": "2026-12-10T17:06:00",
         "incident": "26-14778",
         "court": "DC",
