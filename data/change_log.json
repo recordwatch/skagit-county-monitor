@@ -29,7 +29,7 @@
     "name": "HALL, KEVIN DENNIS",
     "bookedAt": "2026-12-10T13:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J102",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -104,17 +104,42 @@
     "bookedAt": "2026-12-10T12:20:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-10T12:20:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2026-08-03T00:00:00",
+        "incident": "26-A04665",
+        "court": "SC",
+        "courtReference": "26-1-00434-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-08-03T00:00:00",
+        "incident": "26-A04665",
+        "court": "SC",
+        "courtReference": "26-1-00434-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T13:11:14",
     "releasedAt": null,
@@ -174,7 +199,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 8000,
+    "bondTotal": 13000,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION-DV",
@@ -267,6 +292,18 @@
         "court": "SWMC",
         "courtReference": "6A0112386",
         "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION ATTEMPT",
+        "offenseDate": "2026-07-01T00:00:00",
+        "incident": "26-M09555",
+        "court": "MVMC",
+        "courtReference": "6A0196154",
+        "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
@@ -2471,7 +2508,7 @@
     "nameNumber": "185166",
     "name": "ESQUIVEL-BERNAL, OSCAR",
     "bookedAt": "2026-12-05T03:55:00",
-    "scheduledRelease": "2026-12-09T08:44:29",
+    "scheduledRelease": "2026-12-16T08:55:00",
     "location": "P205",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -2482,7 +2519,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -2502,9 +2539,9 @@
         "incident": "26-W05446",
         "court": "SC",
         "courtReference": "26-1-00633-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -2515,8 +2552,8 @@
         "court": "SC",
         "courtReference": "26-1-00633-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -2581,14 +2618,14 @@
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "IDENTITY THEFT 2ND",
+        "description": "CRIMINAL IMPERSONATION 1ST-ASSUMES FALSE IDENTITY",
         "offenseDate": "2026-11-10T00:00:00",
         "incident": "26-W05446",
         "court": "SC",
         "courtReference": "26-1-00633-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -40692,7 +40729,7 @@
     "nameNumber": "108666",
     "name": "DRUCKREY, JEFFREY JAMES",
     "bookedAt": "2026-09-21T01:55:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2027-02-27T01:55:00",
     "location": "Q203",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -40703,7 +40740,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 25000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
@@ -40711,9 +40748,9 @@
         "incident": "26-W04605",
         "court": "SC",
         "courtReference": "26-1-00531-29",
-        "bailAmount": 25000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -40724,8 +40761,8 @@
         "court": "SC",
         "courtReference": "26-1-00531-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -40736,8 +40773,8 @@
         "court": "SC",
         "courtReference": "26-1-00531-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
