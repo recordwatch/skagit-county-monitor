@@ -690,10 +690,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T07:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T16:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1437,10 +1437,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T15:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-10T16:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -13074,7 +13074,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "HARASSMENT/PRIOR CON - FELONY-DV",
+        "description": "HARASSEMENT/THREATS TO KILL DV - FELONY",
         "offenseDate": "2026-07-17T00:00:00",
         "incident": "26-08466",
         "court": "SC",
@@ -23339,7 +23339,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 2ND DEGREE",
+        "description": "ASSAULT 2ND POISON",
         "offenseDate": "2026-11-01T10:26:00",
         "incident": "26-M16156",
         "court": "SC",
