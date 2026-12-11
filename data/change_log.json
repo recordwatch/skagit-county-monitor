@@ -5,7 +5,7 @@
     "name": "GARDUNO-JUAREZ, JOSE EDUARDO",
     "bookedAt": "2026-12-11T03:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -70,7 +70,7 @@
         "offenseDate": "2020-06-30T00:00:00",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "J21Y06027",
+        "courtReference": "BENTON J21Y06027",
         "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -89,7 +89,7 @@
     "nameNumber": "263881",
     "name": "VAGEN, SAMANTHA ROSE",
     "bookedAt": "2026-12-11T02:45:00",
-    "scheduledRelease": "2026-12-14T02:45:00",
+    "scheduledRelease": "2026-12-16T02:45:00",
     "location": "J203",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
@@ -630,8 +630,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-10T01:11:18",
-    "releasedAt": "2026-12-10T12:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T11:55:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -728,8 +728,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T18:11:15",
-    "releasedAt": "2026-12-10T12:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T11:55:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -765,8 +765,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T17:11:18",
-    "releasedAt": "2026-12-10T12:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T11:31:12",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -814,8 +814,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T16:11:18",
-    "releasedAt": "2026-12-10T12:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T11:55:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -851,8 +851,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T14:11:16",
-    "releasedAt": "2026-12-10T10:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T09:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -888,8 +888,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T14:11:16",
-    "releasedAt": "2026-12-10T10:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T09:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1035,8 +1035,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T07:11:16",
-    "releasedAt": "2026-12-10T16:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T15:08:14",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1072,8 +1072,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-09T07:11:16",
-    "releasedAt": "2026-12-10T12:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T11:55:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1782,8 +1782,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-07T15:11:18",
-    "releasedAt": "2026-12-10T16:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T15:45:21",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2208,8 +2208,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-06T12:11:16",
-    "releasedAt": "2026-12-10T18:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T17:22:36",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2645,8 +2645,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-05T20:11:16",
-    "releasedAt": "2026-12-10T10:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T09:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -11029,8 +11029,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-20T14:11:19",
-    "releasedAt": "2026-12-10T17:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T16:05:09",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -17576,8 +17576,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-10T16:11:16",
-    "releasedAt": "2026-12-10T15:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T14:20:39",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -45561,8 +45561,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": "2026-12-10T18:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-10T17:18:04",
+    "releaseSource": "official",
     "baseline": true
   },
   {
