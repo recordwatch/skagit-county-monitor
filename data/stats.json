@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T09:11:16",
+  "generatedAt": "2026-12-11T10:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 902,
-    "bookingsObserved": 699,
+    "bookingsTracked": 903,
+    "bookingsObserved": 700,
     "releasesObserved": 742,
-    "inCustody": 160,
-    "uniquePeople": 844
+    "inCustody": 161,
+    "uniquePeople": 845
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 196,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 82,
-      "pct": 9.1,
+      "count": 83,
+      "pct": 9.2,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -358,12 +358,12 @@
     {
       "name": "AMC",
       "count": 132,
-      "pct": 4.8,
+      "pct": 4.7,
       "label": "Anacortes Municipal Court"
     },
     {
       "name": "SWMC",
-      "count": 92,
+      "count": 93,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 178,
-      "pct": 19.8
+      "pct": 19.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 114,
-      "pct": 12.7
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 68,
-      "pct": 7.5
+      "count": 69,
+      "pct": 7.6
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 922,
-      "pct": 46.4
+      "count": 924,
+      "pct": 46.5
     },
     {
       "name": "Sentence Complete Release",
@@ -471,11 +471,11 @@
     {
       "name": "Declined To Prosecute",
       "count": 162,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "Serving Commit",
-      "count": 144,
+      "count": 145,
       "pct": 7.3
     },
     {
@@ -532,8 +532,8 @@
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
-      "count": 16,
-      "pct": 10.6
+      "count": 17,
+      "pct": 11.2
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -567,29 +567,29 @@
     },
     {
       "name": "N",
-      "count": 8,
-      "pct": 5.3
+      "count": 7,
+      "pct": 4.6
     },
     {
       "name": "P",
-      "count": 26,
-      "pct": 17.2
+      "count": 27,
+      "pct": 17.8
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 16.6
+      "pct": 16.4
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.6
+      "pct": 10.5
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 666,
+      "count": 664,
       "pct": 94.5
     },
     {
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 56.3,
+    "currentMedianDaysHeld": 55.7,
     "currentLongestDaysHeld": 1029.7
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 56,
+    "withBond": 103,
+    "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17534000
+    "totalBond": 17532000
   },
   "chargesPerBooking": 3.1
 }

@@ -1,5 +1,42 @@
 [
   {
+    "id": "414644-20261211090000",
+    "nameNumber": "414644",
+    "name": "LOPEZ-GUZMAN, DOMINGO",
+    "bookedAt": "2026-12-11T09:00:00",
+    "scheduledRelease": "2026-12-21T09:00:00",
+    "location": "ELECTRONIC HOME MONITORING",
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-11T09:00:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2025-11-24T00:00:00",
+        "incident": "25-W05820",
+        "court": "SWMC",
+        "courtReference": "5A0936497",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T10:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "232399-20261211033000",
     "nameNumber": "232399",
     "name": "GARDUNO-JUAREZ, JOSE EDUARDO",
@@ -149,7 +186,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -157,9 +194,9 @@
         "incident": "26-14779",
         "court": "DC",
         "courtReference": "6A0224867",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -170,8 +207,8 @@
         "court": "DC",
         "courtReference": "6A0224867",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1217,7 +1254,7 @@
     "name": "PREWITT, RYAN LEE",
     "bookedAt": "2026-12-08T17:40:00",
     "scheduledRelease": null,
-    "location": "N203",
+    "location": "P107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
