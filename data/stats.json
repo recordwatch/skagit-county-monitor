@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T10:11:15",
+  "generatedAt": "2026-12-11T11:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 903,
-    "bookingsObserved": 700,
+    "bookingsTracked": 905,
+    "bookingsObserved": 702,
     "releasesObserved": 742,
-    "inCustody": 161,
-    "uniquePeople": 845
+    "inCustody": 163,
+    "uniquePeople": 846
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 3,
+      "booked": 5,
       "released": 1
     }
   ],
@@ -168,13 +168,13 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 183,
+      "count": 184,
       "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 154,
-      "pct": 5.5
+      "count": 155,
+      "pct": 5.6
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -208,8 +208,8 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 48,
-      "pct": 1.7
+      "count": 49,
+      "pct": 1.8
     },
     {
       "name": "RESISTING ARREST",
@@ -259,20 +259,20 @@
     {
       "name": "DWLS/R 1ST DEGREE",
       "count": 32,
-      "pct": 1.2
+      "pct": 1.1
     }
   ],
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 196,
-      "pct": 21.7,
+      "count": 197,
+      "pct": 21.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 191,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 107,
+      "count": 108,
       "pct": 11.9,
       "label": "BURLINGTON POLICE DEPT"
     },
@@ -328,19 +328,19 @@
     {
       "name": "SC",
       "count": 1323,
-      "pct": 47.6,
+      "pct": 47.5,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 502,
-      "pct": 18.1,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 316,
-      "pct": 11.4,
+      "count": 321,
+      "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "OTHR",
       "count": 135,
-      "pct": 4.9,
+      "pct": 4.8,
       "label": "Other"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 178,
-      "pct": 19.7
+      "count": 179,
+      "pct": 19.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 138,
-      "pct": 15.3
+      "count": 139,
+      "pct": 15.4
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 924,
-      "pct": 46.5
+      "count": 936,
+      "pct": 46.8
     },
     {
       "name": "Sentence Complete Release",
       "count": 207,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
@@ -476,17 +476,17 @@
     {
       "name": "Serving Commit",
       "count": 145,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 129,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "Dismissed",
       "count": 125,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "Amended",
@@ -496,12 +496,12 @@
     {
       "name": "Bail Bond Release",
       "count": 83,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "Shuttle Release",
       "count": 41,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "Pending Transport",
@@ -511,12 +511,12 @@
     {
       "name": "Sanction Release",
       "count": 19,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "Superior Court Summon Release",
       "count": 13,
-      "pct": 0.7
+      "pct": 0.6
     }
   ],
   "housingUnits": [
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 664,
-      "pct": 94.5
+      "count": 659,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
       "count": 34,
-      "pct": 4.8
+      "pct": 4.9
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 55.7,
-    "currentLongestDaysHeld": 1029.7
+    "currentMedianDaysHeld": 51.9,
+    "currentLongestDaysHeld": 1029.8
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 58,
+    "withBond": 102,
+    "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17532000
+    "totalBond": 17523000
   },
   "chargesPerBooking": 3.1
 }
