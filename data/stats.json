@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T04:11:15",
+  "generatedAt": "2026-12-11T05:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 901,
-    "bookingsObserved": 698,
+    "bookingsTracked": 902,
+    "bookingsObserved": 699,
     "releasesObserved": 741,
-    "inCustody": 160,
-    "uniquePeople": 843
+    "inCustody": 161,
+    "uniquePeople": 844
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 226,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -174,11 +174,11 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 154,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 139,
+      "count": 140,
       "pct": 5
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 69,
+      "count": 70,
       "pct": 2.5
     },
     {
@@ -213,18 +213,18 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 44,
+      "count": 45,
       "pct": 1.6
     },
     {
       "name": "ATTEMPT TO ELUDE",
       "count": 43,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 43,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -258,8 +258,8 @@
     },
     {
       "name": "DWLS/R 1ST DEGREE",
-      "count": 31,
-      "pct": 1.1
+      "count": 32,
+      "pct": 1.2
     }
   ],
   "topAgencies": [
@@ -271,14 +271,14 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 192,
-      "pct": 21.3,
+      "count": 191,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 140,
-      "pct": 15.6,
+      "pct": 15.5,
       "label": "WA STATE PATROL"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 69,
-      "pct": 7.7,
+      "count": 71,
+      "pct": 7.9,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1323,
-      "pct": 47.7,
+      "pct": 47.6,
       "label": "Skagit County Superior Court"
     },
     {
@@ -351,14 +351,14 @@
     },
     {
       "name": "OTHR",
-      "count": 134,
-      "pct": 4.8,
+      "count": 135,
+      "pct": 4.9,
       "label": "Other"
     },
     {
       "name": "AMC",
-      "count": 128,
-      "pct": 4.6,
+      "count": 132,
+      "pct": 4.8,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 177,
-      "pct": 19.7
+      "count": 178,
+      "pct": 19.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 137,
-      "pct": 15.2
+      "count": 138,
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 69,
-      "pct": 7.7
+      "count": 68,
+      "pct": 7.5
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 922,
-      "pct": 46.5
+      "pct": 46.4
     },
     {
       "name": "Sentence Complete Release",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 142,
-      "pct": 7.2
+      "count": 144,
+      "pct": 7.3
     },
     {
       "name": "Dept Of Corrections Release",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 11,
-      "pct": 7.3
+      "count": 12,
+      "pct": 7.9
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "M",
       "count": 12,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,39 +563,39 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "N",
       "count": 7,
-      "pct": 4.7
+      "pct": 4.6
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 17.3
+      "pct": 17.2
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.6
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 661,
-      "pct": 94.4
+      "count": 666,
+      "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
       "count": 34,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 56.1,
+    "currentMedianDaysHeld": 55.5,
     "currentLongestDaysHeld": 1029.5
   },
   "bond": {
-    "withBond": 103,
+    "withBond": 104,
     "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17530500
+    "totalBond": 17534000
   },
   "chargesPerBooking": 3.1
 }
