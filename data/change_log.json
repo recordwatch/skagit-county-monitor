@@ -514,9 +514,14 @@
         "arrestDate": "2026-12-10T16:10:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "arrestDate": "2026-12-11T13:00:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
       }
     ],
-    "bondTotal": 25000,
+    "bondTotal": 30000,
     "charges": [
       {
         "description": "ASSAULT 3RD MEDICAL PERSONNEL",
@@ -553,6 +558,18 @@
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-11T13:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "OKANOGAN 26-1-00205-24",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
       }
     ],
     "status": "in_custody",
