@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:11:16",
+  "generatedAt": "2026-12-11T18:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 907,
@@ -173,8 +173,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 156,
-      "pct": 5.6
+      "count": 158,
+      "pct": 5.7
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 197,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 109,
-      "pct": 12,
+      "count": 110,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 257,
-      "pct": 9.2,
+      "count": 259,
+      "pct": 9.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 179,
-      "pct": 19.8
+      "count": 180,
+      "pct": 19.9
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 139,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 655,
+      "count": 657,
       "pct": 94.4
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 56.7,
-    "currentLongestDaysHeld": 1030
+    "currentLongestDaysHeld": 1030.1
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 57,
+    "withBond": 104,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17514500
+    "totalBond": 17516500
   },
   "chargesPerBooking": 3.1
 }
