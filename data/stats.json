@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:11:15",
+  "generatedAt": "2026-12-12T02:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 910,
@@ -217,6 +217,11 @@
       "pct": 1.6
     },
     {
+      "name": "PROTECTION ORDER VIOLATION-DV",
+      "count": 43,
+      "pct": 1.5
+    },
+    {
       "name": "ATTEMPT TO ELUDE",
       "count": 43,
       "pct": 1.5
@@ -224,11 +229,6 @@
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 43,
-      "pct": 1.5
-    },
-    {
-      "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 42,
       "pct": 1.5
     },
     {
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 54.4,
-    "currentLongestDaysHeld": 1030.3
+    "currentLongestDaysHeld": 1030.4
   },
   "bond": {
     "withBond": 107,
