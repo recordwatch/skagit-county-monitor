@@ -15,7 +15,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "ASSAULT 2ND BODILY HARM",
@@ -95,6 +95,18 @@
         "incident": "24-15353",
         "court": "DC",
         "courtReference": "4A0887886",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2024-07-06T00:00:00",
+        "incident": "24-08334",
+        "court": "DC",
+        "courtReference": "PA0009043",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
