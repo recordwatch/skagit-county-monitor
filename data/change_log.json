@@ -5,7 +5,7 @@
     "name": "CLARK, ZACKARY ALLEN",
     "bookedAt": "2026-12-11T14:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -298,10 +298,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T05:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-11T16:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
