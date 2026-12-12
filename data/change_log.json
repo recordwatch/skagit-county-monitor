@@ -1,11 +1,120 @@
 [
   {
+    "id": "56220-20261211220000",
+    "nameNumber": "56220",
+    "name": "BILLINGSLEY, EMMA SCOTT",
+    "bookedAt": "2026-12-11T22:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-11T21:22:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": 11500,
+    "charges": [
+      {
+        "description": "MUNICIPALITIES CODE VIOLATION",
+        "offenseDate": "2026-12-11T20:38:00",
+        "incident": "26-SP1929",
+        "court": "TC",
+        "courtReference": "6A0451413",
+        "bailAmount": 500,
+        "bailType": "Cash Only",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "MUNICIPALITIES CODE VIOLATION",
+        "offenseDate": "2026-12-11T20:38:00",
+        "incident": "26-SP1929",
+        "court": "TC",
+        "courtReference": "6A0451432",
+        "bailAmount": 500,
+        "bailType": "Cash Only",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "MUNICIPALITIES CODE VIOLATION",
+        "offenseDate": "2026-06-29T00:00:00",
+        "incident": "26-SP0957",
+        "court": "TC",
+        "courtReference": "6A0011701",
+        "bailAmount": 500,
+        "bailType": "Cash Only",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2024-04-08T00:00:00",
+        "incident": "24-A02004",
+        "court": "AMC",
+        "courtReference": "4A0211432",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2024-07-10T00:00:00",
+        "incident": "24-A04303",
+        "court": "AMC",
+        "courtReference": "4A0163661",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T00:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "215333-20261211213000",
+    "nameNumber": "215333",
+    "name": "MICHEL, JACOB DAROLD",
+    "bookedAt": "2026-12-11T21:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T00:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "425338-20261211205000",
     "nameNumber": "425338",
     "name": "CELAYA-LAGUNAS, GIOVANNI",
     "bookedAt": "2026-12-11T20:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
