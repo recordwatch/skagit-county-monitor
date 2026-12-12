@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:11:15",
+  "generatedAt": "2026-12-11T23:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 908,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 226,
+      "count": 225,
       "pct": 8.1
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 137,
+      "count": 138,
       "pct": 4.9
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 64,
+      "count": 65,
       "pct": 2.3
     },
     {
@@ -247,17 +247,17 @@
       "pct": 1.2
     },
     {
-      "name": "BURGLARY 2ND DEGREE",
-      "count": 33,
-      "pct": 1.2
-    },
-    {
       "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
       "count": 33,
       "pct": 1.2
     },
     {
       "name": "DWLS/R 2ND DEGREE",
+      "count": 32,
+      "pct": 1.1
+    },
+    {
+      "name": "DWLS/R 1ST DEGREE",
       "count": 32,
       "pct": 1.1
     }
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1325,
-      "pct": 47.4,
+      "count": 1321,
+      "pct": 47.3,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 322,
-      "pct": 11.5,
+      "count": 325,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 942,
-      "pct": 46.9
+      "count": 943,
+      "pct": 47
     },
     {
       "name": "Sentence Complete Release",
@@ -470,8 +470,8 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 162,
-      "pct": 8.1
+      "count": 158,
+      "pct": 7.9
     },
     {
       "name": "Serving Commit",
@@ -485,8 +485,8 @@
     },
     {
       "name": "Dismissed",
-      "count": 126,
-      "pct": 6.3
+      "count": 125,
+      "pct": 6.2
     },
     {
       "name": "Amended",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 663,
-      "pct": 94.4
+      "count": 664,
+      "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
-      "count": 34,
-      "pct": 4.8
+      "count": 33,
+      "pct": 4.7
     },
     {
       "name": "Cash Only",
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 56.9,
-    "currentLongestDaysHeld": 1030.2
+    "currentLongestDaysHeld": 1030.3
   },
   "bond": {
     "withBond": 105,
     "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17543500
+    "totalBond": 17553500
   },
   "chargesPerBooking": 3.1
 }
