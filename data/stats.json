@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:11:15",
+  "generatedAt": "2026-12-12T05:11:13",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 911,
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 8,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 9.9
+      "pct": 9.8
     },
     {
       "name": "M",
       "count": 13,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 10,
-      "pct": 6.6
+      "count": 11,
+      "pct": 7.2
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "R",
