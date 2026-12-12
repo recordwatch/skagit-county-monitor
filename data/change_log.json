@@ -15,8 +15,93 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 20000,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND BODILY HARM",
+        "offenseDate": "2026-05-10T00:00:00",
+        "incident": "26-05313",
+        "court": "SC",
+        "courtReference": "26-1-00477-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MAL MISCH 2 >750",
+        "offenseDate": "2026-05-10T00:00:00",
+        "incident": "26-05313",
+        "court": "SC",
+        "courtReference": "26-1-00477-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2025-08-12T00:00:00",
+        "incident": "25-09871",
+        "court": "DC",
+        "courtReference": "5A0661893",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "BUY/SELL VEH W/ALTERED SERIAL NUMBER",
+        "offenseDate": "2025-08-12T00:00:00",
+        "incident": "25-09871",
+        "court": "DC",
+        "courtReference": "5A0661893",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2025-08-12T00:00:00",
+        "incident": "25-09871",
+        "court": "DC",
+        "courtReference": "5A0661893",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2025-01-10T00:00:00",
+        "incident": "25-00359",
+        "court": "DC",
+        "courtReference": "5A0084231",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2024-12-04T00:00:00",
+        "incident": "24-15353",
+        "court": "DC",
+        "courtReference": "4A0887886",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-12T03:11:15",
     "releasedAt": null,
@@ -39,7 +124,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 11500,
+    "bondTotal": 12000,
     "charges": [
       {
         "description": "MUNICIPALITIES CODE VIOLATION",
@@ -59,7 +144,7 @@
         "incident": "26-SP1929",
         "court": "TC",
         "courtReference": "6A0451432",
-        "bailAmount": 500,
+        "bailAmount": 1000,
         "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
