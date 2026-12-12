@@ -1,5 +1,29 @@
 [
   {
+    "id": "169632-20261212011500",
+    "nameNumber": "169632",
+    "name": "BENFIELD, ANTHONY WAYNE",
+    "bookedAt": "2026-12-12T01:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-12T00:10:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T03:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "56220-20261211220000",
     "nameNumber": "56220",
     "name": "BILLINGSLEY, EMMA SCOTT",
@@ -90,7 +114,7 @@
     "name": "MICHEL, JACOB DAROLD",
     "bookedAt": "2026-12-11T21:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -254,6 +278,102 @@
         "courtReference": "5A0897148",
         "bailAmount": 1500,
         "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2026-12-11T20:53:00",
+        "incident": "26-14826",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
