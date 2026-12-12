@@ -516,16 +516,16 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "ASSAULT 3RD MEDICAL PERSONNEL",
         "offenseDate": "2026-12-10T16:10:00",
         "incident": "26-W05872",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00678-29",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -535,9 +535,9 @@
         "offenseDate": "2026-12-10T16:10:00",
         "incident": "26-W05872",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00678-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -547,9 +547,9 @@
         "offenseDate": "2026-12-10T16:10:00",
         "incident": "26-W05872",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00678-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -651,7 +651,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "IDENTITY THEFT 2ND",
@@ -659,7 +659,7 @@
         "incident": "26-A04665",
         "court": "SC",
         "courtReference": "26-1-00434-29",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -715,10 +715,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T12:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-11T19:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
