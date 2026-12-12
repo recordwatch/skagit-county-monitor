@@ -1,11 +1,60 @@
 [
   {
+    "id": "425338-20261211205000",
+    "nameNumber": "425338",
+    "name": "CELAYA-LAGUNAS, GIOVANNI",
+    "bookedAt": "2026-12-11T20:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-11T20:11:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2026-12-11T20:11:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00954307",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2026-12-11T20:11:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00954307",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T22:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "425226-20261211161500",
     "nameNumber": "425226",
     "name": "HANSEN, IAN ABRAHAM",
     "bookedAt": "2026-12-11T16:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "M201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
