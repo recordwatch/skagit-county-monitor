@@ -1,5 +1,66 @@
 [
   {
+    "id": "97007-20261212202900",
+    "nameNumber": "97007",
+    "name": "VOPNFJORD, SAINT KRISTA INGRID",
+    "bookedAt": "2026-12-12T20:29:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-12T19:59:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-12T20:29:00",
+        "incident": "26-M18089",
+        "court": "MVMC",
+        "courtReference": "6A0423210",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-06-08T00:00:00",
+        "incident": "25-B03860",
+        "court": "BMC",
+        "courtReference": "5A0566583",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-04-21T00:00:00",
+        "incident": "26-A02126",
+        "court": "AMC",
+        "courtReference": "6A0069549",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T23:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "257208-20261212170000",
     "nameNumber": "257208",
     "name": "FINKBONNER, JEANNIE MARIE",

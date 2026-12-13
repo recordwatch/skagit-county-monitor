@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T22:11:15",
+  "generatedAt": "2026-12-12T23:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 913,
-    "bookingsObserved": 710,
+    "bookingsTracked": 914,
+    "bookingsObserved": 711,
     "releasesObserved": 748,
-    "inCustody": 165,
-    "uniquePeople": 854
+    "inCustody": 166,
+    "uniquePeople": 855
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 158,
-      "pct": 5.6
+      "count": 161,
+      "pct": 5.7
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 197,
-      "pct": 21.6,
+      "count": 198,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 193,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 110,
-      "pct": 12.1,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -339,14 +339,14 @@
     },
     {
       "name": "MVMC",
-      "count": 325,
+      "count": 326,
       "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 259,
-      "pct": 9.1,
+      "count": 260,
+      "pct": 9.2,
       "label": "Burlington Municipal Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 134,
-      "pct": 4.7,
+      "count": 135,
+      "pct": 4.8,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 182,
+      "count": 183,
       "pct": 20
     },
     {
@@ -429,7 +429,7 @@
     {
       "name": "OTHER COUNTY HOLDS",
       "count": 26,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 685,
+      "count": 688,
       "pct": 94.4
     },
     {
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 52.4,
-    "currentLongestDaysHeld": 1031.2
+    "currentMedianDaysHeld": 51.2,
+    "currentLongestDaysHeld": 1031.3
   },
   "bond": {
-    "withBond": 109,
+    "withBond": 110,
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17655000
+    "totalBond": 17658000
   },
   "chargesPerBooking": 3.1
 }
