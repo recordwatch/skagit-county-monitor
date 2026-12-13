@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T04:11:17",
+  "generatedAt": "2026-12-13T05:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 917,
-    "bookingsObserved": 714,
+    "bookingsTracked": 918,
+    "bookingsObserved": 715,
     "releasesObserved": 748,
-    "inCustody": 169,
+    "inCustody": 170,
     "uniquePeople": 858
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -168,23 +168,23 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 188,
+      "count": 189,
       "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
       "count": 161,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 142,
-      "pct": 5
+      "count": 145,
+      "pct": 5.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 141,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 111,
-      "pct": 12.1,
+      "count": 112,
+      "pct": 12.2,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 71,
-      "pct": 7.8,
+      "pct": 7.7,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1343,
-      "pct": 47.2,
+      "pct": 47.1,
       "label": "Skagit County Superior Court"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 261,
-      "pct": 9.2,
+      "count": 266,
+      "pct": 9.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -389,12 +389,12 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 148,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 140,
-      "pct": 15.3
+      "count": 141,
+      "pct": 15.4
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -553,7 +553,7 @@
     {
       "name": "M",
       "count": 13,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -573,29 +573,29 @@
     {
       "name": "P",
       "count": 28,
-      "pct": 17.6
+      "pct": 17.5
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "R",
-      "count": 18,
-      "pct": 11.3
+      "count": 19,
+      "pct": 11.9
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 695,
+      "count": 700,
       "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 46.7,
+    "currentMedianDaysHeld": 46.6,
     "currentLongestDaysHeld": 1031.5
   },
   "bond": {
-    "withBond": 110,
+    "withBond": 111,
     "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17668500
+    "totalBond": 17676500
   },
   "chargesPerBooking": 3.1
 }

@@ -1,11 +1,96 @@
 [
   {
+    "id": "387194-20261213022300",
+    "nameNumber": "387194",
+    "name": "WILBUR, NICOLE CAROLYN",
+    "bookedAt": "2026-12-13T02:23:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-13T02:06:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 8000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-13T02:06:00",
+        "incident": "26-B08871",
+        "court": "BMC",
+        "courtReference": "6A0451734",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-13T04:45:13",
+        "incident": "26-B03490",
+        "court": "BMC",
+        "courtReference": "6A0283463",
+        "bailAmount": 3500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "OPERATE VEHICLE W/O IGNITION INTERLOCK",
+        "offenseDate": "2026-12-13T04:45:13",
+        "incident": "26-B03490",
+        "court": "BMC",
+        "courtReference": "6A0283463",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-07-24T00:00:00",
+        "incident": "26-B05509",
+        "court": "BMC",
+        "courtReference": "6A0341956",
+        "bailAmount": 3500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-07-24T00:00:00",
+        "incident": "26-B05509",
+        "court": "BMC",
+        "courtReference": "6A0341956",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T05:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "742175-20261212223500",
     "nameNumber": "742175",
     "name": "JACKSON, MEGAN ELIZABETH",
     "bookedAt": "2026-12-12T22:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R202",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
