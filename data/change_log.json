@@ -30,10 +30,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T14:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-13T15:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -6127,7 +6127,7 @@
     "name": "SCHILLING, JACOB MILES",
     "bookedAt": "2026-12-02T20:20:00",
     "scheduledRelease": null,
-    "location": "P204",
+    "location": "P205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -27825,7 +27825,7 @@
     "name": "CHARLIE, TERRENCE DONALD",
     "bookedAt": "2026-10-27T10:45:00",
     "scheduledRelease": "2026-12-22T16:24:52",
-    "location": "P206",
+    "location": "P205",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
