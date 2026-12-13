@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T01:11:16",
+  "generatedAt": "2026-12-13T02:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 916,
-    "bookingsObserved": 713,
+    "bookingsTracked": 917,
+    "bookingsObserved": 714,
     "releasesObserved": 748,
-    "inCustody": 168,
-    "uniquePeople": 857
+    "inCustody": 169,
+    "uniquePeople": 858
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 6,
+      "booked": 7,
       "released": 0
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 110,
-      "pct": 12,
+      "count": 111,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 38,
-      "pct": 4.2,
+      "pct": 4.1,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 260,
-      "pct": 9.1,
+      "count": 261,
+      "pct": 9.2,
       "label": "Burlington Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 184,
-      "pct": 20.1
+      "count": 185,
+      "pct": 20.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -638,12 +638,12 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 48.4,
-    "currentLongestDaysHeld": 1031.3
+    "currentMedianDaysHeld": 46.6,
+    "currentLongestDaysHeld": 1031.4
   },
   "bond": {
     "withBond": 110,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17668500
