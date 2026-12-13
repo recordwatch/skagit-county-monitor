@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:11:19",
+  "generatedAt": "2026-12-13T06:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 918,
@@ -173,8 +173,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 161,
-      "pct": 5.6
+      "count": 163,
+      "pct": 5.7
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -193,7 +193,7 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 73,
+      "count": 75,
       "pct": 2.6
     },
     {
@@ -334,19 +334,19 @@
     {
       "name": "DC",
       "count": 523,
-      "pct": 18.4,
+      "pct": 18.3,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 327,
+      "count": 328,
       "pct": 11.5,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 266,
-      "pct": 9.3,
+      "count": 269,
+      "pct": 9.4,
       "label": "Burlington Municipal Court"
     },
     {
@@ -528,7 +528,7 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.3
+      "pct": 1.2
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 12,
-      "pct": 7.5
+      "count": 13,
+      "pct": 8.1
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "M",
@@ -558,39 +558,39 @@
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 2,
-      "pct": 1.3
+      "pct": 1.2
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "N",
       "count": 11,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 17.5
+      "pct": 17.4
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "R",
       "count": 19,
-      "pct": 11.9
+      "pct": 11.8
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 700,
-      "pct": 94.3
+      "count": 704,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 46.6,
-    "currentLongestDaysHeld": 1031.5
+    "currentMedianDaysHeld": 46.7,
+    "currentLongestDaysHeld": 1031.6
   },
   "bond": {
     "withBond": 111,
     "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17676500
+    "totalBond": 17681500
   },
   "chargesPerBooking": 3.1
 }
