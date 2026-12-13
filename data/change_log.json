@@ -1,5 +1,54 @@
 [
   {
+    "id": "257208-20261212170000",
+    "nameNumber": "257208",
+    "name": "FINKBONNER, JEANNIE MARIE",
+    "bookedAt": "2026-12-12T17:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-12T16:30:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2025-12-31T00:00:00",
+        "incident": "25-W06369",
+        "court": "SC",
+        "courtReference": "26-1-00253-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 2ND BODILY HARM",
+        "offenseDate": "2025-12-31T00:00:00",
+        "incident": "25-W06369",
+        "court": "SC",
+        "courtReference": "26-1-00253-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T18:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "704060-20261212050000",
     "nameNumber": "704060",
     "name": "HUERTA-RAMIREZ, BETZABET",

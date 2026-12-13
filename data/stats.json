@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T17:11:21",
+  "generatedAt": "2026-12-12T18:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 912,
-    "bookingsObserved": 709,
+    "bookingsTracked": 913,
+    "bookingsObserved": 710,
     "releasesObserved": 748,
-    "inCustody": 164,
-    "uniquePeople": 853
+    "inCustody": 165,
+    "uniquePeople": 854
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -238,7 +238,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 40,
+      "count": 41,
       "pct": 1.4
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 83,
-      "pct": 9.1,
+      "count": 84,
+      "pct": 9.2,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1341,
-      "pct": 47.4,
+      "count": 1343,
+      "pct": 47.5,
       "label": "Skagit County Superior Court"
     },
     {
@@ -394,12 +394,12 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 139,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 116,
-      "pct": 12.7
+      "count": 117,
+      "pct": 12.8
     },
     {
       "name": "DUI CITATION ARREST",
@@ -419,7 +419,7 @@
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 36,
-      "pct": 4
+      "pct": 3.9
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 683,
-      "pct": 94.3
+      "count": 685,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 52.6,
-    "currentLongestDaysHeld": 1031
+    "currentMedianDaysHeld": 52.2,
+    "currentLongestDaysHeld": 1031.1
   },
   "bond": {
-    "withBond": 108,
+    "withBond": 109,
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17645000
+    "totalBond": 17655000
   },
   "chargesPerBooking": 3.1
 }
