@@ -220,6 +220,11 @@
         "arrestDate": "2026-12-11T21:22:00",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "arrestDate": "2026-12-12T19:00:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
     "bondTotal": 12000,
@@ -280,6 +285,30 @@
         "courtReference": "4A0163661",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "TRIBAL CODE VIOLATION",
+        "offenseDate": "2026-12-04T20:38:00",
+        "incident": "26-SP1929",
+        "court": "TC",
+        "courtReference": "6A0011704",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "TRIBAL CODE VIOLATION",
+        "offenseDate": "2026-12-04T20:38:00",
+        "incident": "26-SP1929",
+        "court": "TC",
+        "courtReference": "6A0011704",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
@@ -30890,7 +30919,7 @@
     "name": "BOGART, ROGER DARREL",
     "bookedAt": "2026-10-20T14:45:00",
     "scheduledRelease": "2026-12-19T14:45:00",
-    "location": "Q108",
+    "location": "Q106",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [

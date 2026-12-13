@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:11:15",
+  "generatedAt": "2026-12-12T20:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 913,
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1343,
-      "pct": 47.5,
+      "pct": 47.4,
       "label": "Skagit County Superior Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "BMC",
       "count": 259,
-      "pct": 9.2,
+      "pct": 9.1,
       "label": "Burlington Municipal Court"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "TC",
-      "count": 24,
-      "pct": 0.8,
+      "count": 26,
+      "pct": 0.9,
       "label": "TC"
     },
     {
