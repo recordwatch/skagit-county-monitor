@@ -5,7 +5,7 @@
     "name": "OLSON, CRYSTAL DAWN",
     "bookedAt": "2026-12-12T21:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R203",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -35875,7 +35875,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
@@ -36099,9 +36099,9 @@
         "incident": "26-SP0653",
         "court": "DC",
         "courtReference": "6A0291601",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
