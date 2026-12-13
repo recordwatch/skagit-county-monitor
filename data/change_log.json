@@ -5,17 +5,17 @@
     "name": "WILBUR, NICOLE CAROLYN",
     "bookedAt": "2026-12-13T02:23:00",
     "scheduledRelease": null,
-    "location": "J204",
+    "location": null,
     "arrestingAgency": "BURLINGTON POLICE DEPT",
-    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-13T02:06:00",
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 13000,
+    "bondTotal": 11000,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -26,7 +26,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -38,7 +38,7 @@
         "bailAmount": 3500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -50,7 +50,7 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -59,10 +59,10 @@
         "incident": "26-B05509",
         "court": "BMC",
         "courtReference": "6A0341956",
-        "bailAmount": 3500,
+        "bailAmount": 1500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -74,7 +74,7 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -86,7 +86,7 @@
         "bailAmount": 1500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -98,7 +98,7 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -110,7 +110,7 @@
         "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
@@ -122,7 +122,7 @@
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
@@ -151,7 +151,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE ATTEMPT",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2026-12-12T21:54:00",
         "incident": "26-B08869",
         "court": "BMC",
@@ -188,7 +188,7 @@
     "bondTotal": 6500,
     "charges": [
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-09-25T00:00:00",
         "incident": "26-11762",
         "court": "DC",
@@ -200,7 +200,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-09-23T00:00:00",
         "incident": "26-11688",
         "court": "DC",
@@ -212,7 +212,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2025-10-02T00:00:00",
         "incident": "25-01230",
         "court": "DC",
