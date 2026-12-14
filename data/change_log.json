@@ -1,5 +1,66 @@
 [
   {
+    "id": "118780-20261213233500",
+    "nameNumber": "118780",
+    "name": "DELEON, DAMIAN",
+    "bookedAt": "2026-12-13T23:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-13T23:11:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 8500,
+    "charges": [
+      {
+        "description": "DWLS/R 1ST DEGREE",
+        "offenseDate": "2026-12-13T23:11:00",
+        "incident": "26-M18138",
+        "court": "MVMC",
+        "courtReference": "6A0447313",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2024-07-26T00:00:00",
+        "incident": "24-B05331",
+        "court": "BMC",
+        "courtReference": "4A0581574",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2025-03-17T00:00:00",
+        "incident": "25-B01739",
+        "court": "BMC",
+        "courtReference": "5A0247026",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T01:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "99235-20261213155000",
     "nameNumber": "99235",
     "name": "SABEN, RICHARD ANTHONY",
