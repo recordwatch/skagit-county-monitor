@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:11:16",
+  "generatedAt": "2026-12-13T19:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 921,
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 189,
+      "count": 190,
       "pct": 6.6
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 47,
-      "pct": 1.6
+      "count": 48,
+      "pct": 1.7
     },
     {
       "name": "ATTEMPT TO ELUDE",
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 199,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 143,
-      "pct": 15.6,
+      "pct": 15.5,
       "label": "WA STATE PATROL"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 32,
-      "pct": 3.5,
+      "count": 33,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "DC",
-      "count": 524,
-      "pct": 18.3,
+      "count": 525,
+      "pct": 18.4,
       "label": "Skagit County District Court"
     },
     {
@@ -350,16 +350,16 @@
       "label": "Burlington Municipal Court"
     },
     {
+      "name": "AMC",
+      "count": 136,
+      "pct": 4.8,
+      "label": "Anacortes Municipal Court"
+    },
+    {
       "name": "OTHR",
       "count": 136,
       "pct": 4.8,
       "label": "Other"
-    },
-    {
-      "name": "AMC",
-      "count": 135,
-      "pct": 4.7,
-      "label": "Anacortes Municipal Court"
     },
     {
       "name": "SWMC",
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 187,
-      "pct": 20.3
+      "count": 188,
+      "pct": 20.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 704,
+      "count": 706,
       "pct": 94.4
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1032.1
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 61,
-    "medianBond": 50000,
+    "withBond": 112,
+    "noBond": 60,
+    "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17679500
+    "totalBond": 17681500
   },
   "chargesPerBooking": 3.1
 }
