@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:11:17",
+  "generatedAt": "2026-12-14T07:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 923,
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 145,
-      "pct": 7.2
+      "count": 146,
+      "pct": 7.3
     },
     {
       "name": "Dept Of Corrections Release",
@@ -604,8 +604,8 @@
     }
   ],
   "releaseSources": {
-    "official": 743,
-    "observed": 6,
+    "official": 744,
+    "observed": 5,
     "reportOnly": 40
   },
   "stay": {
