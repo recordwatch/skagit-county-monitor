@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:11:16",
+  "generatedAt": "2026-12-14T02:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 922,
@@ -252,14 +252,14 @@
       "pct": 1.2
     },
     {
-      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "name": "BURGLARY 2ND DEGREE",
       "count": 33,
       "pct": 1.2
     },
     {
-      "name": "DWLS/R 2ND DEGREE",
-      "count": 32,
-      "pct": 1.1
+      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "count": 33,
+      "pct": 1.2
     }
   ],
   "topAgencies": [
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1346,
+      "count": 1347,
       "pct": 47,
       "label": "Skagit County Superior Court"
     },
@@ -352,13 +352,13 @@
     {
       "name": "AMC",
       "count": 136,
-      "pct": 4.8,
+      "pct": 4.7,
       "label": "Anacortes Municipal Court"
     },
     {
       "name": "OTHR",
       "count": 136,
-      "pct": 4.8,
+      "pct": 4.7,
       "label": "Other"
     },
     {
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 46.2,
-    "currentLongestDaysHeld": 1032.3
+    "currentLongestDaysHeld": 1032.4
   },
   "bond": {
     "withBond": 113,
