@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:11:18",
+  "generatedAt": "2026-12-14T04:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 923,
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 207,
-      "pct": 10.3
+      "count": 208,
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 146,
-      "pct": 7.3
+      "count": 145,
+      "pct": 7.2
     },
     {
       "name": "Dept Of Corrections Release",
@@ -638,8 +638,8 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 45.4,
-    "currentLongestDaysHeld": 1032.4
+    "currentMedianDaysHeld": 45.5,
+    "currentLongestDaysHeld": 1032.5
   },
   "bond": {
     "withBond": 113,
