@@ -92,7 +92,7 @@
       },
       {
         "description": "BURGLARY 2ND DEGREE",
-        "offenseDate": null,
+        "offenseDate": "2025-03-19T00:00:00",
         "incident": "25-B01799",
         "court": "SC",
         "courtReference": "25-1-00243-29",
