@@ -1,9 +1,58 @@
 [
   {
-    "id": "125148-20261214081500",
-    "nameNumber": "125148",
-    "name": "PARTIDA-MACHAYN, JOSE ASCUNCION",
-    "bookedAt": "2026-12-14T08:15:00",
+    "id": "729536-20261214093000",
+    "nameNumber": "729536",
+    "name": "CHEN, WEIPENG",
+    "bookedAt": "2026-12-14T09:30:00",
+    "scheduledRelease": "2026-12-21T07:30:00",
+    "location": "MALE INMATE WORKER (E103)",
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "FELONY COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T09:30:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2026-01-07T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "26-1-00014-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-01-07T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "26-1-00014-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "587817-20261214092500",
+    "nameNumber": "587817",
+    "name": "DEVOE, LOREN GLEN",
+    "bookedAt": "2026-12-14T09:25:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": null,
@@ -17,6 +66,116 @@
     ],
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "245019-20261214090000",
+    "nameNumber": "245019",
+    "name": "BEALS, ROY ALLEN JR",
+    "bookedAt": "2026-12-14T09:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T08:45:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "318848-20261214084000",
+    "nameNumber": "318848",
+    "name": "SHEA, MEGHAN JEAN",
+    "bookedAt": "2026-12-14T08:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T08:08:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-11-17T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "26-1-00828-37",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "125148-20261214081500",
+    "nameNumber": "125148",
+    "name": "PARTIDA-MACHAYN, JOSE ASCUNCION",
+    "bookedAt": "2026-12-14T08:15:00",
+    "scheduledRelease": null,
+    "location": "COMMUNITY SERVICE WORK",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T08:15:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-04-26T00:00:00",
+        "incident": "26-B03037",
+        "court": "BMC",
+        "courtReference": "6A0277975",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "IGNITION INTERLOCK DR LIC VIOL",
+        "offenseDate": "2026-04-26T00:00:00",
+        "incident": "26-B03037",
+        "court": "BMC",
+        "courtReference": "6A0277975",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-14T09:11:17",
     "releasedAt": null,
@@ -210,7 +369,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -218,9 +377,9 @@
         "incident": "26-SP1935",
         "court": "DC",
         "courtReference": "6A0451873",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -230,9 +389,9 @@
         "incident": "26-A05497",
         "court": "AMC",
         "courtReference": "6A0120564",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -15368,7 +15527,7 @@
         "courtReference": "MC0030157",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "DUI COMMITMENT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
