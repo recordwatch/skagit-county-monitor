@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T02:11:18",
+  "generatedAt": "2026-12-14T03:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 922,
-    "bookingsObserved": 719,
+    "bookingsTracked": 923,
+    "bookingsObserved": 720,
     "releasesObserved": 749,
-    "inCustody": 173,
-    "uniquePeople": 861
+    "inCustody": 174,
+    "uniquePeople": 862
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 227,
-      "pct": 7.9
+      "count": 228,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -272,19 +272,19 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 195,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 143,
-      "pct": 15.5,
+      "count": 144,
+      "pct": 15.6,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 112,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "DC",
-      "count": 525,
-      "pct": 18.3,
+      "count": 526,
+      "pct": 18.4,
       "label": "Skagit County District Court"
     },
     {
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 76,
-      "pct": 8.3
+      "count": 77,
+      "pct": 8.4
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -638,12 +638,12 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 46.2,
+    "currentMedianDaysHeld": 45.4,
     "currentLongestDaysHeld": 1032.4
   },
   "bond": {
     "withBond": 113,
-    "noBond": 60,
+    "noBond": 61,
     "medianBond": 40000,
     "maxBond": 1350000,
     "totalBond": 17690000
