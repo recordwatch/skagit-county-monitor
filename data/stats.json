@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T12:11:21",
+  "generatedAt": "2026-12-14T14:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 929,
-    "bookingsObserved": 726,
-    "releasesObserved": 749,
-    "inCustody": 180,
-    "uniquePeople": 867
+    "bookingsTracked": 931,
+    "bookingsObserved": 728,
+    "releasesObserved": 757,
+    "inCustody": 174,
+    "uniquePeople": 869
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 7,
-      "released": 0
+      "booked": 9,
+      "released": 8
     }
   ],
   "topCharges": [
@@ -183,7 +183,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 143,
+      "count": 144,
       "pct": 5
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 66,
+      "count": 67,
       "pct": 2.3
     },
     {
@@ -208,8 +208,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 49,
-      "pct": 1.7
+      "count": 53,
+      "pct": 1.8
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
@@ -242,6 +242,11 @@
       "pct": 1.4
     },
     {
+      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "count": 35,
+      "pct": 1.2
+    },
+    {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
       "count": 34,
       "pct": 1.2
@@ -255,17 +260,12 @@
       "name": "BURGLARY 2ND DEGREE",
       "count": 33,
       "pct": 1.1
-    },
-    {
-      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
-      "count": 33,
-      "pct": 1.1
     }
   ],
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 200,
+      "count": 201,
       "pct": 21.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 145,
-      "pct": 15.6,
+      "count": 146,
+      "pct": 15.7,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,13 +290,13 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 85,
-      "pct": 9.2,
+      "pct": 9.1,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 71,
-      "pct": 7.7,
+      "pct": 7.6,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 33,
-      "pct": 3.6,
+      "pct": 3.5,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1349,
-      "pct": 46.9,
+      "count": 1356,
+      "pct": 47,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 525,
+      "count": 527,
       "pct": 18.3,
       "label": "Skagit County District Court"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 138,
+      "count": 139,
       "pct": 4.8,
       "label": "Other"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 190,
-      "pct": 20.5
+      "pct": 20.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 117,
-      "pct": 12.6
+      "count": 118,
+      "pct": 12.7
     },
     {
       "name": "DUI CITATION ARREST",
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 70,
-      "pct": 7.5
+      "count": 71,
+      "pct": 7.6
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 147,
+      "count": 148,
       "pct": 7.2
     },
     {
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3
+      "pct": 3.1
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 10.2
+      "pct": 10.5
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,60 +542,60 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 7.8
+      "count": 11,
+      "pct": 6.8
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 9
+      "pct": 9.3
     },
     {
       "name": "M",
-      "count": 13,
-      "pct": 7.8
+      "count": 12,
+      "pct": 7.4
     },
     {
       "name": "MALE INMATE WORKER (E103)",
-      "count": 3,
-      "pct": 1.8
+      "count": 4,
+      "pct": 2.5
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 6.6
+      "pct": 6.8
     },
     {
       "name": "N",
-      "count": 14,
-      "pct": 8.4
+      "count": 15,
+      "pct": 9.3
     },
     {
       "name": "P",
       "count": 28,
-      "pct": 16.9
+      "pct": 17.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.1
+      "pct": 15.4
     },
     {
       "name": "R",
-      "count": 19,
-      "pct": 11.4
+      "count": 16,
+      "pct": 9.9
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 683,
-      "pct": 94.2
+      "count": 691,
+      "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "Cash Only",
@@ -605,21 +605,21 @@
   ],
   "releaseSources": {
     "official": 744,
-    "observed": 5,
+    "observed": 13,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 746,
+    "releasedCount": 754,
     "medianDays": 1.6,
-    "meanDays": 21.9,
+    "meanDays": 21.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 269
+        "count": 271
       },
       {
         "label": "1–3 days",
-        "count": 205
+        "count": 211
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 43.6,
-    "currentLongestDaysHeld": 1032.8
+    "currentMedianDaysHeld": 45.9,
+    "currentLongestDaysHeld": 1032.9
   },
   "bond": {
     "withBond": 112,
-    "noBond": 68,
+    "noBond": 62,
     "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17674500
+    "totalBond": 17690500
   },
   "chargesPerBooking": 3.1
 }

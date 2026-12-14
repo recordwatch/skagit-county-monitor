@@ -1,5 +1,163 @@
 [
   {
+    "id": "462019-20261214133000",
+    "nameNumber": "462019",
+    "name": "PETERSEN, NILS ALEXANDER J",
+    "bookedAt": "2026-12-14T13:30:00",
+    "scheduledRelease": "2026-12-20T13:30:00",
+    "location": "MALE INMATE WORKER (E103)",
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T13:30:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-03-26T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00293766",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T14:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "543303-20261214123000",
+    "nameNumber": "543303",
+    "name": "BENTON, PHARRON DEMICO",
+    "bookedAt": "2026-12-14T12:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-14T12:12:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 17000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2026-03-18T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": 15000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2026-03-19T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2026-03-20T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2026-03-21T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION ASSAULT-DV",
+        "offenseDate": "2026-03-21T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+        "offenseDate": "2026-07-24T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+        "offenseDate": "2026-08-24T00:00:00",
+        "incident": "26-M03844",
+        "court": "SC",
+        "courtReference": "26-1-00277-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "HARRASSMENT",
+        "offenseDate": "2025-09-27T00:00:00",
+        "incident": "25-M15685",
+        "court": "DC",
+        "courtReference": "PA0009181",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T14:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "249523-20261214110000",
     "nameNumber": "249523",
     "name": "TENNIAL, TREY AMOS",
@@ -35,6 +193,18 @@
         "incident": "26-W05912",
         "court": "SWMC",
         "courtReference": "6A0445295",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": null,
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "DOC 25-1-01507-32",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -176,7 +346,7 @@
     "name": "BEALS, ROY ALLEN JR",
     "bookedAt": "2026-12-14T09:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -238,10 +408,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T10:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -324,10 +494,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T03:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -336,7 +506,7 @@
     "name": "DELEON, DAMIAN",
     "bookedAt": "2026-12-13T23:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -446,7 +616,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "ASSAULT 3RD RESIST/DETEN",
+        "description": "ASSAULT 3RD LAW ENFORCEMENT",
         "offenseDate": "2026-12-13T13:41:00",
         "incident": "26-14871",
         "court": "SC",
@@ -689,10 +859,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T05:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -726,10 +896,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T02:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -811,10 +981,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T00:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -909,10 +1079,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T23:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -995,10 +1165,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T06:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1641,10 +1811,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T17:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
