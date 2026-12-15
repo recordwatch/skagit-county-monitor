@@ -469,10 +469,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T10:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -3466,7 +3466,7 @@
     "name": "PREWITT, RYAN LEE",
     "bookedAt": "2026-12-08T17:40:00",
     "scheduledRelease": null,
-    "location": "P107",
+    "location": null,
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -37179,10 +37179,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-12T10:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T09:11:18",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -45307,10 +45307,10 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T09:11:18",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -52610,10 +52610,10 @@
         "agency": "DRUG TASK FORCE"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T09:11:18",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
