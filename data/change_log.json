@@ -163,7 +163,7 @@
     "name": "TENNIAL, TREY AMOS",
     "bookedAt": "2026-12-14T11:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -628,10 +628,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T17:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-14T16:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
