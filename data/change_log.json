@@ -508,8 +508,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-14T10:11:17",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T13:57:20",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -594,8 +594,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-14T03:11:18",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T12:29:38",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -728,8 +728,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-13T17:11:18",
-    "releasedAt": "2026-12-14T16:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T15:22:30",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -959,8 +959,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-13T05:11:19",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T12:46:42",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -996,8 +996,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-13T02:11:14",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T12:07:24",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1081,8 +1081,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-13T00:11:17",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T12:17:29",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1118,8 +1118,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-13T00:11:17",
-    "releasedAt": "2026-12-14T17:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T16:07:12",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1179,8 +1179,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-12T23:11:15",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T12:46:23",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1228,8 +1228,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-12T18:11:14",
-    "releasedAt": "2026-12-14T17:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T16:56:13",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1265,8 +1265,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-12T06:11:15",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T13:57:05",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1386,8 +1386,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-12T03:11:15",
-    "releasedAt": "2026-12-14T18:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T17:30:08",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2007,8 +2007,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-11T17:11:16",
-    "releasedAt": "2026-12-14T14:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T13:14:44",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2056,8 +2056,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-11T15:11:17",
-    "releasedAt": "2026-12-14T18:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T17:30:30",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2660,8 +2660,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-10T13:11:14",
-    "releasedAt": "2026-12-14T19:11:18",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T18:03:14",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -15985,8 +15985,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-16T14:11:25",
-    "releasedAt": "2026-12-14T15:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T14:04:11",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -20851,8 +20851,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-09T13:11:16",
-    "releasedAt": "2026-12-14T20:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T18:31:49",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -26005,8 +26005,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-01T14:11:16",
-    "releasedAt": "2026-12-15T00:11:16",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-14T22:57:06",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -45218,7 +45218,7 @@
         "courtReference": "25-1-00391-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -45298,11 +45298,11 @@
         "description": "FALSE STATEMENT TO PUB SERVANT",
         "offenseDate": "2025-04-15T00:00:00",
         "incident": "25-SP0486",
-        "court": "DC",
-        "courtReference": "PA0009061",
+        "court": "SC",
+        "courtReference": "25-1-00391-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       }
@@ -52569,7 +52569,7 @@
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -52581,7 +52581,7 @@
         "courtReference": "26-1-00293-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
