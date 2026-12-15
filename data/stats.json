@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T02:11:24",
+  "generatedAt": "2026-12-15T03:11:24",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 932,
-    "bookingsObserved": 729,
+    "bookingsTracked": 933,
+    "bookingsObserved": 730,
     "releasesObserved": 766,
-    "inCustody": 166,
-    "uniquePeople": 870
+    "inCustody": 167,
+    "uniquePeople": 871
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 0,
+      "booked": 1,
       "released": 1
     }
   ],
@@ -232,13 +232,13 @@
       "pct": 1.5
     },
     {
-      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 42,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 41,
+      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+      "count": 42,
       "pct": 1.4
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 201,
-      "pct": 21.6,
+      "count": 202,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1364,
+      "count": 1365,
       "pct": 47.1,
       "label": "Skagit County Superior Court"
     },
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 329,
+      "count": 331,
       "pct": 11.4,
       "label": "Mount Vernon Municipal Court"
     },
@@ -388,13 +388,13 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 148,
-      "pct": 15.9
+      "count": 149,
+      "pct": 16
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 142,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 690,
+      "count": 692,
       "pct": 94.3
     },
     {
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 53.4,
+    "currentMedianDaysHeld": 52.2,
     "currentLongestDaysHeld": 1033.4
   },
   "bond": {
-    "withBond": 105,
+    "withBond": 106,
     "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17671000
+    "totalBond": 17673000
   },
   "chargesPerBooking": 3.1
 }
