@@ -1,5 +1,42 @@
 [
   {
+    "id": "740483-20261215094500",
+    "nameNumber": "740483",
+    "name": "BURTON, JEREMY SHAWN",
+    "bookedAt": "2026-12-15T09:45:00",
+    "scheduledRelease": "2026-12-17T23:45:00",
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-15T09:45:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-08-31T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00570410",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T11:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "616734-20261215005000",
     "nameNumber": "616734",
     "name": "BANUELOS-ARELLANO, BRIAN",
@@ -86,7 +123,7 @@
         "courtReference": "6A0452171",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -281,7 +318,7 @@
         "courtReference": "6A0445294",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -293,7 +330,7 @@
         "courtReference": "6A0445295",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -305,7 +342,7 @@
         "courtReference": "DOC 25-1-01507-32",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -371,7 +408,7 @@
     "name": "DEVOE, LOREN GLEN",
     "bookedAt": "2026-12-14T09:25:00",
     "scheduledRelease": null,
-    "location": "N207",
+    "location": null,
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -381,7 +418,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 18500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -389,9 +426,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "C00068683",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -401,9 +438,9 @@
         "incident": "24-B03256",
         "court": "BMC",
         "courtReference": "4A0100872",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -413,9 +450,9 @@
         "incident": "24-B02414",
         "court": "BMC",
         "courtReference": "4A0171115",
-        "bailAmount": 3500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -426,8 +463,8 @@
         "court": "BMC",
         "courtReference": "4A0171115",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -40076,8 +40113,8 @@
     "nameNumber": "532729",
     "name": "WICK, ASHLEY ELIZABETH",
     "bookedAt": "2026-10-06T11:00:00",
-    "scheduledRelease": "2026-12-15T11:00:00",
-    "location": "R104",
+    "scheduledRelease": "2026-12-15T10:52:10",
+    "location": null,
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
