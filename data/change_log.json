@@ -91,10 +91,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T03:11:24",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T14:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -785,7 +785,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -817,9 +817,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "Island C00019741",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": "Pending Transport",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -1433,7 +1433,7 @@
     "name": "BILLINGSLEY, EMMA SCOTT",
     "bookedAt": "2026-12-11T22:00:00",
     "scheduledRelease": null,
-    "location": "J208",
+    "location": "R203",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -7750,7 +7750,7 @@
     "name": "KURO, NOAH JOEL",
     "bookedAt": "2026-12-02T13:00:00",
     "scheduledRelease": null,
-    "location": "Q201",
+    "location": "Q208",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -9136,10 +9136,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T09:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T14:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -43261,7 +43261,7 @@
     "name": "DRUCKREY, JEFFREY JAMES",
     "bookedAt": "2026-09-21T01:55:00",
     "scheduledRelease": "2027-02-27T01:55:00",
-    "location": "Q203",
+    "location": "Q207",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -52696,10 +52696,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T14:11:17",
+    "releaseSource": "observed",
     "baseline": true
   },
   {

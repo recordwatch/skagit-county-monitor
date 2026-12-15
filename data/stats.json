@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T13:11:16",
+  "generatedAt": "2026-12-15T14:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 934,
     "bookingsObserved": 731,
-    "releasesObserved": 775,
-    "inCustody": 159,
+    "releasesObserved": 778,
+    "inCustody": 156,
     "uniquePeople": 872
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-15",
       "booked": 2,
-      "released": 9
+      "released": 12
     }
   ],
   "topCharges": [
@@ -500,13 +500,13 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 42,
-      "pct": 2
+      "count": 43,
+      "pct": 2.1
     },
     {
       "name": "Pending Transport",
-      "count": 27,
-      "pct": 1.3
+      "count": 26,
+      "pct": 1.2
     },
     {
       "name": "Sanction Release",
@@ -522,18 +522,18 @@
   "housingUnits": [
     {
       "name": "COMMUNITY SERVICE WORK",
-      "count": 5,
-      "pct": 3.4
+      "count": 4,
+      "pct": 2.7
     },
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.3
+      "pct": 1.4
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 9,
-      "pct": 6
+      "count": 8,
+      "pct": 5.4
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.8
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.7
+      "pct": 6.8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -573,23 +573,23 @@
     {
       "name": "P",
       "count": 27,
-      "pct": 18.1
+      "pct": 18.2
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.4
+      "pct": 15.5
     },
     {
       "name": "R",
-      "count": 14,
-      "pct": 9.4
+      "count": 15,
+      "pct": 10.1
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 686,
+      "count": 685,
       "pct": 94.2
     },
     {
@@ -605,17 +605,17 @@
   ],
   "releaseSources": {
     "official": 761,
-    "observed": 14,
+    "observed": 17,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 772,
-    "medianDays": 1.6,
-    "meanDays": 21.9,
+    "releasedCount": 775,
+    "medianDays": 1.7,
+    "meanDays": 22.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 273
+        "count": 274
       },
       {
         "label": "1–3 days",
@@ -627,7 +627,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 78
+        "count": 79
       },
       {
         "label": "1–3 months",
@@ -635,18 +635,18 @@
       },
       {
         "label": "3+ months",
-        "count": 51
+        "count": 52
       }
     ],
-    "currentMedianDaysHeld": 52.7,
-    "currentLongestDaysHeld": 1033.8
+    "currentMedianDaysHeld": 53.9,
+    "currentLongestDaysHeld": 1033.9
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 56,
+    "withBond": 101,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17642500
+    "totalBond": 17582500
   },
   "chargesPerBooking": 3.1
 }
