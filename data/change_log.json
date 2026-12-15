@@ -6883,7 +6883,7 @@
     "name": "SCHILLING, JACOB MILES",
     "bookedAt": "2026-12-02T20:20:00",
     "scheduledRelease": null,
-    "location": "P205",
+    "location": "P203",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -25819,8 +25819,8 @@
     "nameNumber": "727605",
     "name": "BONENGE, MICHEL SATIVI",
     "bookedAt": "2026-11-01T10:45:40",
-    "scheduledRelease": "2026-12-14T20:16:32",
-    "location": "M104",
+    "scheduledRelease": "2026-12-14T22:59:00",
+    "location": null,
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [

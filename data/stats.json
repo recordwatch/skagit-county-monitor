@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:11:19",
+  "generatedAt": "2026-12-14T23:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 931,
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.2
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,42 +543,42 @@
     {
       "name": "J",
       "count": 9,
-      "pct": 5.7
+      "pct": 5.8
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.2
+      "pct": 10.3
     },
     {
       "name": "M",
-      "count": 12,
-      "pct": 7.6
+      "count": 11,
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.6
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7
+      "pct": 7.1
     },
     {
       "name": "N",
       "count": 14,
-      "pct": 8.9
+      "pct": 9
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 17.2
+      "pct": 17.3
     },
     {
       "name": "Q",
       "count": 25,
-      "pct": 15.9
+      "pct": 16
     },
     {
       "name": "R",
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 53.2,
-    "currentLongestDaysHeld": 1033.2
+    "currentLongestDaysHeld": 1033.3
   },
   "bond": {
     "withBond": 105,
