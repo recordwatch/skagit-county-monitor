@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:11:17",
+  "generatedAt": "2026-12-15T13:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 934,
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 995,
+      "count": 997,
       "pct": 47.6
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 171,
+      "count": 172,
       "pct": 8.2
     },
     {
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 11,
-      "pct": 7.4
+      "count": 10,
+      "pct": 6.7
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -572,8 +572,8 @@
     },
     {
       "name": "P",
-      "count": 26,
-      "pct": 17.4
+      "count": 27,
+      "pct": 18.1
     },
     {
       "name": "Q",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 688,
+      "count": 686,
       "pct": 94.2
     },
     {
@@ -638,15 +638,15 @@
         "count": 51
       }
     ],
-    "currentMedianDaysHeld": 52.6,
+    "currentMedianDaysHeld": 52.7,
     "currentLongestDaysHeld": 1033.8
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 55,
+    "withBond": 103,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17644500
+    "totalBond": 17642500
   },
   "chargesPerBooking": 3.1
 }
