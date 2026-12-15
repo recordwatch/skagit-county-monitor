@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T09:11:18",
+  "generatedAt": "2026-12-15T10:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 933,
     "bookingsObserved": 730,
-    "releasesObserved": 770,
-    "inCustody": 163,
+    "releasesObserved": 771,
+    "inCustody": 162,
     "uniquePeople": 871
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-15",
       "booked": 1,
-      "released": 4
+      "released": 5
     }
   ],
   "topCharges": [
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 215,
-      "pct": 10.3
+      "count": 217,
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 149,
-      "pct": 7.2
+      "count": 147,
+      "pct": 7.1
     },
     {
       "name": "Dept Of Corrections Release",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 14,
-      "pct": 9.2
+      "count": 12,
+      "pct": 7.8
     },
     {
       "name": "P",
-      "count": 26,
-      "pct": 17
+      "count": 27,
+      "pct": 17.6
     },
     {
       "name": "Q",
-      "count": 22,
-      "pct": 14.4
+      "count": 23,
+      "pct": 15
     },
     {
       "name": "R",
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 761,
-    "observed": 9,
+    "observed": 10,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 767,
+    "releasedCount": 768,
     "medianDays": 1.6,
     "meanDays": 21.9,
     "buckets": [
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 65
+        "count": 66
       },
       {
         "label": "1–4 weeks",
@@ -638,12 +638,12 @@
         "count": 51
       }
     ],
-    "currentMedianDaysHeld": 48.9,
+    "currentMedianDaysHeld": 50.8,
     "currentLongestDaysHeld": 1033.7
   },
   "bond": {
     "withBond": 105,
-    "noBond": 58,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17663000
