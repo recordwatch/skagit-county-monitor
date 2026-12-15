@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T14:11:17",
+  "generatedAt": "2026-12-15T15:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 934,
-    "bookingsObserved": 731,
+    "bookingsTracked": 936,
+    "bookingsObserved": 733,
     "releasesObserved": 778,
-    "inCustody": 156,
-    "uniquePeople": 872
+    "inCustody": 158,
+    "uniquePeople": 873
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 2,
+      "booked": 4,
       "released": 12
     }
   ],
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 202,
+      "count": 203,
       "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 147,
-      "pct": 15.8,
+      "pct": 15.7,
       "label": "WA STATE PATROL"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1366,
-      "pct": 47.1,
+      "count": 1367,
+      "pct": 47.2,
       "label": "Skagit County Superior Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 191,
-      "pct": 20.5
+      "pct": 20.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -398,13 +398,13 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 118,
-      "pct": 12.6
+      "count": 119,
+      "pct": 12.7
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 77,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 16,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "M",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.4
+      "pct": 7.5
     },
     {
       "name": "N",
-      "count": 11,
-      "pct": 7.4
+      "count": 10,
+      "pct": 6.8
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18.2
+      "pct": 18.4
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.5
+      "pct": 15.6
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 10.1
+      "pct": 10.2
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 685,
+      "count": 686,
       "pct": 94.2
     },
     {
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 53.9,
+    "currentMedianDaysHeld": 51,
     "currentLongestDaysHeld": 1033.9
   },
   "bond": {
-    "withBond": 101,
-    "noBond": 55,
+    "withBond": 102,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17582500
+    "totalBond": 17617500
   },
   "chargesPerBooking": 3.1
 }

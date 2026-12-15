@@ -1,5 +1,66 @@
 [
   {
+    "id": "81360-20261215141500",
+    "nameNumber": "81360",
+    "name": "GRISSOM, MARY ANN",
+    "bookedAt": "2026-12-15T14:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T15:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "505686-20261215124500",
+    "nameNumber": "505686",
+    "name": "DIAZ-HERNANDEZ, MATTHEW JESUS",
+    "bookedAt": "2026-12-15T12:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-15T12:15:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 35000,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DEGREE",
+        "offenseDate": "2026-11-07T00:00:00",
+        "incident": "26-M15613",
+        "court": "SC",
+        "courtReference": "26-1-00680-29",
+        "bailAmount": 35000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T15:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "740483-20261215094500",
     "nameNumber": "740483",
     "name": "BURTON, JEREMY SHAWN",
@@ -775,7 +836,7 @@
     "name": "MAKUS, MYRON DARYL",
     "bookedAt": "2026-12-13T15:17:00",
     "scheduledRelease": null,
-    "location": "N207",
+    "location": null,
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
