@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:11:15",
+  "generatedAt": "2026-12-14T21:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 931,
@@ -461,11 +461,11 @@
     {
       "name": "Own Recognizance Release",
       "count": 988,
-      "pct": 47.6
+      "pct": 47.5
     },
     {
       "name": "Sentence Complete Release",
-      "count": 213,
+      "count": 215,
       "pct": 10.3
     },
     {
@@ -490,8 +490,8 @@
     },
     {
       "name": "Amended",
-      "count": 99,
-      "pct": 4.8
+      "count": 102,
+      "pct": 4.9
     },
     {
       "name": "Bail Bond Release",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 696,
+      "count": 690,
       "pct": 94.3
     },
     {
@@ -638,15 +638,15 @@
         "count": 49
       }
     ],
-    "currentMedianDaysHeld": 53.1,
-    "currentLongestDaysHeld": 1033.1
+    "currentMedianDaysHeld": 53.2,
+    "currentLongestDaysHeld": 1033.2
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 60,
+    "withBond": 105,
+    "noBond": 61,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17696000
+    "totalBond": 17671000
   },
   "chargesPerBooking": 3.1
 }
