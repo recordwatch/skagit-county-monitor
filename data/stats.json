@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:11:16",
+  "generatedAt": "2026-12-15T08:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 933,
@@ -480,17 +480,17 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 133,
-      "pct": 6.4
+      "count": 136,
+      "pct": 6.5
     },
     {
       "name": "Dismissed",
-      "count": 126,
-      "pct": 6.1
+      "count": 125,
+      "pct": 6
     },
     {
       "name": "Amended",
-      "count": 102,
+      "count": 103,
       "pct": 4.9
     },
     {
@@ -500,13 +500,13 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 41,
+      "count": 42,
       "pct": 2
     },
     {
       "name": "Pending Transport",
-      "count": 28,
-      "pct": 1.3
+      "count": 26,
+      "pct": 1.2
     },
     {
       "name": "Sanction Release",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.1
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,47 +543,47 @@
     {
       "name": "J",
       "count": 9,
-      "pct": 5.7
+      "pct": 5.8
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.1
+      "pct": 10.3
     },
     {
       "name": "M",
       "count": 11,
-      "pct": 7
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.6
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7
+      "pct": 7.1
     },
     {
       "name": "N",
       "count": 15,
-      "pct": 9.5
+      "pct": 9.6
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 17.1
+      "pct": 17.3
     },
     {
       "name": "Q",
-      "count": 25,
-      "pct": 15.8
+      "count": 23,
+      "pct": 14.7
     },
     {
       "name": "R",
       "count": 16,
-      "pct": 10.1
+      "pct": 10.3
     }
   ],
   "bailTypes": [
