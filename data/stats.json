@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T03:11:16",
+  "generatedAt": "2026-12-16T04:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 945,
-    "bookingsObserved": 742,
+    "bookingsTracked": 946,
+    "bookingsObserved": 743,
     "releasesObserved": 782,
-    "inCustody": 163,
-    "uniquePeople": 880
+    "inCustody": 164,
+    "uniquePeople": 881
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 98,
-      "pct": 3.3
+      "count": 99,
+      "pct": 3.4
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -227,11 +227,6 @@
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 43,
-      "pct": 1.5
-    },
-    {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 43,
       "pct": 1.5
@@ -240,6 +235,11 @@
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 43,
       "pct": 1.5
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 42,
+      "pct": 1.4
     },
     {
       "name": "IDENTITY THEFT 2ND",
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 195,
-      "pct": 20.7
+      "count": 196,
+      "pct": 20.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -452,7 +452,7 @@
       "pct": 0.2
     },
     {
-      "name": "ADULT MISDEMEANOR REFERRAL",
+      "name": "PAROLE/PROB VIOLATION",
       "count": 1,
       "pct": 0.1
     }
@@ -533,22 +533,22 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
       "count": 1,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "J",
-      "count": 11,
-      "pct": 7.2
+      "count": 12,
+      "pct": 7.8
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "M",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "N",
       "count": 15,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 17.6
+      "pct": 17.5
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.2
+      "pct": 9.1
     }
   ],
   "bailTypes": [
@@ -638,12 +638,12 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 48.3,
-    "currentLongestDaysHeld": 1034.4
+    "currentMedianDaysHeld": 47.5,
+    "currentLongestDaysHeld": 1034.5
   },
   "bond": {
     "withBond": 107,
-    "noBond": 56,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17602000
