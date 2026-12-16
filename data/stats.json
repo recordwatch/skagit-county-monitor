@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T15:11:15",
+  "generatedAt": "2026-12-15T16:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 936,
-    "bookingsObserved": 733,
-    "releasesObserved": 778,
-    "inCustody": 158,
-    "uniquePeople": 873
+    "bookingsTracked": 938,
+    "bookingsObserved": 735,
+    "releasesObserved": 779,
+    "inCustody": 159,
+    "uniquePeople": 875
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 4,
-      "released": 12
+      "booked": 6,
+      "released": 13
     }
   ],
   "topCharges": [
@@ -169,7 +169,7 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 190,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -203,8 +203,8 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 54,
-      "pct": 1.9
+      "count": 60,
+      "pct": 2.1
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -227,17 +227,17 @@
       "pct": 1.5
     },
     {
+      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+      "count": 43,
+      "pct": 1.5
+    },
+    {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 43,
       "pct": 1.5
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 42,
-      "pct": 1.4
-    },
-    {
-      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 42,
       "pct": 1.4
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 203,
-      "pct": 21.7,
+      "count": 204,
+      "pct": 21.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1367,
-      "pct": 47.2,
+      "pct": 47,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,13 +339,13 @@
     },
     {
       "name": "MVMC",
-      "count": 331,
-      "pct": 11.4,
+      "count": 339,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 276,
+      "count": 277,
       "pct": 9.5,
       "label": "Burlington Municipal Court"
     },
@@ -389,12 +389,12 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 149,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 142,
-      "pct": 15.2
+      "count": 143,
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 997,
-      "pct": 47.6
+      "count": 1005,
+      "pct": 47.8
     },
     {
       "name": "Sentence Complete Release",
       "count": 217,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
@@ -476,7 +476,7 @@
     {
       "name": "Serving Commit",
       "count": 148,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "Dept Of Corrections Release",
@@ -486,7 +486,7 @@
     {
       "name": "Dismissed",
       "count": 125,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "Amended",
@@ -501,7 +501,7 @@
     {
       "name": "Shuttle Release",
       "count": 43,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "Pending Transport",
@@ -547,8 +547,8 @@
     },
     {
       "name": "K",
-      "count": 16,
-      "pct": 10.9
+      "count": 15,
+      "pct": 10.2
     },
     {
       "name": "M",
@@ -567,8 +567,8 @@
     },
     {
       "name": "N",
-      "count": 10,
-      "pct": 6.8
+      "count": 11,
+      "pct": 7.5
     },
     {
       "name": "P",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 686,
+      "count": 687,
       "pct": 94.2
     },
     {
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 761,
-    "observed": 17,
+    "observed": 18,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 775,
+    "releasedCount": 776,
     "medianDays": 1.7,
     "meanDays": 22.1,
     "buckets": [
@@ -619,7 +619,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 216
+        "count": 217
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 51,
-    "currentLongestDaysHeld": 1033.9
+    "currentMedianDaysHeld": 49.2,
+    "currentLongestDaysHeld": 1034
   },
   "bond": {
     "withBond": 102,
-    "noBond": 56,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17617500
+    "totalBond": 17610000
   },
   "chargesPerBooking": 3.1
 }
