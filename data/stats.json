@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:40:14",
+  "generatedAt": "2026-12-16T06:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 946,
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 12,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "K",
@@ -567,23 +567,23 @@
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 9.7
+      "count": 16,
+      "pct": 10.3
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 17.5
+      "pct": 17.4
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.1
+      "pct": 9
     }
   ],
   "bailTypes": [
@@ -638,8 +638,8 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.5,
-    "currentLongestDaysHeld": 1034.5
+    "currentMedianDaysHeld": 47.6,
+    "currentLongestDaysHeld": 1034.6
   },
   "bond": {
     "withBond": 108,
