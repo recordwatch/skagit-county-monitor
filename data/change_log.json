@@ -2,7 +2,7 @@
   {
     "id": "735971-20261215190000",
     "nameNumber": "735971",
-    "name": "TIZOL, SANTIAGO L",
+    "name": "TIZOL, SANTIAGO",
     "bookedAt": "2026-12-15T19:00:00",
     "scheduledRelease": null,
     "location": null,
@@ -54,7 +54,7 @@
     "name": "GRIMM, KEVIN RAMON",
     "bookedAt": "2026-12-15T16:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -103,7 +103,7 @@
     "name": "DAHLSTEDT, JUSTIN EDWARD",
     "bookedAt": "2026-12-15T15:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
