@@ -5881,10 +5881,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T06:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T08:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
