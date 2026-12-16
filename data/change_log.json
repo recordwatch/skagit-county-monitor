@@ -5,7 +5,7 @@
     "name": "BJORKLUND, SAMUEL NELS",
     "bookedAt": "2026-12-16T11:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -52,7 +52,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -60,9 +60,9 @@
         "incident": "26-B05130",
         "court": "BMC",
         "courtReference": "6A0225968",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -73,8 +73,8 @@
         "court": "BMC",
         "courtReference": "6A0225968",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -116,10 +116,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T03:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T13:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -274,10 +274,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T01:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T13:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -360,10 +360,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T23:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T13:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -492,7 +492,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION-DV",
@@ -500,9 +500,9 @@
         "incident": "25-02491",
         "court": "DC",
         "courtReference": "C00068630",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -512,9 +512,9 @@
         "incident": "25-07324",
         "court": "DC",
         "courtReference": "5A0548799",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -689,10 +689,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T15:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T13:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -2836,7 +2836,7 @@
     "name": "CALDWELL, SETH THOMAS",
     "bookedAt": "2026-12-11T09:45:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "Q201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -7069,7 +7069,7 @@
     "name": "TAYLOR, JEREK D",
     "bookedAt": "2026-12-03T13:30:00",
     "scheduledRelease": null,
-    "location": "P104",
+    "location": "MALE WORK RELEASE (E102)",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -15406,7 +15406,7 @@
     "name": "CAMERON, JAMES WADE",
     "bookedAt": "2026-11-18T06:36:00",
     "scheduledRelease": null,
-    "location": "Q106",
+    "location": "MALE WORK RELEASE (E102)",
     "arrestingAgency": "ISLAND COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
