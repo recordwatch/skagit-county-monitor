@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T18:11:35",
+  "generatedAt": "2026-12-15T19:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 939,
     "bookingsObserved": 736,
-    "releasesObserved": 780,
-    "inCustody": 159,
+    "releasesObserved": 781,
+    "inCustody": 158,
     "uniquePeople": 875
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-15",
       "booked": 7,
-      "released": 14
+      "released": 15
     }
   ],
   "topCharges": [
@@ -183,7 +183,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 145,
+      "count": 146,
       "pct": 5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 204,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 113,
-      "pct": 12.1,
+      "pct": 12,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 38,
-      "pct": 4.1,
+      "count": 39,
+      "pct": 4.2,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1367,
+      "count": 1368,
       "pct": 46.9,
       "label": "Skagit County Superior Court"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 140,
+      "count": 141,
       "pct": 4.8,
       "label": "Other"
     },
@@ -412,12 +412,12 @@
       "pct": 7.7
     },
     {
-      "name": "FELONY COMMITMENT ARREST",
-      "count": 37,
-      "pct": 3.9
+      "name": "DEPT OF CORRECTIONS HOLD",
+      "count": 38,
+      "pct": 4.1
     },
     {
-      "name": "DEPT OF CORRECTIONS HOLD",
+      "name": "FELONY COMMITMENT ARREST",
       "count": 37,
       "pct": 3.9
     },
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 1009,
-      "pct": 47.8
+      "pct": 47.7
     },
     {
       "name": "Sentence Complete Release",
@@ -505,8 +505,8 @@
     },
     {
       "name": "Pending Transport",
-      "count": 26,
-      "pct": 1.2
+      "count": 27,
+      "pct": 1.3
     },
     {
       "name": "Sanction Release",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 6.8
+      "count": 9,
+      "pct": 6.1
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.1
+      "pct": 10.2
     },
     {
       "name": "M",
@@ -563,22 +563,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.4
+      "pct": 7.5
     },
     {
       "name": "N",
       "count": 11,
-      "pct": 7.4
+      "pct": 7.5
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18.2
+      "pct": 18.4
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.5
+      "pct": 15.6
     },
     {
       "name": "R",
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 761,
-    "observed": 19,
+    "observed": 20,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 777,
+    "releasedCount": 778,
     "medianDays": 1.7,
     "meanDays": 22,
     "buckets": [
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 67
+        "count": 68
       },
       {
         "label": "1–4 weeks",
@@ -638,12 +638,12 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 49.3,
+    "currentMedianDaysHeld": 51.1,
     "currentLongestDaysHeld": 1034.1
   },
   "bond": {
     "withBond": 102,
-    "noBond": 57,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17596000
