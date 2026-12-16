@@ -1,5 +1,42 @@
 [
   {
+    "id": "696785-20261216110000",
+    "nameNumber": "696785",
+    "name": "BJORKLUND, SAMUEL NELS",
+    "bookedAt": "2026-12-16T11:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T09:48:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-16T08:34:00",
+        "incident": "26-14966",
+        "court": "DC",
+        "courtReference": "6A0423390",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T12:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "19630-20261216025000",
     "nameNumber": "19630",
     "name": "REYES, ROBERT JR",
@@ -3268,10 +3305,10 @@
         "agency": "OTHER AGNCY BIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T19:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T12:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {

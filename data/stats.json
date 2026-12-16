@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T11:11:17",
+  "generatedAt": "2026-12-16T12:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 946,
-    "bookingsObserved": 743,
-    "releasesObserved": 785,
+    "bookingsTracked": 947,
+    "bookingsObserved": 744,
+    "releasesObserved": 786,
     "inCustody": 161,
     "uniquePeople": 881
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 3,
-      "released": 3
+      "booked": 4,
+      "released": 4
     }
   ],
   "topCharges": [
@@ -232,14 +232,14 @@
       "pct": 1.5
     },
     {
-      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 43,
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 42,
-      "pct": 1.4
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 43,
+      "pct": 1.5
     },
     {
       "name": "IDENTITY THEFT 2ND",
@@ -271,14 +271,14 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 200,
+      "count": 201,
       "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 147,
-      "pct": 15.6,
+      "pct": 15.5,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "DC",
-      "count": 530,
+      "count": 531,
       "pct": 18.1,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 342,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 196,
-      "pct": 20.7
+      "count": 197,
+      "pct": 20.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.5
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 12,
-      "pct": 7.9
+      "count": 11,
+      "pct": 7.3
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.5
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 5.9
+      "pct": 6
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.2
+      "pct": 7.3
     },
     {
       "name": "N",
       "count": 14,
-      "pct": 9.2
+      "pct": 9.3
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 17.1
+      "pct": 17.2
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.1
+      "pct": 15.2
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.2
+      "pct": 9.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 680,
+      "count": 681,
       "pct": 94.2
     },
     {
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 777,
-    "observed": 8,
+    "observed": 9,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 782,
+    "releasedCount": 783,
     "medianDays": 1.7,
     "meanDays": 21.9,
     "buckets": [
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 68
+        "count": 69
       },
       {
         "label": "1–4 weeks",
@@ -646,7 +646,7 @@
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17580000
+    "totalBond": 17566000
   },
   "chargesPerBooking": 3.1
 }
