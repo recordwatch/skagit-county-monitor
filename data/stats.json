@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T16:11:15",
+  "generatedAt": "2026-12-15T17:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 938,
-    "bookingsObserved": 735,
-    "releasesObserved": 779,
+    "bookingsTracked": 939,
+    "bookingsObserved": 736,
+    "releasesObserved": 780,
     "inCustody": 159,
     "uniquePeople": 875
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 6,
-      "released": 13
+      "booked": 7,
+      "released": 14
     }
   ],
   "topCharges": [
@@ -183,7 +183,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 144,
+      "count": 145,
       "pct": 5
     },
     {
@@ -319,8 +319,8 @@
     },
     {
       "name": "ISLAND COUNTY SHERIFF",
-      "count": 10,
-      "pct": 1.1,
+      "count": 11,
+      "pct": 1.2,
       "label": "ISLAND COUNTY SHERIFF"
     }
   ],
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 139,
+      "count": 140,
       "pct": 4.8,
       "label": "Other"
     },
@@ -422,14 +422,14 @@
       "pct": 4
     },
     {
-      "name": "DUI COMMITMENT ARREST",
+      "name": "OTHER COUNTY HOLDS",
       "count": 28,
       "pct": 3
     },
     {
-      "name": "OTHER COUNTY HOLDS",
-      "count": 27,
-      "pct": 2.9
+      "name": "DUI COMMITMENT ARREST",
+      "count": 28,
+      "pct": 3
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1005,
-      "pct": 47.8
+      "count": 1011,
+      "pct": 47.9
     },
     {
       "name": "Sentence Complete Release",
@@ -471,22 +471,22 @@
     {
       "name": "Declined To Prosecute",
       "count": 172,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "Serving Commit",
-      "count": 148,
-      "pct": 7
+      "count": 150,
+      "pct": 7.1
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 136,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "Dismissed",
-      "count": 125,
-      "pct": 5.9
+      "count": 126,
+      "pct": 6
     },
     {
       "name": "Amended",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 16,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 8,
-      "pct": 5.4
+      "count": 9,
+      "pct": 6.1
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "M",
@@ -563,55 +563,55 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "N",
       "count": 11,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18.4
+      "pct": 18.2
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "R",
       "count": 15,
-      "pct": 10.2
+      "pct": 10.1
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 687,
+      "count": 678,
       "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.5
+      "pct": 4.6
     },
     {
       "name": "Cash Only",
       "count": 9,
-      "pct": 1.2
+      "pct": 1.3
     }
   ],
   "releaseSources": {
     "official": 761,
-    "observed": 18,
+    "observed": 19,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 776,
+    "releasedCount": 777,
     "medianDays": 1.7,
-    "meanDays": 22.1,
+    "meanDays": 22,
     "buckets": [
       {
         "label": "< 1 day",
@@ -619,7 +619,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 217
+        "count": 218
       },
       {
         "label": "3–7 days",
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 49.2,
+    "currentMedianDaysHeld": 49.3,
     "currentLongestDaysHeld": 1034
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 57,
+    "withBond": 101,
+    "noBond": 58,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17610000
+    "totalBond": 17594000
   },
   "chargesPerBooking": 3.1
 }

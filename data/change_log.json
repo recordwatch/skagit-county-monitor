@@ -1,5 +1,29 @@
 [
   {
+    "id": "611042-20261215162000",
+    "nameNumber": "611042",
+    "name": "GRIMM, KEVIN RAMON",
+    "bookedAt": "2026-12-15T16:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T17:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "106761-20261215152000",
     "nameNumber": "106761",
     "name": "DAHLSTEDT, JUSTIN EDWARD",
@@ -30,17 +54,30 @@
     "bookedAt": "2026-12-15T14:30:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "ISLAND COUNTY SHERIFF",
+    "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-15T14:30:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": null,
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "26-1-0036-15",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "ISLAND COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T16:11:15",
     "releasedAt": null,
@@ -53,7 +90,7 @@
     "name": "GRISSOM, MARY ANN",
     "bookedAt": "2026-12-15T14:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J209",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -504,10 +541,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T14:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T17:11:14",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -5953,7 +5990,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": "2026-12-30T18:00:00",
-    "location": "M203",
+    "location": "M108",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -6710,7 +6747,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 16000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
@@ -6718,9 +6755,9 @@
         "incident": "26-B08669",
         "court": "BMC",
         "courtReference": "6A0396004",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6731,8 +6768,8 @@
         "court": "BMC",
         "courtReference": "6A0396004",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6742,9 +6779,9 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103388",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6754,9 +6791,9 @@
         "incident": "25-B07488",
         "court": "BMC",
         "courtReference": "5A0103389",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6766,9 +6803,9 @@
         "incident": "26-B02350",
         "court": "BMC",
         "courtReference": "6A0224027",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6778,9 +6815,9 @@
         "incident": "26-B05831",
         "court": "BMC",
         "courtReference": "6A0340816",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6790,9 +6827,9 @@
         "incident": "25-M19341",
         "court": "MVMC",
         "courtReference": "5A0926610",
-        "bailAmount": 300,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6802,9 +6839,9 @@
         "incident": "26-M00013",
         "court": "MVMC",
         "courtReference": "6A0009349",
-        "bailAmount": 100,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6814,9 +6851,9 @@
         "incident": "26-M00860",
         "court": "MVMC",
         "courtReference": "6A0128301",
-        "bailAmount": 100,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
