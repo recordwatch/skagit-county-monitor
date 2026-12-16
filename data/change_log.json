@@ -433,10 +433,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T17:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T11:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -541,7 +541,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 9500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -549,9 +549,9 @@
         "incident": "22-B04087",
         "court": "BMC",
         "courtReference": "2A0183043",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -561,9 +561,9 @@
         "incident": "25-M00519",
         "court": "MVMC",
         "courtReference": "5A0161799",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -573,9 +573,9 @@
         "incident": "25-M11491",
         "court": "MVMC",
         "courtReference": "5A0680868",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -585,9 +585,9 @@
         "incident": "25-M12476",
         "court": "MVMC",
         "courtReference": "5A0717741",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -597,9 +597,9 @@
         "incident": "25-M00981",
         "court": "MVMC",
         "courtReference": "5A0194914",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -609,9 +609,9 @@
         "incident": "25-M08983",
         "court": "MVMC",
         "courtReference": "5A0344972",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -621,9 +621,9 @@
         "incident": "25-M12151",
         "court": "MVMC",
         "courtReference": "5A0680880",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -633,9 +633,9 @@
         "incident": "25-M15351",
         "court": "MVMC",
         "courtReference": "5A0836463",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -645,9 +645,9 @@
         "incident": "25-M18120",
         "court": "MVMC",
         "courtReference": "5A0918797",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -1043,10 +1043,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T12:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T11:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -3263,7 +3263,7 @@
         "courtReference": "OKANOGAN 26-1-00205-24",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "OTHER AGNCY BIL"
       }
