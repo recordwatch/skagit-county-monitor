@@ -1,5 +1,29 @@
 [
   {
+    "id": "735971-20261215190000",
+    "nameNumber": "735971",
+    "name": "TIZOL, SANTIAGO L",
+    "bookedAt": "2026-12-15T19:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T20:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "611042-20261215162000",
     "nameNumber": "611042",
     "name": "GRIMM, KEVIN RAMON",
@@ -2826,7 +2850,7 @@
         "agency": "OTHER AGNCY BIL"
       }
     ],
-    "bondTotal": 30000,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "ASSAULT 3RD MEDICAL PERSONNEL",
@@ -2834,7 +2858,7 @@
         "incident": "26-W05872",
         "court": "SC",
         "courtReference": "26-1-00678-29",
-        "bailAmount": 25000,
+        "bailAmount": 10000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -6920,10 +6944,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T16:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-15T20:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
