@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:11:16",
+  "generatedAt": "2026-12-15T21:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 940,
@@ -173,7 +173,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 165,
+      "count": 166,
       "pct": 5.7
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 204,
-      "pct": 21.7,
+      "count": 205,
+      "pct": 21.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 339,
-      "pct": 11.6,
+      "count": 341,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 191,
+      "count": 192,
       "pct": 20.4
     },
     {
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 144,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -414,7 +414,7 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 38,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -470,8 +470,8 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 172,
-      "pct": 8.1
+      "count": 174,
+      "pct": 8.2
     },
     {
       "name": "Serving Commit",
@@ -486,7 +486,7 @@
     {
       "name": "Dismissed",
       "count": 128,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "Amended",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 680,
+      "count": 682,
       "pct": 94.2
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 51.2,
-    "currentLongestDaysHeld": 1034.1
+    "currentLongestDaysHeld": 1034.2
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 56,
+    "withBond": 103,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17581000
+    "totalBond": 17582500
   },
   "chargesPerBooking": 3.1
 }
