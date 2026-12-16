@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:11:23",
+  "generatedAt": "2026-12-16T09:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 946,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 230,
-      "pct": 7.8
+      "count": 232,
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -193,7 +193,7 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 75,
+      "count": 76,
       "pct": 2.6
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1368,
-      "pct": 46.7,
+      "pct": 46.6,
       "label": "Skagit County Superior Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "AMC",
-      "count": 137,
-      "pct": 4.7,
+      "count": 140,
+      "pct": 4.8,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 1009,
-      "pct": 47.7
+      "pct": 47.6
     },
     {
       "name": "Sentence Complete Release",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 147,
-      "pct": 6.9
+      "count": 150,
+      "pct": 7.1
     },
     {
       "name": "Dept Of Corrections Release",
@@ -547,13 +547,13 @@
     },
     {
       "name": "K",
-      "count": 15,
-      "pct": 9.7
+      "count": 16,
+      "pct": 10.4
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 6.5
+      "count": 9,
+      "pct": 5.8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 48.5,
-    "currentLongestDaysHeld": 1034.6
+    "currentLongestDaysHeld": 1034.7
   },
   "bond": {
     "withBond": 108,
