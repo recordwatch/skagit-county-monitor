@@ -1,5 +1,42 @@
 [
   {
+    "id": "63683-20261216133000",
+    "nameNumber": "63683",
+    "name": "STALLINGS, KRISTEN RYAN",
+    "bookedAt": "2026-12-16T13:30:00",
+    "scheduledRelease": "2026-12-21T13:30:00",
+    "location": "ELECTRONIC HOME MONITORING",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T13:30:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2025-11-25T00:00:00",
+        "incident": "25-B09035",
+        "court": "BMC",
+        "courtReference": "550905260",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T14:05:55",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "696785-20261216110000",
     "nameNumber": "696785",
     "name": "BJORKLUND, SAMUEL NELS",
@@ -79,10 +116,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T04:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T14:05:55",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -519,10 +556,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T16:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T14:05:55",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -44366,8 +44403,8 @@
     "nameNumber": "329202",
     "name": "OAKLEY, JESSIE ALLEN",
     "bookedAt": "2026-09-19T16:10:00",
-    "scheduledRelease": "2026-12-18T12:10:00",
-    "location": "MALE WORK RELEASE (E102)",
+    "scheduledRelease": "2026-12-16T14:10:00",
+    "location": null,
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -44387,7 +44424,7 @@
         "courtReference": "AC0014273",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
       },
@@ -44399,7 +44436,7 @@
         "courtReference": "AC0014273",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
