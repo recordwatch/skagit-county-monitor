@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T22:11:16",
+  "generatedAt": "2026-12-15T23:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 940,
-    "bookingsObserved": 737,
+    "bookingsTracked": 942,
+    "bookingsObserved": 739,
     "releasesObserved": 782,
-    "inCustody": 158,
-    "uniquePeople": 876
+    "inCustody": 160,
+    "uniquePeople": 877
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 8,
+      "booked": 10,
       "released": 16
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 229,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -177,13 +177,13 @@
       "pct": 5.7
     },
     {
-      "name": "DWLS/R 3RD DEGREE",
+      "name": "HOLD FOR OTHER AGNCY",
       "count": 147,
       "pct": 5
     },
     {
-      "name": "HOLD FOR OTHER AGNCY",
-      "count": 146,
+      "name": "DWLS/R 3RD DEGREE",
+      "count": 147,
       "pct": 5
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "WA STATE PATROL",
       "count": 147,
-      "pct": 15.7,
+      "pct": 15.6,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 85,
-      "pct": 9.1,
+      "pct": 9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -302,13 +302,13 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 39,
-      "pct": 4.2,
+      "pct": 4.1,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 33,
-      "pct": 3.5,
+      "count": 34,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 341,
+      "count": 342,
       "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
@@ -351,8 +351,8 @@
     },
     {
       "name": "OTHR",
-      "count": 141,
-      "pct": 4.8,
+      "count": 142,
+      "pct": 4.9,
       "label": "Other"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 192,
-      "pct": 20.4
+      "count": 193,
+      "pct": 20.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 15,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "M",
@@ -563,39 +563,39 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "N",
-      "count": 13,
-      "pct": 8.7
+      "count": 14,
+      "pct": 9.3
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18.1
+      "pct": 18
     },
     {
       "name": "Q",
       "count": 23,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.4
+      "pct": 9.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 682,
+      "count": 684,
       "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 51.3,
-    "currentLongestDaysHeld": 1034.2
+    "currentMedianDaysHeld": 49.4,
+    "currentLongestDaysHeld": 1034.3
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 55,
+    "withBond": 104,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17582500
+    "totalBond": 17587500
   },
   "chargesPerBooking": 3.1
 }
