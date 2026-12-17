@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T03:11:16",
+  "generatedAt": "2026-12-17T04:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 959,
-    "bookingsObserved": 756,
+    "bookingsTracked": 960,
+    "bookingsObserved": 757,
     "releasesObserved": 796,
-    "inCustody": 163,
-    "uniquePeople": 892
+    "inCustody": 164,
+    "uniquePeople": 893
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -189,12 +189,12 @@
     {
       "name": "ASSAULT 4TH DEGREE DV",
       "count": 100,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 76,
-      "pct": 2.5
+      "count": 77,
+      "pct": 2.6
     },
     {
       "name": "RECKLESS DRIVING",
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 205,
-      "pct": 21.4,
+      "count": 206,
+      "pct": 21.5,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SC",
       "count": 1380,
-      "pct": 46.3,
+      "pct": 46.2,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 535,
-      "pct": 17.9,
+      "count": 538,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "BMC",
       "count": 309,
-      "pct": 10.4,
+      "pct": 10.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -383,18 +383,18 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 199,
-      "pct": 20.8
+      "count": 200,
+      "pct": 20.9
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 150,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 150,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 16,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "M",
@@ -567,29 +567,29 @@
     },
     {
       "name": "N",
-      "count": 16,
-      "pct": 10.4
+      "count": 17,
+      "pct": 11
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.1
+      "pct": 9
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 716,
+      "count": 718,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.2,
-    "currentLongestDaysHeld": 1035.4
+    "currentMedianDaysHeld": 46.8,
+    "currentLongestDaysHeld": 1035.5
   },
   "bond": {
-    "withBond": 107,
+    "withBond": 108,
     "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17678250
+    "totalBond": 17679750
   },
   "chargesPerBooking": 3.1
 }
