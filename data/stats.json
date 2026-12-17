@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T07:11:17",
+  "generatedAt": "2026-12-17T07:58:02",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 960,
-    "bookingsObserved": 757,
+    "bookingsTracked": 961,
+    "bookingsObserved": 758,
     "releasesObserved": 798,
-    "inCustody": 162,
-    "uniquePeople": 893
+    "inCustody": 163,
+    "uniquePeople": 894
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 2,
+      "booked": 3,
       "released": 2
     }
   ],
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 33,
-      "pct": 3.4,
+      "count": 34,
+      "pct": 3.5,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 200,
+      "count": 201,
       "pct": 20.9
     },
     {
@@ -510,8 +510,8 @@
     },
     {
       "name": "Pending Transport",
-      "count": 16,
-      "pct": 0.7
+      "count": 17,
+      "pct": 0.8
     },
     {
       "name": "Superior Court Summon Release",
@@ -638,12 +638,12 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.5,
+    "currentMedianDaysHeld": 47.4,
     "currentLongestDaysHeld": 1035.6
   },
   "bond": {
     "withBond": 108,
-    "noBond": 54,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17680750

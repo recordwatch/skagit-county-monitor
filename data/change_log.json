@@ -1,5 +1,29 @@
 [
   {
+    "id": "744902-20261217062000",
+    "nameNumber": "744902",
+    "name": "DREDGE, ANGELA R",
+    "bookedAt": "2026-12-17T06:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-17T03:08:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T07:58:02",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744900-20261217013000",
     "nameNumber": "744900",
     "name": "GOW, JACQUELINE MARIE",
@@ -1341,7 +1365,7 @@
         "courtReference": "KITSAP 23385101",
         "bailAmount": 2500,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
