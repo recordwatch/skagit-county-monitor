@@ -6,17 +6,30 @@
     "bookedAt": "2026-12-16T19:35:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-16T19:20:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CHILD MOLEST 1ST",
+        "offenseDate": "2026-12-16T19:20:00",
+        "incident": "26-B08895",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T21:11:16",
     "releasedAt": null,
@@ -30,17 +43,138 @@
     "bookedAt": "2026-12-16T16:40:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-16T15:10:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 20000,
+    "charges": [
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-08-17T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": 20000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-08-17T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-08-17T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-08-17T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-08-17T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-06-29T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "FORGERY",
+        "offenseDate": "2022-06-29T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "FORGERY",
+        "offenseDate": "2022-06-29T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MAIL THEFT",
+        "offenseDate": "2022-06-29T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "RECKLESS ENDANGERMENT",
+        "offenseDate": "2022-06-29T00:00:00",
+        "incident": "22-W04126",
+        "court": "SC",
+        "courtReference": "23-1-00104-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T18:11:15",
     "releasedAt": null,
@@ -53,14 +187,14 @@
     "name": "THOMAS, JEFFREY TYRONE",
     "bookedAt": "2026-12-16T16:35:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "location": "N107",
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-16T16:18:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": 10000,
@@ -75,7 +209,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "status": "in_custody",
