@@ -1,9 +1,9 @@
 [
   {
-    "id": "300138-20261217082000",
-    "nameNumber": "300138",
-    "name": "MUSTAIN, NICHOLAS ALEXANDER",
-    "bookedAt": "2026-12-17T08:20:00",
+    "id": "676050-20261217085000",
+    "nameNumber": "676050",
+    "name": "DELEON-QUINTERO, BRANDON",
+    "bookedAt": "2026-12-17T08:50:00",
     "scheduledRelease": null,
     "location": null,
     "arrestingAgency": null,
@@ -18,6 +18,55 @@
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
+    "firstSeen": "2026-12-17T11:11:38",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "300138-20261217082000",
+    "nameNumber": "300138",
+    "name": "MUSTAIN, NICHOLAS ALEXANDER",
+    "bookedAt": "2026-12-17T08:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "TRAFFIC CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-17T07:27:00",
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 3500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-17T07:27:00",
+        "incident": "26-A07572",
+        "court": "BMC",
+        "courtReference": "6A0393431",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": "2025-06-18T00:00:00",
+        "incident": "25-M09654",
+        "court": "MVMC",
+        "courtReference": "6A0528566",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
     "firstSeen": "2026-12-17T09:11:18",
     "releasedAt": null,
     "releaseSource": null,
@@ -29,7 +78,7 @@
     "name": "DREDGE, ANGELA R",
     "bookedAt": "2026-12-17T06:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J208",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -405,7 +454,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -413,9 +462,9 @@
         "incident": "23-12182",
         "court": "DC",
         "courtReference": "3A0609520",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -479,7 +528,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "PHYSICAL CONT VEH UNDR INFLUEN",
@@ -487,9 +536,9 @@
         "incident": "26-M14874",
         "court": "MVMC",
         "courtReference": "6A0423568",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -553,7 +602,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -561,9 +610,9 @@
         "incident": "26-08936",
         "court": "BMC",
         "courtReference": "6A0447291",
-        "bailAmount": 1500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -574,8 +623,8 @@
         "court": "BMC",
         "courtReference": "6A0447291",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -602,17 +651,17 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2025-04-13T00:00:00",
         "incident": "25-04160",
         "court": "DC",
         "courtReference": "5A0211211",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -3881,7 +3930,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -3889,9 +3938,9 @@
         "incident": "26-M15548",
         "court": "MVMC",
         "courtReference": "6A0330524",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -3902,8 +3951,8 @@
         "court": "MVMC",
         "courtReference": "6A0330524",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -3913,9 +3962,9 @@
         "incident": "26-M16000",
         "court": "MVMC",
         "courtReference": "6A0426448",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -3926,8 +3975,8 @@
         "court": "MVMC",
         "courtReference": "6A0426448",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -3938,8 +3987,8 @@
         "court": "MVMC",
         "courtReference": "6A0426448",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
