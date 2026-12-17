@@ -90,7 +90,7 @@
     "name": "FERNANDO, CRAIG ALLEN",
     "bookedAt": "2026-12-16T15:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -989,7 +989,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 3000,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -1009,9 +1009,9 @@
         "incident": "26-M07648",
         "court": "MVMC",
         "courtReference": "6A0239714",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
