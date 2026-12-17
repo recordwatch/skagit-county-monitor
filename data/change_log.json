@@ -6,6 +6,67 @@
     "bookedAt": "2026-12-17T13:30:00",
     "scheduledRelease": null,
     "location": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-17T13:30:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "POSSESSION OF STOLEN FIREARM",
+        "offenseDate": "2022-11-16T00:00:00",
+        "incident": "22-B10154",
+        "court": "SC",
+        "courtReference": "23-1-00206-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "CONT SUBS AMPHET/METHAMPHET",
+        "offenseDate": "2022-11-16T00:00:00",
+        "incident": "22-B10154",
+        "court": "SC",
+        "courtReference": "23-1-00206-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2022-11-16T00:00:00",
+        "incident": "22-B10154",
+        "court": "SC",
+        "courtReference": "23-1-00206-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T15:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "618860-20261217131000",
+    "nameNumber": "618860",
+    "name": "NULF, JUSTIN THOMAS",
+    "bookedAt": "2026-12-17T13:10:00",
+    "scheduledRelease": null,
+    "location": null,
     "arrestingAgency": null,
     "arrestType": null,
     "arrests": [
@@ -18,7 +79,7 @@
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
-    "firstSeen": "2026-12-17T15:11:16",
+    "firstSeen": "2026-12-17T15:47:34",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -7588,7 +7649,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": "2026-12-30T18:00:00",
-    "location": "M108",
+    "location": "P201",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
