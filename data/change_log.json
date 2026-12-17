@@ -1,5 +1,29 @@
 [
   {
+    "id": "65539-20261216193500",
+    "nameNumber": "65539",
+    "name": "REYNA, MANUEL RICHARDO",
+    "bookedAt": "2026-12-16T19:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T21:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "64292-20261216164000",
     "nameNumber": "64292",
     "name": "ANDERSON, MEGAN SASHA",
@@ -30,17 +54,30 @@
     "bookedAt": "2026-12-16T16:35:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-16T16:18:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2023-09-04T00:00:00",
+        "incident": "23-12182",
+        "court": "DC",
+        "courtReference": "3A0609520",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T18:11:15",
     "releasedAt": null,
@@ -2788,7 +2825,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 10500,
+    "bondTotal": 10750,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -2820,9 +2857,9 @@
         "incident": "26-SP0957",
         "court": "TC",
         "courtReference": "6A0011701",
-        "bailAmount": 500,
-        "bailType": "Cash Only",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -2856,7 +2893,7 @@
         "incident": "26-SP1929",
         "court": "TC",
         "courtReference": "6A0011704",
-        "bailAmount": 3000,
+        "bailAmount": 3750,
         "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
