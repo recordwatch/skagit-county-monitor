@@ -1,5 +1,42 @@
 [
   {
+    "id": "204067-20261216141500",
+    "nameNumber": "204067",
+    "name": "JEDLICKA, JOSEPH FARRELL",
+    "bookedAt": "2026-12-16T14:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T14:15:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2025-04-13T00:00:00",
+        "incident": "25-04160",
+        "court": "DC",
+        "courtReference": "5A0211211",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T16:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "63683-20261216133000",
     "nameNumber": "63683",
     "name": "STALLINGS, KRISTEN RYAN",
@@ -42,7 +79,7 @@
     "name": "BROOKS, JEFFREY SCOTT",
     "bookedAt": "2026-12-16T12:47:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -325,6 +362,30 @@
         "court": "SWMC",
         "courtReference": "5A0493091",
         "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2025-08-24T00:00:00",
+        "incident": "25-M13699",
+        "court": "MVMC",
+        "courtReference": "5A0717763",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DANGEROUS WEAPONS",
+        "offenseDate": "2025-08-24T00:00:00",
+        "incident": "25-M13699",
+        "court": "MVMC",
+        "courtReference": "5A0717763",
+        "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
@@ -661,10 +722,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T23:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T16:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -35207,7 +35268,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -35215,9 +35276,9 @@
         "incident": "26-SP1630",
         "court": "TC",
         "courtReference": "6A0425287",
-        "bailAmount": 500,
-        "bailType": "Cash Only",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -35229,7 +35290,7 @@
         "courtReference": "6A0272632",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -35241,7 +35302,7 @@
         "courtReference": "6A0272632",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -44742,10 +44803,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T16:11:15",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
