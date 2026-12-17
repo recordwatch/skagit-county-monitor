@@ -1,8 +1,56 @@
 [
   {
+    "id": "64292-20261216164000",
+    "nameNumber": "64292",
+    "name": "ANDERSON, MEGAN SASHA",
+    "bookedAt": "2026-12-16T16:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T18:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "692526-20261216163500",
+    "nameNumber": "692526",
+    "name": "THOMAS, JEFFREY TYRONE",
+    "bookedAt": "2026-12-16T16:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T18:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744892-20261216154500",
     "nameNumber": "744892",
-    "name": "REAGANS, TAEVON K",
+    "name": "REAGANS, TAEVON KAHLIL",
     "bookedAt": "2026-12-16T15:45:00",
     "scheduledRelease": null,
     "location": null,
@@ -25,7 +73,7 @@
         "courtReference": "ISLAND C26-00064",
         "bailAmount": 25000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "OAK HARBOR POLICE DEPT"
       }
@@ -37,12 +85,86 @@
     "baseline": false
   },
   {
+    "id": "171058-20261216154500",
+    "nameNumber": "171058",
+    "name": "FERNANDO, CRAIG ALLEN",
+    "bookedAt": "2026-12-16T15:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T15:45:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "PHYSICAL CONT VEH UNDR INFLUEN",
+        "offenseDate": "2026-10-05T00:00:00",
+        "incident": "26-M14874",
+        "court": "MVMC",
+        "courtReference": "6A0423568",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T18:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "104567-20261216154500",
+    "nameNumber": "104567",
+    "name": "HOSEA, DANIEL VELAMPE",
+    "bookedAt": "2026-12-16T15:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T15:45:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 3RD MEDICAL PERSONNEL",
+        "offenseDate": "2023-03-14T00:00:00",
+        "incident": "23-M04253",
+        "court": "SC",
+        "courtReference": "23-1-00181-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T18:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "213246-20261216152000",
     "nameNumber": "213246",
     "name": "JONES, BRIAN PATRICK",
     "bookedAt": "2026-12-16T15:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "M104",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -1211,10 +1333,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T15:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T18:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -49379,7 +49501,7 @@
     "name": "DEROUIN, CALEB MARTIN",
     "bookedAt": "2026-08-09T08:00:00",
     "scheduledRelease": null,
-    "location": "J207",
+    "location": "J105",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
