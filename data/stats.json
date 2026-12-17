@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:11:16",
+  "generatedAt": "2026-12-16T23:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 957,
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -542,48 +542,48 @@
     },
     {
       "name": "J",
-      "count": 8,
-      "pct": 5.3
+      "count": 9,
+      "pct": 6
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 13,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "N",
       "count": 15,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "R",
       "count": 13,
-      "pct": 8.7
+      "pct": 8.6
     }
   ],
   "bailTypes": [
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 47.4,
-    "currentLongestDaysHeld": 1035.2
+    "currentLongestDaysHeld": 1035.3
   },
   "bond": {
     "withBond": 108,
