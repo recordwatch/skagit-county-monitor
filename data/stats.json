@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-16T23:11:21",
+  "generatedAt": "2026-12-17T00:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 957,
-    "bookingsObserved": 754,
+    "bookingsTracked": 958,
+    "bookingsObserved": 755,
     "releasesObserved": 796,
-    "inCustody": 161,
-    "uniquePeople": 890
+    "inCustody": 162,
+    "uniquePeople": 891
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-17",
-      "booked": 10,
-      "released": 10
-    },
     {
       "date": "2026-11-18",
       "booked": 13,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 14,
+      "booked": 15,
       "released": 14
+    },
+    {
+      "date": "2026-12-17",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -194,7 +194,7 @@
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
       "count": 76,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "RECKLESS DRIVING",
@@ -228,7 +228,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 44,
+      "count": 45,
       "pct": 1.5
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 208,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 204,
-      "pct": 21.3,
+      "count": 205,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 121,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 33,
-      "pct": 3.5,
+      "pct": 3.4,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -320,7 +320,7 @@
     {
       "name": "ISLAND COUNTY SHERIFF",
       "count": 11,
-      "pct": 1.2,
+      "pct": 1.1,
       "label": "ISLAND COUNTY SHERIFF"
     }
   ],
@@ -333,14 +333,14 @@
     },
     {
       "name": "DC",
-      "count": 533,
+      "count": 534,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 350,
-      "pct": 11.7,
+      "count": 351,
+      "pct": 11.8,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 198,
-      "pct": 20.7
+      "count": 199,
+      "pct": 20.8
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,12 +399,12 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 121,
-      "pct": 12.7
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 77,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 9,
-      "pct": 6
+      "count": 10,
+      "pct": 6.6
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "M",
@@ -573,12 +573,12 @@
     {
       "name": "P",
       "count": 25,
-      "pct": 16.6
+      "pct": 16.4
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 716,
+      "count": 717,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.4,
+    "currentMedianDaysHeld": 47.2,
     "currentLongestDaysHeld": 1035.3
   },
   "bond": {
     "withBond": 108,
-    "noBond": 53,
+    "noBond": 54,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17700750
+    "totalBond": 17703250
   },
   "chargesPerBooking": 3.1
 }
