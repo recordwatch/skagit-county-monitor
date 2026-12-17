@@ -1,5 +1,29 @@
 [
   {
+    "id": "425017-20261217133000",
+    "nameNumber": "425017",
+    "name": "THOMAS, HANNAH ROSE ISABELLE",
+    "bookedAt": "2026-12-17T13:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T15:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "224380-20261217112500",
     "nameNumber": "224380",
     "name": "GUILLEN-SIANEZ, JORGE JR",
@@ -30,17 +54,42 @@
     "bookedAt": "2026-12-17T08:50:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "TRAFFIC CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-17T08:36:00",
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-17T08:29:00",
+        "incident": "26-B08957",
+        "court": "BMC",
+        "courtReference": "6A0417531",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-02-06T00:00:00",
+        "incident": "26-SP0206",
+        "court": "DC",
+        "courtReference": "6A0005771",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T11:11:38",
     "releasedAt": null,
