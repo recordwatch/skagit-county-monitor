@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:11:19",
+  "generatedAt": "2026-12-17T01:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 958,
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 99,
-      "pct": 3.3
+      "count": 100,
+      "pct": 3.4
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -228,7 +228,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 45,
+      "count": 44,
       "pct": 1.5
     },
     {
@@ -465,8 +465,8 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 224,
-      "pct": 10.4
+      "count": 225,
+      "pct": 10.5
     },
     {
       "name": "Declined To Prosecute",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 149,
+      "count": 148,
       "pct": 6.9
     },
     {
@@ -500,12 +500,12 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 44,
-      "pct": 2
+      "count": 46,
+      "pct": 2.1
     },
     {
       "name": "Pending Transport",
-      "count": 26,
+      "count": 25,
       "pct": 1.2
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "K",
@@ -553,7 +553,7 @@
     {
       "name": "M",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 13,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 9.9
+      "count": 16,
+      "pct": 10.5
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "R",
       "count": 13,
-      "pct": 8.6
+      "pct": 8.5
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 717,
+      "count": 716,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.2,
+    "currentMedianDaysHeld": 47.3,
     "currentLongestDaysHeld": 1035.3
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 54,
+    "withBond": 107,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17703250
+    "totalBond": 17678250
   },
   "chargesPerBooking": 3.1
 }
