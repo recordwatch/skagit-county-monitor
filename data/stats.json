@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T01:23:18",
+  "generatedAt": "2026-12-17T02:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 958,
-    "bookingsObserved": 755,
+    "bookingsTracked": 959,
+    "bookingsObserved": 756,
     "releasesObserved": 796,
-    "inCustody": 162,
-    "uniquePeople": 891
+    "inCustody": 163,
+    "uniquePeople": 892
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 233,
+      "count": 234,
       "pct": 7.8
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 147,
+      "count": 148,
       "pct": 15.4,
       "label": "WA STATE PATROL"
     },
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 534,
+      "count": 535,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 77,
-      "pct": 8
+      "count": 78,
+      "pct": 8.1
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -480,8 +480,8 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 138,
-      "pct": 6.4
+      "count": 147,
+      "pct": 6.8
     },
     {
       "name": "Dismissed",
@@ -504,14 +504,14 @@
       "pct": 2.1
     },
     {
-      "name": "Pending Transport",
-      "count": 25,
-      "pct": 1.2
-    },
-    {
       "name": "Sanction Release",
       "count": 19,
       "pct": 0.9
+    },
+    {
+      "name": "Pending Transport",
+      "count": 16,
+      "pct": 0.7
     },
     {
       "name": "Superior Court Summon Release",
@@ -638,12 +638,12 @@
         "count": 52
       }
     ],
-    "currentMedianDaysHeld": 47.3,
+    "currentMedianDaysHeld": 47.1,
     "currentLongestDaysHeld": 1035.4
   },
   "bond": {
     "withBond": 107,
-    "noBond": 55,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17678250
