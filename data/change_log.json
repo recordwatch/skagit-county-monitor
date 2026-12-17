@@ -15,8 +15,21 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB",
+        "offenseDate": "2026-12-17T03:08:00",
+        "incident": "26-SP1951",
+        "court": "DC",
+        "courtReference": "6A0430122",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T07:58:02",
     "releasedAt": null,
