@@ -1,11 +1,97 @@
 [
   {
+    "id": "744892-20261216154500",
+    "nameNumber": "744892",
+    "name": "REAGANS, TAEVON K",
+    "bookedAt": "2026-12-16T15:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "OAK HARBOR POLICE DEPT",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T15:45:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OAK HARBOR POLICE DEPT"
+      }
+    ],
+    "bondTotal": 25000,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-16T15:45:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "ISLAND C26-00064",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OAK HARBOR POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "213246-20261216152000",
+    "nameNumber": "213246",
+    "name": "JONES, BRIAN PATRICK",
+    "bookedAt": "2026-12-16T15:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T14:44:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-16T14:40:00",
+        "incident": "26-08936",
+        "court": "BMC",
+        "courtReference": "6A0447291",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": "2026-12-16T14:40:00",
+        "incident": "26-08936",
+        "court": "BMC",
+        "courtReference": "6A0447291",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "204067-20261216141500",
     "nameNumber": "204067",
     "name": "JEDLICKA, JOSEPH FARRELL",
     "bookedAt": "2026-12-16T14:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -35307,10 +35393,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-16T20:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-16T17:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -49293,7 +49379,7 @@
     "name": "DEROUIN, CALEB MARTIN",
     "bookedAt": "2026-08-09T08:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J207",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
