@@ -1,5 +1,29 @@
 [
   {
+    "id": "224380-20261217112500",
+    "nameNumber": "224380",
+    "name": "GUILLEN-SIANEZ, JORGE JR",
+    "bookedAt": "2026-12-17T11:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "TRAFFIC CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-17T08:36:00",
+        "arrestType": "TRAFFIC CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T14:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "676050-20261217085000",
     "nameNumber": "676050",
     "name": "DELEON-QUINTERO, BRANDON",
@@ -176,10 +200,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T04:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -213,10 +237,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T02:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -250,10 +274,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T00:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -309,7 +333,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 22500,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "IDENTITY THEFT 2ND",
@@ -432,14 +456,14 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2023-07-28T00:00:00",
         "incident": "23-M13631",
         "court": "MVMC",
         "courtReference": "3A0553527",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -481,10 +505,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T18:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -555,10 +579,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T18:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -641,10 +665,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T17:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -678,10 +702,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T16:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -4005,10 +4029,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T11:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
