@@ -29,7 +29,7 @@
     "name": "MUSTAIN, NICHOLAS ALEXANDER",
     "bookedAt": "2026-12-17T08:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "TRAFFIC CITATION ARREST",
     "arrests": [
@@ -45,7 +45,7 @@
         "description": "DWLS/R 3RD DEGREE",
         "offenseDate": "2026-12-17T07:27:00",
         "incident": "26-A07572",
-        "court": "BMC",
+        "court": "AMC",
         "courtReference": "6A0393431",
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
@@ -1052,7 +1052,7 @@
     "name": "BJORKLUND, SAMUEL NELS",
     "bookedAt": "2026-12-16T11:00:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "M107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -1224,10 +1224,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T03:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-17T13:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -49941,7 +49941,7 @@
     "name": "DEROUIN, CALEB MARTIN",
     "bookedAt": "2026-08-09T08:00:00",
     "scheduledRelease": null,
-    "location": "J105",
+    "location": "M103",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
