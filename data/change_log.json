@@ -6,17 +6,42 @@
     "bookedAt": "2026-12-17T23:05:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-17T20:20:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-17T19:53:00",
+        "incident": "26-B08970",
+        "court": "BMC",
+        "courtReference": "6A0181090",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "NVOL WITHOUT ID (CRIMINAL)",
+        "offenseDate": "2026-12-17T19:53:00",
+        "incident": "26-B08970",
+        "court": "BMC",
+        "courtReference": "6A0181090",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T00:11:20",
     "releasedAt": null,
@@ -78,7 +103,7 @@
     "name": "THURMOND, HELEN ELIZABETH",
     "bookedAt": "2026-12-17T19:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R104",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -115,7 +140,7 @@
     "name": "LARRON, TACKUCH",
     "bookedAt": "2026-12-17T19:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
@@ -152,7 +177,7 @@
     "name": "DICKERSON, MONTRELL LAMONT",
     "bookedAt": "2026-12-17T18:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -209,7 +234,7 @@
         "courtReference": "SEA 26-1-04201-9",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "OTHER AGNCY BIL"
       }
@@ -246,7 +271,7 @@
         "courtReference": "DOC 20-1-00474-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
