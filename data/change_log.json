@@ -5,7 +5,7 @@
     "name": "FLORES, LORALEE ALEXIS",
     "bookedAt": "2026-12-18T09:01:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R102",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -569,10 +569,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T14:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T14:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -8116,7 +8116,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": "2026-12-30T18:00:00",
-    "location": "P201",
+    "location": "P206",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
