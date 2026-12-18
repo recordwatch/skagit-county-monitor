@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:11:22",
+  "generatedAt": "2026-12-18T04:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 973,
@@ -369,7 +369,7 @@
     },
     {
       "name": "TC",
-      "count": 26,
+      "count": 27,
       "pct": 0.9,
       "label": "TC"
     },
@@ -466,7 +466,7 @@
     {
       "name": "Sentence Complete Release",
       "count": 226,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
@@ -490,8 +490,8 @@
     },
     {
       "name": "Amended",
-      "count": 105,
-      "pct": 4.8
+      "count": 106,
+      "pct": 4.9
     },
     {
       "name": "Bail Bond Release",
@@ -590,7 +590,7 @@
     {
       "name": "Cash/Bond Accepted",
       "count": 705,
-      "pct": 94.6
+      "pct": 94.8
     },
     {
       "name": "SCRAM With Bail",
@@ -599,8 +599,8 @@
     },
     {
       "name": "Cash Only",
-      "count": 7,
-      "pct": 0.9
+      "count": 6,
+      "pct": 0.8
     }
   ],
   "releaseSources": {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 46.4,
-    "currentLongestDaysHeld": 1036.4
+    "currentLongestDaysHeld": 1036.5
   },
   "bond": {
-    "withBond": 107,
-    "noBond": 55,
+    "withBond": 105,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16844250
+    "totalBond": 16835500
   },
   "chargesPerBooking": 3.1
 }

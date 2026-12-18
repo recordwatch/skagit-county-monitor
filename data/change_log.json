@@ -3719,7 +3719,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 10750,
+    "bondTotal": 7500,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -3729,7 +3729,7 @@
         "courtReference": "6A0451413",
         "bailAmount": 500,
         "bailType": "Cash Only",
-        "disposition": "Shuttle Release",
+        "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -3741,7 +3741,7 @@
         "courtReference": "6A0451432",
         "bailAmount": 2500,
         "bailType": "Cash Only",
-        "disposition": "Shuttle Release",
+        "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -3787,7 +3787,7 @@
         "incident": "26-SP1929",
         "court": "TC",
         "courtReference": "6A0011704",
-        "bailAmount": 3750,
+        "bailAmount": 500,
         "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -3800,7 +3800,7 @@
         "court": "TC",
         "courtReference": "6A0011704",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
@@ -9834,7 +9834,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -9842,9 +9842,21 @@
         "incident": "26-SP1884",
         "court": "TC",
         "courtReference": "SWI-AW-12/26-2364",
-        "bailAmount": 5000,
-        "bailType": "Cash Only",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Amended",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "TRIBAL CODE VIOLATION",
+        "offenseDate": "2026-12-02T18:30:58",
+        "incident": "26-SP1884",
+        "court": "TC",
+        "courtReference": "SWI-AW-12/26-2364",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -17701,7 +17713,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -17781,9 +17793,9 @@
         "incident": "26-SP0008",
         "court": "TC",
         "courtReference": "SWI-AW04/26-2334",
-        "bailAmount": 500,
-        "bailType": "Cash Only",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
