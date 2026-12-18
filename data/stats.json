@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:45:00",
+  "generatedAt": "2026-12-18T03:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 973,
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 1053,
-      "pct": 48.3
+      "pct": 48.2
     },
     {
       "name": "Sentence Complete Release",
@@ -496,11 +496,11 @@
     {
       "name": "Bail Bond Release",
       "count": 84,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "Shuttle Release",
-      "count": 47,
+      "count": 49,
       "pct": 2.2
     },
     {

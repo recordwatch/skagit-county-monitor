@@ -3729,7 +3729,7 @@
         "courtReference": "6A0451413",
         "bailAmount": 500,
         "bailType": "Cash Only",
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -3741,7 +3741,7 @@
         "courtReference": "6A0451432",
         "bailAmount": 2500,
         "bailType": "Cash Only",
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
