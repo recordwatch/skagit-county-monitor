@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:11:30",
+  "generatedAt": "2026-12-17T17:11:36",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 966,
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 199,
-      "pct": 6.6
+      "count": 200,
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -212,17 +212,17 @@
       "pct": 1.8
     },
     {
+      "name": "RESISTING ARREST",
+      "count": 51,
+      "pct": 1.7
+    },
+    {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 50,
       "pct": 1.7
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 50,
-      "pct": 1.7
-    },
-    {
-      "name": "RESISTING ARREST",
       "count": 50,
       "pct": 1.7
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 208,
-      "pct": 21.6,
+      "count": 209,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 123,
-      "pct": 12.8,
+      "count": 122,
+      "pct": 12.7,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1383,
+      "count": 1386,
       "pct": 46.2,
       "label": "Skagit County Superior Court"
     },
@@ -340,13 +340,13 @@
     {
       "name": "MVMC",
       "count": 352,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
       "count": 310,
-      "pct": 10.4,
+      "pct": 10.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -383,13 +383,13 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 201,
-      "pct": 20.9
+      "count": 203,
+      "pct": 21.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 150,
-      "pct": 15.6
+      "count": 151,
+      "pct": 15.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -447,14 +447,14 @@
       "pct": 0.6
     },
     {
-      "name": "TRAFFIC CITATION ARREST",
-      "count": 3,
-      "pct": 0.3
-    },
-    {
       "name": "BOND SURR/REVOC ARREST",
       "count": 2,
       "pct": 0.2
+    },
+    {
+      "name": "PAROLE/PROB VIOLATION",
+      "count": 1,
+      "pct": 0.1
     }
   ],
   "dispositions": [
