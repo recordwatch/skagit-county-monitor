@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T20:29:21",
+  "generatedAt": "2026-12-17T21:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 969,
-    "bookingsObserved": 766,
+    "bookingsTracked": 971,
+    "bookingsObserved": 768,
     "releasesObserved": 811,
-    "inCustody": 158,
-    "uniquePeople": 900
+    "inCustody": 160,
+    "uniquePeople": 901
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 11,
+      "booked": 13,
       "released": 15
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 236,
+      "count": 237,
       "pct": 7.9
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 54,
+      "count": 55,
       "pct": 1.8
     },
     {
@@ -266,19 +266,19 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 209,
-      "pct": 21.6,
+      "pct": 21.5,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 206,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 149,
-      "pct": 15.4,
+      "count": 150,
+      "pct": 15.5,
       "label": "WA STATE PATROL"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 85,
-      "pct": 8.8,
+      "count": 86,
+      "pct": 8.9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 541,
+      "count": 542,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -346,7 +346,7 @@
     {
       "name": "BMC",
       "count": 311,
-      "pct": 10.4,
+      "pct": 10.3,
       "label": "Burlington Municipal Court"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 96,
+      "count": 97,
       "pct": 3.2,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 203,
+      "count": 204,
       "pct": 21
     },
     {
@@ -404,7 +404,7 @@
     {
       "name": "DUI CITATION ARREST",
       "count": 78,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -433,8 +433,8 @@
     },
     {
       "name": "DUI WARRANT ARREST",
-      "count": 25,
-      "pct": 2.6
+      "count": 26,
+      "pct": 2.7
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 713,
+      "count": 714,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 47.5,
-    "currentLongestDaysHeld": 1036.1
+    "currentMedianDaysHeld": 47,
+    "currentLongestDaysHeld": 1036.2
   },
   "bond": {
-    "withBond": 107,
-    "noBond": 51,
+    "withBond": 108,
+    "noBond": 52,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17691750
+    "totalBond": 17692750
   },
   "chargesPerBooking": 3.1
 }
