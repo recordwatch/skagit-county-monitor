@@ -1,5 +1,29 @@
 [
   {
+    "id": "666826-20261217230500",
+    "nameNumber": "666826",
+    "name": "MARTIN, COLE KENDALL",
+    "bookedAt": "2026-12-17T23:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "243683-20261217204500",
     "nameNumber": "243683",
     "name": "NAVEJAS, NICHOLAS WILLIAM",
