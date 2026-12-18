@@ -6,17 +6,42 @@
     "bookedAt": "2026-12-17T20:45:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-17T20:25:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-17T20:15:00",
+        "incident": "26-B08971",
+        "court": "BMC",
+        "courtReference": "6A0414563",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-11-28T00:00:00",
+        "incident": "26-B08552",
+        "court": "BMC",
+        "courtReference": "6A0357506",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T22:11:20",
     "releasedAt": null,
@@ -140,7 +165,7 @@
     "name": "VALASIGA, SUSANA",
     "bookedAt": "2026-12-17T17:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R102",
     "arrestingAgency": "OTHER AGNCY BIL",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -56560,7 +56585,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 100000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CONT SUBS AMPHET/METHAMPHET",
@@ -56568,9 +56593,9 @@
         "incident": "26-M04130",
         "court": "SC",
         "courtReference": "26-1-00162-29",
-        "bailAmount": 100000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -56581,7 +56606,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -56593,8 +56618,8 @@
         "court": "SC",
         "courtReference": "26-1-00162-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -56605,7 +56630,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -56629,8 +56654,8 @@
         "court": "SC",
         "courtReference": "26-1-00162-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -60631,24 +60656,24 @@
       {
         "description": "CONT SUBS AMPHET/METHAMPHET",
         "offenseDate": "2024-02-15T12:42:00",
-        "incident": null,
+        "incident": "23-TF024",
         "court": "SC",
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
       {
         "description": "CONT SUBST SCHED I/II-NARC/IV-FLN",
         "offenseDate": "2024-02-15T12:42:00",
-        "incident": null,
+        "incident": "23-TF024",
         "court": "SC",
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -60672,7 +60697,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Amended",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -60684,19 +60709,31 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
       {
         "description": "CONT SUBST SCHED I/II-NARC/IV-FLN",
         "offenseDate": "2024-01-01T00:00:00",
-        "incident": null,
+        "incident": "23-TF024",
         "court": "SC",
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "DRUG TASK FORCE"
+      },
+      {
+        "description": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+        "offenseDate": "2024-02-15T12:42:00",
+        "incident": "23-TF024",
+        "court": "SC",
+        "courtReference": "24-1-00117-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
