@@ -1,5 +1,42 @@
 [
   {
+    "id": "392094-20261218130000",
+    "nameNumber": "392094",
+    "name": "GOMEZ, FEDERICO",
+    "bookedAt": "2026-12-18T13:00:00",
+    "scheduledRelease": "2027-04-17T13:00:00",
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-18T13:00:00",
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS/R 1ST DEGREE",
+        "offenseDate": "2025-11-27T00:00:00",
+        "incident": null,
+        "court": "SWMC",
+        "courtReference": "5A0872679",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T15:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "641238-20261218090100",
     "nameNumber": "641238",
     "name": "FLORES, LORALEE ALEXIS",
@@ -5027,10 +5064,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T14:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T15:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -16642,10 +16679,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-19T11:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T15:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {

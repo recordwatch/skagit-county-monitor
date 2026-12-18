@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T14:11:21",
+  "generatedAt": "2026-12-18T15:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 975,
-    "bookingsObserved": 772,
-    "releasesObserved": 823,
-    "inCustody": 152,
-    "uniquePeople": 903
+    "bookingsTracked": 976,
+    "bookingsObserved": 773,
+    "releasesObserved": 825,
+    "inCustody": 151,
+    "uniquePeople": 904
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 2,
-      "released": 12
+      "booked": 3,
+      "released": 14
     }
   ],
   "topCharges": [
@@ -257,8 +257,8 @@
       "pct": 1.2
     },
     {
-      "name": "DWLS/R 2ND DEGREE",
-      "count": 33,
+      "name": "DWLS/R 1ST DEGREE",
+      "count": 34,
       "pct": 1.1
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 209,
-      "pct": 21.5,
+      "pct": 21.4,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 87,
-      "pct": 8.9,
+      "count": 88,
+      "pct": 9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 98,
-      "pct": 3.2,
+      "count": 99,
+      "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -408,8 +408,8 @@
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
-      "count": 73,
-      "pct": 7.5
+      "count": 74,
+      "pct": 7.6
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -532,8 +532,8 @@
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
-      "count": 17,
-      "pct": 11.8
+      "count": 15,
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 10,
-      "pct": 6.9
+      "pct": 7
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.4
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.9
+      "pct": 7
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.3
+      "pct": 8.5
     },
     {
       "name": "N",
       "count": 11,
-      "pct": 7.6
+      "pct": 7.7
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 18.1
+      "pct": 18.3
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.6
+      "pct": 14.8
     },
     {
       "name": "R",
       "count": 12,
-      "pct": 8.3
+      "pct": 8.5
     }
   ],
   "bailTypes": [
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 806,
-    "observed": 17,
+    "observed": 19,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 820,
+    "releasedCount": 822,
     "medianDays": 1.6,
     "meanDays": 21.5,
     "buckets": [
@@ -627,23 +627,23 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 83
+        "count": 84
       },
       {
         "label": "1–3 months",
-        "count": 92
+        "count": 93
       },
       {
         "label": "3+ months",
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 51.3,
+    "currentMedianDaysHeld": 51.9,
     "currentLongestDaysHeld": 1036.9
   },
   "bond": {
     "withBond": 103,
-    "noBond": 49,
+    "noBond": 48,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 16832000
