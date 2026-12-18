@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:11:21",
+  "generatedAt": "2026-12-18T11:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 975,
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1062,
-      "pct": 48.4
+      "count": 1066,
+      "pct": 48.5
     },
     {
       "name": "Sentence Complete Release",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 703,
+      "count": 700,
       "pct": 94.7
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.4
+      "pct": 4.5
     },
     {
       "name": "Cash Only",
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 47.4,
-    "currentLongestDaysHeld": 1036.7
+    "currentLongestDaysHeld": 1036.8
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 57,
+    "withBond": 102,
+    "noBond": 59,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16835500
+    "totalBond": 16831000
   },
   "chargesPerBooking": 3.1
 }

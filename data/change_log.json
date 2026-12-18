@@ -64,7 +64,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -72,9 +72,9 @@
         "incident": "26-W05978",
         "court": "SWMC",
         "courtReference": "6A0452549",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -233,7 +233,7 @@
         "courtReference": "6A0427888",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -640,7 +640,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 3500,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -648,9 +648,9 @@
         "incident": "26-A07572",
         "court": "AMC",
         "courtReference": "6A0393431",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       },
@@ -660,7 +660,7 @@
         "incident": "25-M09654",
         "court": "MVMC",
         "courtReference": "5A0528566",
-        "bailAmount": 2500,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -701,7 +701,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB",
@@ -709,9 +709,9 @@
         "incident": "26-SP1951",
         "court": "DC",
         "courtReference": "6A0430122",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -8826,7 +8826,7 @@
     "name": "GARCIA, ANDREW MICHAEL",
     "bookedAt": "2026-12-03T13:21:00",
     "scheduledRelease": "2027-01-11T04:21:00",
-    "location": "P104",
+    "location": "P108",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
@@ -16466,7 +16466,7 @@
     "nameNumber": "641220",
     "name": "COOPER, GRACE G FRANCIS",
     "bookedAt": "2026-11-19T10:05:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2027-01-07T00:00:00",
     "location": "R211",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
