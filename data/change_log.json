@@ -1,5 +1,54 @@
 [
   {
+    "id": "641238-20261218090100",
+    "nameNumber": "641238",
+    "name": "FLORES, LORALEE ALEXIS",
+    "bookedAt": "2026-12-18T09:01:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-18T09:01:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2025-12-13T00:00:00",
+        "incident": "26-B00951",
+        "court": "SC",
+        "courtReference": "26-1-00133-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "CRIMINAL IMPERSONATION 1ST-ASSUMES FALSE IDENTITY",
+        "offenseDate": "2026-01-04T00:00:00",
+        "incident": "26-B00951",
+        "court": "SC",
+        "courtReference": "26-1-00133-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T10:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "561640-20261218040000",
     "nameNumber": "561640",
     "name": "LEE, ANDREW JAMES",
@@ -62,7 +111,7 @@
         "courtReference": "6A0181090",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -74,7 +123,31 @@
         "courtReference": "6A0181090",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2025-06-30T00:00:00",
+        "incident": "25-07709",
+        "court": "DC",
+        "courtReference": "C00069582",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2025-06-30T00:00:00",
+        "incident": "25-07709",
+        "court": "DC",
+        "courtReference": "C00069582",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -187,7 +260,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -195,9 +268,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00959733",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -276,10 +349,10 @@
         "agency": "OTHER AGNCY BIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T19:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -396,7 +469,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -404,9 +477,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "PA0009398",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "WA STATE PATROL"
       },
@@ -416,9 +489,9 @@
         "incident": "24-B09576",
         "court": "BMC",
         "courtReference": "4A0892651",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -518,7 +591,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 3000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -526,9 +599,9 @@
         "incident": "26-B08957",
         "court": "BMC",
         "courtReference": "6A0417531",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -538,9 +611,9 @@
         "incident": "26-SP0206",
         "court": "DC",
         "courtReference": "6A0005771",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -595,7 +668,7 @@
       },
       {
         "description": "HOLD FOR OTHER AGNCY",
-        "offenseDate": null,
+        "offenseDate": "2026-12-17T07:27:00",
         "incident": null,
         "court": "OTHR",
         "courtReference": "DOC 25-1-00411-29",
@@ -1947,7 +2020,7 @@
     "name": "TIZOL, SANTIAGO",
     "bookedAt": "2026-12-15T19:00:00",
     "scheduledRelease": null,
-    "location": "N108",
+    "location": "P104",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -9898,10 +9971,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:54:13",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -10840,7 +10913,7 @@
     "name": "ISAAC, PRESTON JORDAYNE",
     "bookedAt": "2026-12-01T12:15:00",
     "scheduledRelease": null,
-    "location": "K208",
+    "location": null,
     "arrestingAgency": "SAN JUAN COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [
@@ -17837,10 +17910,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-17T04:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
