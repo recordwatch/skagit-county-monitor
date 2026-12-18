@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T04:11:21",
+  "generatedAt": "2026-12-18T05:11:39",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 973,
-    "bookingsObserved": 770,
+    "bookingsTracked": 974,
+    "bookingsObserved": 771,
     "releasesObserved": 811,
-    "inCustody": 162,
-    "uniquePeople": 902
+    "inCustody": 163,
+    "uniquePeople": 903
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 200,
-      "pct": 6.6
+      "count": 201,
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -284,13 +284,13 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 124,
-      "pct": 12.8,
+      "pct": 12.7,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 86,
-      "pct": 8.8,
+      "count": 87,
+      "pct": 8.9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 97,
-      "pct": 3.2,
+      "count": 98,
+      "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 205,
-      "pct": 21.1
+      "count": 206,
+      "pct": 21.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 122,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "DUI CITATION ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 705,
+      "count": 706,
       "pct": 94.8
     },
     {
@@ -638,15 +638,15 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 46.4,
+    "currentMedianDaysHeld": 45.8,
     "currentLongestDaysHeld": 1036.5
   },
   "bond": {
-    "withBond": 105,
+    "withBond": 106,
     "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16835500
+    "totalBond": 16836500
   },
   "chargesPerBooking": 3.1
 }

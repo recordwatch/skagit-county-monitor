@@ -1,5 +1,42 @@
 [
   {
+    "id": "561640-20261218040000",
+    "nameNumber": "561640",
+    "name": "LEE, ANDREW JAMES",
+    "bookedAt": "2026-12-18T04:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-18T02:19:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-18T03:01:00",
+        "incident": "26-W05978",
+        "court": "SWMC",
+        "courtReference": "6A0452549",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T05:11:39",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "666826-20261217230500",
     "nameNumber": "666826",
     "name": "MARTIN, COLE KENDALL",
