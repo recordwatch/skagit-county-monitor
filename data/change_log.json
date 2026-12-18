@@ -79,10 +79,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T05:11:39",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -152,10 +152,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T00:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -238,10 +238,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T21:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -275,10 +275,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T21:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -386,10 +386,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T18:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -496,10 +496,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T15:47:34",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -528,7 +528,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -540,7 +540,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -552,7 +552,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -564,7 +564,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -618,10 +618,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T11:11:38",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -716,10 +716,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T07:58:02",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T12:57:49",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -16475,6 +16475,11 @@
         "arrestDate": "2026-11-19T09:30:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "arrestDate": "2026-12-10T00:00:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
     "bondTotal": 75000,
@@ -16574,6 +16579,30 @@
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-10T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "doc 21-1-01019-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-10T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "doc 21-1-01019-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
     "status": "in_custody",
@@ -28613,7 +28642,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -28621,9 +28650,9 @@
         "incident": "26-13229",
         "court": "DC",
         "courtReference": "6A0363400",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": "Own Recognizance Release",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
