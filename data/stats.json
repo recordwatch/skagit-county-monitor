@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:47:34",
+  "generatedAt": "2026-12-17T16:11:30",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 966,
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 10,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "K",
@@ -553,7 +553,7 @@
     {
       "name": "M",
       "count": 10,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "N",
-      "count": 11,
-      "pct": 7.6
+      "count": 12,
+      "pct": 8.2
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "R",
       "count": 12,
-      "pct": 8.3
+      "pct": 8.2
     }
   ],
   "bailTypes": [
