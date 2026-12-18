@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T21:11:20",
+  "generatedAt": "2026-12-17T22:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 971,
-    "bookingsObserved": 768,
+    "bookingsTracked": 972,
+    "bookingsObserved": 769,
     "releasesObserved": 811,
-    "inCustody": 160,
+    "inCustody": 161,
     "uniquePeople": 901
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 13,
+      "booked": 14,
       "released": 15
     }
   ],
@@ -237,12 +237,12 @@
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 43,
-      "pct": 1.4
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 44,
+      "pct": 1.5
     },
     {
-      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 43,
       "pct": 1.4
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1388,
+      "count": 1389,
       "pct": 46.2,
       "label": "Skagit County Superior Court"
     },
@@ -504,14 +504,14 @@
       "pct": 2.1
     },
     {
-      "name": "Sanction Release",
+      "name": "Pending Transport",
       "count": 19,
       "pct": 0.9
     },
     {
-      "name": "Pending Transport",
-      "count": 17,
-      "pct": 0.8
+      "name": "Sanction Release",
+      "count": 19,
+      "pct": 0.9
     },
     {
       "name": "Superior Court Summon Release",
@@ -528,12 +528,12 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.4
+      "pct": 1.3
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 17,
-      "pct": 11.6
+      "pct": 11.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,17 +543,17 @@
     {
       "name": "J",
       "count": 11,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.9
+      "pct": 10.7
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "N",
-      "count": 12,
-      "pct": 8.2
+      "count": 14,
+      "pct": 9.4
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17
+      "pct": 16.8
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 15
+      "pct": 14.8
     },
     {
       "name": "R",
       "count": 12,
-      "pct": 8.2
+      "pct": 8.1
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 714,
+      "count": 708,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 47,
+    "currentMedianDaysHeld": 46.9,
     "currentLongestDaysHeld": 1036.2
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 52,
+    "withBond": 107,
+    "noBond": 54,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17692750
+    "totalBond": 16942750
   },
   "chargesPerBooking": 3.1
 }
