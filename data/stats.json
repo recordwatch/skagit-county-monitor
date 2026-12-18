@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T18:11:14",
+  "generatedAt": "2026-12-17T19:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 967,
-    "bookingsObserved": 764,
+    "bookingsTracked": 968,
+    "bookingsObserved": 765,
     "releasesObserved": 811,
-    "inCustody": 156,
-    "uniquePeople": 898
+    "inCustody": 157,
+    "uniquePeople": 899
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 9,
+      "booked": 10,
       "released": 15
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 235,
-      "pct": 7.8
+      "count": 236,
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -266,25 +266,25 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 209,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 206,
-      "pct": 21.4,
+      "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 148,
+      "count": 149,
       "pct": 15.4,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 122,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -314,7 +314,7 @@
     {
       "name": "SKAGIT COUNTY JAIL",
       "count": 14,
-      "pct": 1.5,
+      "pct": 1.4,
       "label": "SKAGIT COUNTY JAIL"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 540,
+      "count": 541,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 310,
-      "pct": 10.3,
+      "count": 311,
+      "pct": 10.4,
       "label": "Burlington Municipal Court"
     },
     {
@@ -384,22 +384,22 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 203,
-      "pct": 21.1
+      "pct": 21
+    },
+    {
+      "name": "MISDEMEANOR WARRANT ARREST",
+      "count": 151,
+      "pct": 15.6
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 151,
-      "pct": 15.7
-    },
-    {
-      "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 150,
       "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
       "count": 122,
-      "pct": 12.7
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -423,8 +423,8 @@
     },
     {
       "name": "OTHER COUNTY HOLDS",
-      "count": 29,
-      "pct": 3
+      "count": 30,
+      "pct": 3.1
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 16,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "M",
@@ -558,7 +558,7 @@
     {
       "name": "MALE INMATE WORKER (E103)",
       "count": 3,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "MALE WORK RELEASE (E102)",
@@ -567,18 +567,18 @@
     },
     {
       "name": "N",
-      "count": 11,
-      "pct": 7.5
+      "count": 12,
+      "pct": 8.2
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 710,
+      "count": 713,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 48,
+    "currentMedianDaysHeld": 47.8,
     "currentLongestDaysHeld": 1036.1
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 51,
+    "withBond": 107,
+    "noBond": 50,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17654750
+    "totalBond": 17691750
   },
   "chargesPerBooking": 3.1
 }

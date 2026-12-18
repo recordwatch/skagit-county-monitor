@@ -1,5 +1,29 @@
 [
   {
+    "id": "744941-20261217175000",
+    "nameNumber": "744941",
+    "name": "VALASIGA, SUSANA",
+    "bookedAt": "2026-12-17T17:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "OTHER AGNCY BIL",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-17T17:50:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T19:11:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "300890-20261217162500",
     "nameNumber": "300890",
     "name": "INKSTER, DEAN PATRICK",
@@ -10,9 +34,9 @@
     "arrestType": null,
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-17T16:00:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
     "bondTotal": null,
@@ -91,17 +115,42 @@
     "bookedAt": "2026-12-17T13:10:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-17T12:20:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-03-29T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0009398",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "HIT/RUN UNATTENDED PROPERTY",
+        "offenseDate": "2024-12-30T00:00:00",
+        "incident": "24-B09576",
+        "court": "BMC",
+        "courtReference": "4A0892651",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T15:47:34",
     "releasedAt": null,
@@ -114,7 +163,7 @@
     "name": "GUILLEN-SIANEZ, JORGE JR",
     "bookedAt": "2026-12-17T11:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -479,16 +528,16 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "CHILD MOLEST 1ST",
         "offenseDate": "2026-12-16T19:20:00",
         "incident": "26-B08895",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00684-29",
+        "bailAmount": 50000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
@@ -516,7 +565,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 20000,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "IDENTITY THEFT 2ND",
@@ -524,7 +573,7 @@
         "incident": "22-W04126",
         "court": "SC",
         "courtReference": "23-1-00104-29",
-        "bailAmount": 20000,
+        "bailAmount": 15000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -3544,7 +3593,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 80000,
+    "bondTotal": 70000,
     "charges": [
       {
         "description": "POSS STOLEN PROP 2ND >750",
@@ -3552,7 +3601,7 @@
         "incident": "26-14826",
         "court": "SC",
         "courtReference": "26-1-00682-29",
-        "bailAmount": 30000,
+        "bailAmount": 20000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
