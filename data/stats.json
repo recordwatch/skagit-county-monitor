@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:16:30",
+  "generatedAt": "2026-12-18T17:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 976,
@@ -227,6 +227,11 @@
       "pct": 1.7
     },
     {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 47,
+      "pct": 1.6
+    },
+    {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
       "count": 45,
       "pct": 1.5
@@ -240,11 +245,6 @@
       "name": "ATTEMPT TO ELUDE",
       "count": 44,
       "pct": 1.5
-    },
-    {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 43,
-      "pct": 1.4
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1069,
-      "pct": 48.5
+      "count": 1072,
+      "pct": 48.6
     },
     {
       "name": "Sentence Complete Release",
       "count": 226,
-      "pct": 10.3
+      "pct": 10.2
     },
     {
       "name": "Declined To Prosecute",
@@ -495,8 +495,8 @@
     },
     {
       "name": "Bail Bond Release",
-      "count": 84,
-      "pct": 3.8
+      "count": 86,
+      "pct": 3.9
     },
     {
       "name": "Shuttle Release",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 15,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 15,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "M",
@@ -563,33 +563,33 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "N",
-      "count": 11,
-      "pct": 7.7
+      "count": 12,
+      "pct": 8.4
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 18.3
+      "pct": 18.2
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.8
+      "pct": 14.7
     },
     {
       "name": "R",
       "count": 12,
-      "pct": 8.5
+      "pct": 8.4
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 701,
+      "count": 696,
       "pct": 94.7
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1037
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 48,
+    "withBond": 101,
+    "noBond": 50,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16832000
+    "totalBond": 16817000
   },
   "chargesPerBooking": 3.1
 }

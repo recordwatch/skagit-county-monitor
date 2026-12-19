@@ -5,7 +5,7 @@
     "name": "GOMEZ, FEDERICO",
     "bookedAt": "2026-12-18T13:00:00",
     "scheduledRelease": "2027-04-17T13:00:00",
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -52,7 +52,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -60,9 +60,9 @@
         "incident": "26-B00951",
         "court": "SC",
         "courtReference": "26-1-00133-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -73,8 +73,8 @@
         "court": "SC",
         "courtReference": "26-1-00133-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -445,7 +445,7 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION OF STOLEN FIREARM",
@@ -453,9 +453,9 @@
         "incident": "22-B10154",
         "court": "SC",
         "courtReference": "23-1-00206-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -466,8 +466,8 @@
         "court": "SC",
         "courtReference": "23-1-00206-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       },
@@ -478,8 +478,8 @@
         "court": "SC",
         "courtReference": "23-1-00206-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY JAIL"
       }
@@ -937,7 +937,7 @@
     "name": "ANDERSON, MEGAN SASHA",
     "bookedAt": "2026-12-16T16:40:00",
     "scheduledRelease": null,
-    "location": "J104",
+    "location": "J105",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -27532,7 +27532,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH",
+        "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-03-12T00:00:00",
         "incident": "26-M03484",
         "court": "SC",
@@ -27544,7 +27544,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH",
+        "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-03-12T00:00:00",
         "incident": "26-M03484",
         "court": "SC",
@@ -27568,7 +27568,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH",
+        "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-03-12T00:00:00",
         "incident": "26-M03484",
         "court": "SC",
@@ -27580,7 +27580,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH",
+        "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-03-12T00:00:00",
         "incident": "26-M03484",
         "court": "SC",
