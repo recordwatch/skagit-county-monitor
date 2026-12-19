@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T20:11:22",
+  "generatedAt": "2026-12-18T21:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 976,
-    "bookingsObserved": 773,
+    "bookingsTracked": 977,
+    "bookingsObserved": 774,
     "releasesObserved": 828,
-    "inCustody": 148,
-    "uniquePeople": 904
+    "inCustody": 149,
+    "uniquePeople": 905
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 3,
+      "booked": 4,
       "released": 17
     }
   ],
@@ -198,8 +198,8 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 68,
-      "pct": 2.2
+      "count": 69,
+      "pct": 2.3
     },
     {
       "name": "RECKLESS DRIVING",
@@ -218,7 +218,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 50,
+      "count": 51,
       "pct": 1.7
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 125,
-      "pct": 12.8,
+      "count": 126,
+      "pct": 12.9,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1396,
+      "count": 1397,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -339,14 +339,14 @@
     },
     {
       "name": "MVMC",
-      "count": 352,
-      "pct": 11.6,
+      "count": 353,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 315,
-      "pct": 10.4,
+      "count": 317,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -387,14 +387,14 @@
       "pct": 21.1
     },
     {
-      "name": "INVESTIGATIVE HOLD",
+      "name": "MISDEMEANOR WARRANT ARREST",
       "count": 152,
       "pct": 15.6
     },
     {
-      "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 151,
-      "pct": 15.5
+      "name": "INVESTIGATIVE HOLD",
+      "count": 152,
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -439,7 +439,7 @@
     {
       "name": "SUPERIOR COURT SUMMONS",
       "count": 20,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "REVOCATION OF PR",
@@ -461,12 +461,12 @@
     {
       "name": "Own Recognizance Release",
       "count": 1072,
-      "pct": 48.3
+      "pct": 48
     },
     {
       "name": "Sentence Complete Release",
       "count": 231,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
@@ -475,28 +475,28 @@
     },
     {
       "name": "Serving Commit",
-      "count": 149,
+      "count": 150,
       "pct": 6.7
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 148,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "Dismissed",
-      "count": 132,
-      "pct": 5.9
+      "count": 136,
+      "pct": 6.1
     },
     {
       "name": "Amended",
-      "count": 110,
-      "pct": 5
+      "count": 115,
+      "pct": 5.1
     },
     {
       "name": "Bail Bond Release",
       "count": 86,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "Shuttle Release",
@@ -505,8 +505,8 @@
     },
     {
       "name": "Pending Transport",
-      "count": 25,
-      "pct": 1.1
+      "count": 30,
+      "pct": 1.3
     },
     {
       "name": "Sanction Release",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 687,
+      "count": 677,
       "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.5
+      "pct": 4.6
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 52.3,
-    "currentLongestDaysHeld": 1037.1
+    "currentMedianDaysHeld": 52.2,
+    "currentLongestDaysHeld": 1037.2
   },
   "bond": {
     "withBond": 100,
-    "noBond": 48,
+    "noBond": 49,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16782000
+    "totalBond": 16699000
   },
   "chargesPerBooking": 3.1
 }
