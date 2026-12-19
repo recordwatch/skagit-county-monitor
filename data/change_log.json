@@ -8573,7 +8573,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": "2026-12-30T18:00:00",
-    "location": "P206",
+    "location": "P201",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -16704,7 +16704,7 @@
     "name": "SELL, KENNETH LEE DERRICK",
     "bookedAt": "2026-11-19T12:55:00",
     "scheduledRelease": null,
-    "location": "P206",
+    "location": "P201",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
