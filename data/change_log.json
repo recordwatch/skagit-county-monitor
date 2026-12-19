@@ -5,7 +5,7 @@
     "name": "ESTRADA, SHELBY JASMIN",
     "bookedAt": "2026-12-19T10:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R102",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -2416,7 +2416,7 @@
     "name": "TIZOL, SANTIAGO",
     "bookedAt": "2026-12-15T19:00:00",
     "scheduledRelease": null,
-    "location": "P104",
+    "location": "K101",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
