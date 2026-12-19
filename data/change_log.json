@@ -18255,7 +18255,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -18263,7 +18263,7 @@
         "incident": "26-08466",
         "court": "SC",
         "courtReference": "26-1-00391-29",
-        "bailAmount": 10000,
+        "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "BOND SURR/REVOC ARREST",
@@ -48364,7 +48364,7 @@
     "nameNumber": "453613",
     "name": "TALAVERA-VALDEZ, ATHZIRY",
     "bookedAt": "2026-09-03T12:30:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-18T18:58:41",
     "location": "R107",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
@@ -48380,7 +48380,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 30000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 3RD DEG - NOT TO EXCEED $750 VALUE",
@@ -48388,9 +48388,9 @@
         "incident": "26-B06569",
         "court": "SC",
         "courtReference": "26-1-00500-29",
-        "bailAmount": 20000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48401,8 +48401,8 @@
         "court": "SC",
         "courtReference": "26-1-00500-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48448,9 +48448,9 @@
         "incident": "26-B03289",
         "court": "SC",
         "courtReference": "26-1-00243-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48461,8 +48461,8 @@
         "court": "SC",
         "courtReference": "26-1-00243-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48473,8 +48473,8 @@
         "court": "SC",
         "courtReference": "26-1-00243-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48485,8 +48485,8 @@
         "court": "SC",
         "courtReference": "26-1-00243-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Amended",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48497,8 +48497,8 @@
         "court": "SC",
         "courtReference": "26-1-00243-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48508,9 +48508,9 @@
         "incident": "26-B05355",
         "court": "SC",
         "courtReference": "26-1-00396-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -48521,8 +48521,56 @@
         "court": "SC",
         "courtReference": "26-1-00396-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
+        "arrestType": "REVOCATION OF PR",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-05-05T00:00:00",
+        "incident": "26-B03289",
+        "court": "SC",
+        "courtReference": "26-1-00243-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
+        "arrestType": "REVOCATION OF PR",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2026-05-05T00:00:00",
+        "incident": "26-B03289",
+        "court": "SC",
+        "courtReference": "26-1-00243-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
+        "arrestType": "REVOCATION OF PR",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2026-05-05T00:00:00",
+        "incident": "26-B03289",
+        "court": "SC",
+        "courtReference": "26-1-00243-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
+        "arrestType": "REVOCATION OF PR",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-05-05T00:00:00",
+        "incident": "26-B03289",
+        "court": "SC",
+        "courtReference": "26-1-00243-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Sentence Complete Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "BURLINGTON POLICE DEPT"
       }

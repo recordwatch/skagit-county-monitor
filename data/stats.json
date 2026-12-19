@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:11:19",
+  "generatedAt": "2026-12-18T19:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 976,
@@ -169,7 +169,7 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 201,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -199,12 +199,12 @@
     {
       "name": "CRIM TRESPASS 2ND",
       "count": 68,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "RECKLESS DRIVING",
       "count": 68,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -248,7 +248,7 @@
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
-      "count": 35,
+      "count": 37,
       "pct": 1.2
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1392,
+      "count": 1396,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "MVMC",
       "count": 352,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -461,22 +461,22 @@
     {
       "name": "Own Recognizance Release",
       "count": 1072,
-      "pct": 48.6
+      "pct": 48.3
     },
     {
       "name": "Sentence Complete Release",
-      "count": 226,
-      "pct": 10.2
+      "count": 231,
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
       "count": 174,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "Serving Commit",
       "count": 149,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "Dept Of Corrections Release",
@@ -485,13 +485,13 @@
     },
     {
       "name": "Dismissed",
-      "count": 128,
-      "pct": 5.8
+      "count": 132,
+      "pct": 5.9
     },
     {
       "name": "Amended",
-      "count": 106,
-      "pct": 4.8
+      "count": 110,
+      "pct": 5
     },
     {
       "name": "Bail Bond Release",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 696,
-      "pct": 94.7
+      "count": 687,
+      "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 52.3,
+    "currentMedianDaysHeld": 52.4,
     "currentLongestDaysHeld": 1037.1
   },
   "bond": {
-    "withBond": 101,
-    "noBond": 48,
+    "withBond": 100,
+    "noBond": 49,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16817000
+    "totalBond": 16782000
   },
   "chargesPerBooking": 3.1
 }
