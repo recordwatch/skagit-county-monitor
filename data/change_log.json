@@ -1,5 +1,42 @@
 [
   {
+    "id": "685756-20261219102500",
+    "nameNumber": "685756",
+    "name": "ESTRADA, SHELBY JASMIN",
+    "bookedAt": "2026-12-19T10:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-19T09:31:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE DV",
+        "offenseDate": "2024-09-30T00:00:00",
+        "incident": "24-B07210",
+        "court": "BMC",
+        "courtReference": "4A0610528",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T11:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "168373-20261219014000",
     "nameNumber": "168373",
     "name": "BLAKELY, TYLER SAMUEL",
