@@ -1,5 +1,78 @@
 [
   {
+    "id": "168373-20261219014000",
+    "nameNumber": "168373",
+    "name": "BLAKELY, TYLER SAMUEL",
+    "bookedAt": "2026-12-19T01:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-19T01:01:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": 11500,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-19T00:55:00",
+        "incident": "26-SP1968",
+        "court": "DC",
+        "courtReference": "6A0446616",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "POSS STOLEN PROPERTY 3RD",
+        "offenseDate": "2019-12-10T00:00:00",
+        "incident": "19-17709",
+        "court": "DC",
+        "courtReference": "C00066335",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2018-04-12T00:00:00",
+        "incident": "18-05017",
+        "court": "DC",
+        "courtReference": "8Z0312835",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2024-12-30T00:00:00",
+        "incident": "24-B09570",
+        "court": "BMC",
+        "courtReference": "4A0840323",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T03:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "709627-20261218221500",
     "nameNumber": "709627",
     "name": "TOMAS-TELLEZ, RUFINO",
@@ -3318,7 +3391,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 27000,
+    "bondTotal": 28500,
     "charges": [
       {
         "description": "DWLS/R 1ST DEGREE",
@@ -3365,6 +3438,18 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": "Serving Commit",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CIVIL COMPLAINTS",
+        "offenseDate": "2026-12-18T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "18-3-00589-29",
+        "bailAmount": 1500,
+        "bailType": "Cash Only",
+        "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -21315,7 +21400,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21327,7 +21412,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21339,7 +21424,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21351,7 +21436,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21363,7 +21448,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21375,7 +21460,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -21387,7 +21472,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
