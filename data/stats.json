@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:11:20",
+  "generatedAt": "2026-12-19T05:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 981,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 240,
+      "count": 241,
       "pct": 7.9
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 175,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -254,7 +254,7 @@
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
       "count": 35,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "DWLS/R 1ST DEGREE",
@@ -333,8 +333,8 @@
     },
     {
       "name": "DC",
-      "count": 549,
-      "pct": 18,
+      "count": 550,
+      "pct": 18.1,
       "label": "Skagit County District Court"
     },
     {
@@ -638,7 +638,7 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 49.6,
+    "currentMedianDaysHeld": 49.7,
     "currentLongestDaysHeld": 1037.5
   },
   "bond": {
