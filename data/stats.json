@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:11:33",
+  "generatedAt": "2026-12-19T00:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 979,
@@ -9,11 +9,6 @@
     "uniquePeople": 907
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-19",
-      "booked": 11,
-      "released": 8
-    },
     {
       "date": "2026-11-20",
       "booked": 12,
@@ -158,6 +153,11 @@
       "date": "2026-12-18",
       "booked": 6,
       "released": 17
+    },
+    {
+      "date": "2026-12-19",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 9,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "K",
@@ -553,7 +553,7 @@
     {
       "name": "M",
       "count": 10,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -573,17 +573,17 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "R",
-      "count": 10,
-      "pct": 7.1
+      "count": 11,
+      "pct": 7.7
     }
   ],
   "bailTypes": [
@@ -638,7 +638,7 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51.1,
+    "currentMedianDaysHeld": 51.2,
     "currentLongestDaysHeld": 1037.3
   },
   "bond": {
