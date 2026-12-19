@@ -1,0 +1,652 @@
+{
+  "generatedAt": "2026-12-19T10:11:22",
+  "monitoringSince": "2026-10-10T21:57:03",
+  "totals": {
+    "bookingsTracked": 981,
+    "bookingsObserved": 778,
+    "releasesObserved": 828,
+    "inCustody": 153,
+    "uniquePeople": 909
+  },
+  "bookingsByDay": [
+    {
+      "date": "2026-11-20",
+      "booked": 12,
+      "released": 10
+    },
+    {
+      "date": "2026-11-21",
+      "booked": 12,
+      "released": 7
+    },
+    {
+      "date": "2026-11-22",
+      "booked": 6,
+      "released": 3
+    },
+    {
+      "date": "2026-11-23",
+      "booked": 15,
+      "released": 35
+    },
+    {
+      "date": "2026-11-24",
+      "booked": 9,
+      "released": 14
+    },
+    {
+      "date": "2026-11-25",
+      "booked": 10,
+      "released": 11
+    },
+    {
+      "date": "2026-11-26",
+      "booked": 5,
+      "released": 5
+    },
+    {
+      "date": "2026-11-27",
+      "booked": 7,
+      "released": 3
+    },
+    {
+      "date": "2026-11-28",
+      "booked": 9,
+      "released": 3
+    },
+    {
+      "date": "2026-11-29",
+      "booked": 8,
+      "released": 8
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 10,
+      "released": 19
+    },
+    {
+      "date": "2026-12-01",
+      "booked": 13,
+      "released": 13
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 19,
+      "released": 11
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 18,
+      "released": 17
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 9,
+      "released": 16
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 13,
+      "released": 3
+    },
+    {
+      "date": "2026-12-06",
+      "booked": 4,
+      "released": 2
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 10,
+      "released": 18
+    },
+    {
+      "date": "2026-12-08",
+      "booked": 7,
+      "released": 18
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 11,
+      "released": 11
+    },
+    {
+      "date": "2026-12-10",
+      "booked": 9,
+      "released": 14
+    },
+    {
+      "date": "2026-12-11",
+      "booked": 10,
+      "released": 7
+    },
+    {
+      "date": "2026-12-12",
+      "booked": 7,
+      "released": 0
+    },
+    {
+      "date": "2026-12-13",
+      "booked": 5,
+      "released": 1
+    },
+    {
+      "date": "2026-12-14",
+      "booked": 10,
+      "released": 17
+    },
+    {
+      "date": "2026-12-15",
+      "booked": 11,
+      "released": 16
+    },
+    {
+      "date": "2026-12-16",
+      "booked": 15,
+      "released": 14
+    },
+    {
+      "date": "2026-12-17",
+      "booked": 15,
+      "released": 15
+    },
+    {
+      "date": "2026-12-18",
+      "booked": 7,
+      "released": 17
+    },
+    {
+      "date": "2026-12-19",
+      "booked": 1,
+      "released": 0
+    }
+  ],
+  "topCharges": [
+    {
+      "name": "DUI",
+      "count": 241,
+      "pct": 7.9
+    },
+    {
+      "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+      "count": 202,
+      "pct": 6.6
+    },
+    {
+      "name": "THEFT 3RD DEG",
+      "count": 175,
+      "pct": 5.7
+    },
+    {
+      "name": "HOLD FOR OTHER AGNCY",
+      "count": 153,
+      "pct": 5
+    },
+    {
+      "name": "DWLS/R 3RD DEGREE",
+      "count": 151,
+      "pct": 5
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE DV",
+      "count": 101,
+      "pct": 3.3
+    },
+    {
+      "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+      "count": 78,
+      "pct": 2.6
+    },
+    {
+      "name": "CRIM TRESPASS 2ND",
+      "count": 70,
+      "pct": 2.3
+    },
+    {
+      "name": "RECKLESS DRIVING",
+      "count": 68,
+      "pct": 2.2
+    },
+    {
+      "name": "PROTECTION ORDER VIOLATION-DV",
+      "count": 57,
+      "pct": 1.9
+    },
+    {
+      "name": "RESISTING ARREST",
+      "count": 53,
+      "pct": 1.7
+    },
+    {
+      "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+      "count": 51,
+      "pct": 1.7
+    },
+    {
+      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+      "count": 50,
+      "pct": 1.6
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 47,
+      "pct": 1.5
+    },
+    {
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 45,
+      "pct": 1.5
+    },
+    {
+      "name": "IDENTITY THEFT 2ND",
+      "count": 44,
+      "pct": 1.4
+    },
+    {
+      "name": "ATTEMPT TO ELUDE",
+      "count": 44,
+      "pct": 1.4
+    },
+    {
+      "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+      "count": 37,
+      "pct": 1.2
+    },
+    {
+      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "count": 35,
+      "pct": 1.1
+    },
+    {
+      "name": "DWLS/R 1ST DEGREE",
+      "count": 34,
+      "pct": 1.1
+    }
+  ],
+  "topAgencies": [
+    {
+      "name": "MOUNT VERNON POLICE DEPT",
+      "count": 209,
+      "pct": 21.3,
+      "label": "MOUNT VERNON POLICE DEPT"
+    },
+    {
+      "name": "SKAGIT COUNTY SHERIFF",
+      "count": 208,
+      "pct": 21.2,
+      "label": "SKAGIT COUNTY SHERIFF"
+    },
+    {
+      "name": "WA STATE PATROL",
+      "count": 150,
+      "pct": 15.3,
+      "label": "WA STATE PATROL"
+    },
+    {
+      "name": "BURLINGTON POLICE DEPT",
+      "count": 127,
+      "pct": 13,
+      "label": "BURLINGTON POLICE DEPT"
+    },
+    {
+      "name": "SEDRO-WOOLLEY POLICE DEPT",
+      "count": 88,
+      "pct": 9,
+      "label": "SEDRO-WOOLLEY POLICE DEPT"
+    },
+    {
+      "name": "ANACORTES POLICE DEPT",
+      "count": 74,
+      "pct": 7.6,
+      "label": "ANACORTES POLICE DEPT"
+    },
+    {
+      "name": "DEPARTMENT OF CORRECTIONS",
+      "count": 40,
+      "pct": 4.1,
+      "label": "DEPARTMENT OF CORRECTIONS"
+    },
+    {
+      "name": "SWINOMISH POLICE DEPARTMENT",
+      "count": 35,
+      "pct": 3.6,
+      "label": "SWINOMISH POLICE DEPARTMENT"
+    },
+    {
+      "name": "SKAGIT COUNTY JAIL",
+      "count": 14,
+      "pct": 1.4,
+      "label": "SKAGIT COUNTY JAIL"
+    },
+    {
+      "name": "ISLAND COUNTY SHERIFF",
+      "count": 11,
+      "pct": 1.1,
+      "label": "ISLAND COUNTY SHERIFF"
+    }
+  ],
+  "courts": [
+    {
+      "name": "SC",
+      "count": 1401,
+      "pct": 46,
+      "label": "Skagit County Superior Court"
+    },
+    {
+      "name": "DC",
+      "count": 550,
+      "pct": 18.1,
+      "label": "Skagit County District Court"
+    },
+    {
+      "name": "MVMC",
+      "count": 353,
+      "pct": 11.6,
+      "label": "Mount Vernon Municipal Court"
+    },
+    {
+      "name": "BMC",
+      "count": 322,
+      "pct": 10.6,
+      "label": "Burlington Municipal Court"
+    },
+    {
+      "name": "OTHR",
+      "count": 148,
+      "pct": 4.9,
+      "label": "Other"
+    },
+    {
+      "name": "AMC",
+      "count": 143,
+      "pct": 4.7,
+      "label": "Anacortes Municipal Court"
+    },
+    {
+      "name": "SWMC",
+      "count": 99,
+      "pct": 3.3,
+      "label": "Sedro-Woolley Municipal Court"
+    },
+    {
+      "name": "TC",
+      "count": 27,
+      "pct": 0.9,
+      "label": "TC"
+    },
+    {
+      "name": "UTC",
+      "count": 1,
+      "pct": 0,
+      "label": "UTC"
+    }
+  ],
+  "arrestTypes": [
+    {
+      "name": "MISDEMEANOR CITATION ARREST",
+      "count": 208,
+      "pct": 21.2
+    },
+    {
+      "name": "INVESTIGATIVE HOLD",
+      "count": 153,
+      "pct": 15.6
+    },
+    {
+      "name": "MISDEMEANOR WARRANT ARREST",
+      "count": 152,
+      "pct": 15.5
+    },
+    {
+      "name": "FELONY WARRANT ARREST",
+      "count": 123,
+      "pct": 12.6
+    },
+    {
+      "name": "DUI CITATION ARREST",
+      "count": 80,
+      "pct": 8.2
+    },
+    {
+      "name": "MISDEMEANOR COMMITMENT ARREST",
+      "count": 74,
+      "pct": 7.6
+    },
+    {
+      "name": "DEPT OF CORRECTIONS HOLD",
+      "count": 39,
+      "pct": 4
+    },
+    {
+      "name": "FELONY COMMITMENT ARREST",
+      "count": 37,
+      "pct": 3.8
+    },
+    {
+      "name": "OTHER COUNTY HOLDS",
+      "count": 30,
+      "pct": 3.1
+    },
+    {
+      "name": "DUI COMMITMENT ARREST",
+      "count": 28,
+      "pct": 2.9
+    },
+    {
+      "name": "DUI WARRANT ARREST",
+      "count": 26,
+      "pct": 2.7
+    },
+    {
+      "name": "SUPERIOR COURT SUMMONS",
+      "count": 20,
+      "pct": 2
+    },
+    {
+      "name": "REVOCATION OF PR",
+      "count": 6,
+      "pct": 0.6
+    },
+    {
+      "name": "BOND SURR/REVOC ARREST",
+      "count": 2,
+      "pct": 0.2
+    },
+    {
+      "name": "PAROLE/PROB VIOLATION",
+      "count": 1,
+      "pct": 0.1
+    }
+  ],
+  "dispositions": [
+    {
+      "name": "Own Recognizance Release",
+      "count": 1072,
+      "pct": 47.8
+    },
+    {
+      "name": "Sentence Complete Release",
+      "count": 231,
+      "pct": 10.3
+    },
+    {
+      "name": "Declined To Prosecute",
+      "count": 174,
+      "pct": 7.8
+    },
+    {
+      "name": "Serving Commit",
+      "count": 150,
+      "pct": 6.7
+    },
+    {
+      "name": "Dept Of Corrections Release",
+      "count": 148,
+      "pct": 6.6
+    },
+    {
+      "name": "Dismissed",
+      "count": 136,
+      "pct": 6.1
+    },
+    {
+      "name": "Amended",
+      "count": 115,
+      "pct": 5.1
+    },
+    {
+      "name": "Bail Bond Release",
+      "count": 86,
+      "pct": 3.8
+    },
+    {
+      "name": "Shuttle Release",
+      "count": 49,
+      "pct": 2.2
+    },
+    {
+      "name": "Pending Transport",
+      "count": 37,
+      "pct": 1.7
+    },
+    {
+      "name": "Sanction Release",
+      "count": 19,
+      "pct": 0.8
+    },
+    {
+      "name": "Superior Court Summon Release",
+      "count": 13,
+      "pct": 0.6
+    }
+  ],
+  "housingUnits": [
+    {
+      "name": "COMMUNITY SERVICE WORK",
+      "count": 4,
+      "pct": 2.8
+    },
+    {
+      "name": "DORM 1 (E101)",
+      "count": 2,
+      "pct": 1.4
+    },
+    {
+      "name": "ELECTRONIC HOME MONITORING",
+      "count": 15,
+      "pct": 10.3
+    },
+    {
+      "name": "FEMALE WORK POD (E104)",
+      "count": 1,
+      "pct": 0.7
+    },
+    {
+      "name": "J",
+      "count": 10,
+      "pct": 6.9
+    },
+    {
+      "name": "K",
+      "count": 15,
+      "pct": 10.3
+    },
+    {
+      "name": "M",
+      "count": 10,
+      "pct": 6.9
+    },
+    {
+      "name": "MALE INMATE WORKER (E103)",
+      "count": 3,
+      "pct": 2.1
+    },
+    {
+      "name": "MALE WORK RELEASE (E102)",
+      "count": 12,
+      "pct": 8.3
+    },
+    {
+      "name": "N",
+      "count": 13,
+      "pct": 9
+    },
+    {
+      "name": "P",
+      "count": 28,
+      "pct": 19.3
+    },
+    {
+      "name": "Q",
+      "count": 21,
+      "pct": 14.5
+    },
+    {
+      "name": "R",
+      "count": 11,
+      "pct": 7.6
+    }
+  ],
+  "bailTypes": [
+    {
+      "name": "Cash/Bond Accepted",
+      "count": 683,
+      "pct": 94.5
+    },
+    {
+      "name": "SCRAM With Bail",
+      "count": 33,
+      "pct": 4.6
+    },
+    {
+      "name": "Cash Only",
+      "count": 7,
+      "pct": 1
+    }
+  ],
+  "releaseSources": {
+    "official": 823,
+    "observed": 5,
+    "reportOnly": 40
+  },
+  "stay": {
+    "releasedCount": 825,
+    "medianDays": 1.6,
+    "meanDays": 21.5,
+    "buckets": [
+      {
+        "label": "< 1 day",
+        "count": 299
+      },
+      {
+        "label": "1–3 days",
+        "count": 225
+      },
+      {
+        "label": "3–7 days",
+        "count": 70
+      },
+      {
+        "label": "1–4 weeks",
+        "count": 84
+      },
+      {
+        "label": "1–3 months",
+        "count": 93
+      },
+      {
+        "label": "3+ months",
+        "count": 54
+      }
+    ],
+    "currentMedianDaysHeld": 49.9,
+    "currentLongestDaysHeld": 1037.7
+  },
+  "bond": {
+    "withBond": 101,
+    "noBond": 52,
+    "medianBond": 50000,
+    "maxBond": 1350000,
+    "totalBond": 16714000
+  },
+  "chargesPerBooking": 3.1
+}
