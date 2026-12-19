@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T19:11:22",
+  "generatedAt": "2026-12-18T20:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 976,
     "bookingsObserved": 773,
-    "releasesObserved": 827,
-    "inCustody": 149,
+    "releasesObserved": 828,
+    "inCustody": 148,
     "uniquePeople": 904
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-18",
       "booked": 3,
-      "released": 16
+      "released": 17
     }
   ],
   "topCharges": [
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.8
+      "pct": 2.9
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 15,
-      "pct": 10.6
+      "pct": 10.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -548,7 +548,7 @@
     {
       "name": "K",
       "count": 15,
-      "pct": 10.6
+      "pct": 10.7
     },
     {
       "name": "M",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.5
+      "pct": 8.6
     },
     {
       "name": "N",
       "count": 12,
-      "pct": 8.5
+      "pct": 8.6
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 18.4
+      "pct": 18.6
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.9
+      "pct": 15
     },
     {
       "name": "R",
-      "count": 11,
-      "pct": 7.8
+      "count": 10,
+      "pct": 7.1
     }
   ],
   "bailTypes": [
@@ -605,13 +605,13 @@
   ],
   "releaseSources": {
     "official": 806,
-    "observed": 21,
+    "observed": 22,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 824,
+    "releasedCount": 825,
     "medianDays": 1.6,
-    "meanDays": 21.4,
+    "meanDays": 21.5,
     "buckets": [
       {
         "label": "< 1 day",
@@ -635,15 +635,15 @@
       },
       {
         "label": "3+ months",
-        "count": 53
+        "count": 54
       }
     ],
-    "currentMedianDaysHeld": 52.4,
+    "currentMedianDaysHeld": 52.3,
     "currentLongestDaysHeld": 1037.1
   },
   "bond": {
     "withBond": 100,
-    "noBond": 49,
+    "noBond": 48,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 16782000

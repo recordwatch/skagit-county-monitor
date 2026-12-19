@@ -341,7 +341,7 @@
         "offenseDate": "2026-12-17T15:58:00",
         "incident": "26-A07584",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00687-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -48575,10 +48575,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-18T20:11:22",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
