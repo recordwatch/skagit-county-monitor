@@ -298,7 +298,7 @@
     "name": "GOMEZ, FEDERICO",
     "bookedAt": "2026-12-18T13:00:00",
     "scheduledRelease": "2027-04-17T13:00:00",
-    "location": "N205",
+    "location": "P104",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -960,7 +960,7 @@
     "name": "MUSTAIN, NICHOLAS ALEXANDER",
     "bookedAt": "2026-12-17T08:20:00",
     "scheduledRelease": null,
-    "location": "N204",
+    "location": "P107",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
