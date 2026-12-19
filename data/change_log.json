@@ -15,8 +15,33 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-05-13T00:00:00",
+        "incident": "23-M08220",
+        "court": "MVMC",
+        "courtReference": "3A0218455",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-09-14T00:00:00",
+        "incident": "23-M16838",
+        "court": "MVMC",
+        "courtReference": "3A0601053",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-19T14:11:24",
     "releasedAt": null,
@@ -44297,7 +44322,7 @@
     "name": "ROBINSON, JOSHUA MICHAEL",
     "bookedAt": "2026-10-01T00:30:00",
     "scheduledRelease": "2026-12-05T12:40:32",
-    "location": "Q105",
+    "location": "Q106",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -47936,7 +47961,7 @@
     "name": "PINO, JOSEPH MANUEL",
     "bookedAt": "2026-09-09T23:45:00",
     "scheduledRelease": null,
-    "location": "Q105",
+    "location": "Q106",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "BOND SURR/REVOC ARREST",
     "arrests": [

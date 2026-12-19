@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:11:24",
+  "generatedAt": "2026-12-19T15:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 983,
@@ -173,8 +173,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 175,
-      "pct": 5.7
+      "count": 177,
+      "pct": 5.8
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 353,
-      "pct": 11.6,
+      "count": 355,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -364,7 +364,7 @@
     {
       "name": "SWMC",
       "count": 99,
-      "pct": 3.3,
+      "pct": 3.2,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 684,
+      "count": 686,
       "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
       "count": 33,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 49.6,
+    "currentMedianDaysHeld": 49.7,
     "currentLongestDaysHeld": 1037.9
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 51,
+    "withBond": 103,
+    "noBond": 50,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16715000
+    "totalBond": 16717000
   },
   "chargesPerBooking": 3.1
 }
