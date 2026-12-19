@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:11:20",
+  "generatedAt": "2026-12-19T01:11:24",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 979,
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 207,
-      "pct": 21.2
+      "count": 206,
+      "pct": 21.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 79,
-      "pct": 8.1
+      "count": 80,
+      "pct": 8.2
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
