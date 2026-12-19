@@ -1,5 +1,29 @@
 [
   {
+    "id": "435979-20261219133500",
+    "nameNumber": "435979",
+    "name": "SORIA, SAVANNAH BRIER",
+    "bookedAt": "2026-12-19T13:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-19T13:00:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T14:11:24",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "685756-20261219102500",
     "nameNumber": "685756",
     "name": "ESTRADA, SHELBY JASMIN",
@@ -11223,10 +11247,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T17:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-19T14:11:24",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -35151,10 +35175,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-20T18:28:31",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-19T14:11:24",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
