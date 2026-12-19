@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T17:11:19",
+  "generatedAt": "2026-12-18T18:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 976,
     "bookingsObserved": 773,
-    "releasesObserved": 825,
-    "inCustody": 151,
+    "releasesObserved": 827,
+    "inCustody": 149,
     "uniquePeople": 904
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-18",
       "booked": 3,
-      "released": 14
+      "released": 16
     }
   ],
   "topCharges": [
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 15,
-      "pct": 10.5
+      "pct": 10.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 7
+      "count": 9,
+      "pct": 6.4
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.5
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.4
+      "pct": 8.5
     },
     {
       "name": "N",
       "count": 12,
-      "pct": 8.4
+      "pct": 8.5
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 18.2
+      "pct": 18.4
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.7
+      "pct": 14.9
     },
     {
       "name": "R",
-      "count": 12,
-      "pct": 8.4
+      "count": 11,
+      "pct": 7.8
     }
   ],
   "bailTypes": [
@@ -605,21 +605,21 @@
   ],
   "releaseSources": {
     "official": 806,
-    "observed": 19,
+    "observed": 21,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 822,
+    "releasedCount": 824,
     "medianDays": 1.6,
-    "meanDays": 21.5,
+    "meanDays": 21.4,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 298
+        "count": 299
       },
       {
         "label": "1–3 days",
-        "count": 224
+        "count": 225
       },
       {
         "label": "3–7 days",
@@ -638,12 +638,12 @@
         "count": 53
       }
     ],
-    "currentMedianDaysHeld": 52,
-    "currentLongestDaysHeld": 1037
+    "currentMedianDaysHeld": 52.3,
+    "currentLongestDaysHeld": 1037.1
   },
   "bond": {
     "withBond": 101,
-    "noBond": 50,
+    "noBond": 48,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 16817000
