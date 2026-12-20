@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:28:32",
+  "generatedAt": "2026-12-20T12:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 990,
@@ -198,13 +198,13 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 70,
+      "count": 72,
       "pct": 2.3
     },
     {
       "name": "RECKLESS DRIVING",
       "count": 69,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 211,
+      "count": 212,
       "pct": 21.4,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 210,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 129,
-      "pct": 13.1,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 358,
+      "count": 360,
       "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
@@ -384,17 +384,17 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 208,
-      "pct": 21.1
+      "pct": 21
+    },
+    {
+      "name": "MISDEMEANOR WARRANT ARREST",
+      "count": 155,
+      "pct": 15.7
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 155,
       "pct": 15.7
-    },
-    {
-      "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 154,
-      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 687,
+      "count": 689,
       "pct": 94.5
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1038.8
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 56,
+    "withBond": 105,
+    "noBond": 55,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16718000
+    "totalBond": 16718500
   },
   "chargesPerBooking": 3.1
 }
