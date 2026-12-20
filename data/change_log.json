@@ -1,11 +1,48 @@
 [
   {
+    "id": "1680-20261219164500",
+    "nameNumber": "1680",
+    "name": "LORTON, CARL GENE",
+    "bookedAt": "2026-12-19T16:45:00",
+    "scheduledRelease": "2027-01-08T16:45:00",
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "FELONY COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-19T16:45:00",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FAIL TO REG SEX OFFENDER-FELONY",
+        "offenseDate": "2023-09-27T00:00:00",
+        "incident": "23-W05175",
+        "court": "SC",
+        "courtReference": "24-1-00459-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T18:10:51",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "435979-20261219133500",
     "nameNumber": "435979",
     "name": "SORIA, SAVANNAH BRIER",
     "bookedAt": "2026-12-19T13:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J207",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [

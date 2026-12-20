@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T17:11:22",
+  "generatedAt": "2026-12-19T18:10:51",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 983,
-    "bookingsObserved": 780,
+    "bookingsTracked": 984,
+    "bookingsObserved": 781,
     "releasesObserved": 830,
-    "inCustody": 153,
-    "uniquePeople": 911
+    "inCustody": 154,
+    "uniquePeople": 912
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 3,
+      "booked": 4,
       "released": 2
     }
   ],
@@ -289,8 +289,8 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 88,
-      "pct": 9,
+      "count": 89,
+      "pct": 9.1,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1401,
+      "count": 1402,
       "pct": 46,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 550,
-      "pct": 18.1,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 355,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -418,8 +418,8 @@
     },
     {
       "name": "FELONY COMMITMENT ARREST",
-      "count": 37,
-      "pct": 3.8
+      "count": 38,
+      "pct": 3.9
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -429,7 +429,7 @@
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 28,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 150,
+      "count": 151,
       "pct": 6.7
     },
     {
@@ -506,7 +506,7 @@
     {
       "name": "Pending Transport",
       "count": 37,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "Sanction Release",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 15,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 6.9
+      "count": 11,
+      "pct": 7.6
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "M",
@@ -573,12 +573,12 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 18.1
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "R",
@@ -638,12 +638,12 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 49.7,
-    "currentLongestDaysHeld": 1038
+    "currentMedianDaysHeld": 49.4,
+    "currentLongestDaysHeld": 1038.1
   },
   "bond": {
     "withBond": 103,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 16717000
