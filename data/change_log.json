@@ -3380,7 +3380,7 @@
     "nameNumber": "462019",
     "name": "PETERSEN, NILS ALEXANDER J",
     "bookedAt": "2026-12-14T13:30:00",
-    "scheduledRelease": "2026-12-20T13:30:00",
+    "scheduledRelease": "2026-12-20T14:23:20",
     "location": "MALE INMATE WORKER (E103)",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
@@ -3401,7 +3401,7 @@
         "courtReference": "T00293766",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR COMMITMENT ARREST",
         "agency": "WA STATE PATROL"
       }

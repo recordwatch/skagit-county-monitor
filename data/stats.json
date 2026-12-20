@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:11:22",
+  "generatedAt": "2026-12-20T14:43:29",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 990,
@@ -465,7 +465,7 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 231,
+      "count": 232,
       "pct": 10.3
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 151,
+      "count": 150,
       "pct": 6.7
     },
     {
