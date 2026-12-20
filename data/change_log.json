@@ -1,5 +1,103 @@
 [
   {
+    "id": "710023-20261220012000",
+    "nameNumber": "710023",
+    "name": "MORALES, JOHNNY LUIS",
+    "bookedAt": "2026-12-20T01:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-19T23:14:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-19T23:14:00",
+        "incident": "26-15105",
+        "court": "DC",
+        "courtReference": "6A0300828",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-19T23:14:00",
+        "incident": "26-15105",
+        "court": "DC",
+        "courtReference": "6A0300828",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "NEG DRIVING 1ST (CRIMINAL)",
+        "offenseDate": "2024-12-15T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0734219",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T03:11:27",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "628842-20261220010500",
+    "nameNumber": "628842",
+    "name": "WYNN, BRANDON MAKEL",
+    "bookedAt": "2026-12-20T01:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-20T00:41:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "VEHICULAR HOMICIDE",
+        "offenseDate": "2026-12-19T21:44:00",
+        "incident": "26-15104",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T03:11:27",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "674758-20261219232000",
     "nameNumber": "674758",
     "name": "PABLO-RAMIREZ, SANTIAGO",
@@ -7,11 +105,11 @@
     "scheduledRelease": null,
     "location": "N207",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-19T20:28:00",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
@@ -26,7 +124,7 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
@@ -38,7 +136,7 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
@@ -50,7 +148,7 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
