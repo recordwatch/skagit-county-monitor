@@ -628,7 +628,7 @@
     "name": "WOLFE, DAWN ASHLEE",
     "bookedAt": "2026-12-18T19:35:00",
     "scheduledRelease": null,
-    "location": "J102",
+    "location": "J210",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -689,7 +689,7 @@
     "name": "ELKINS, AUSTIN JAMES",
     "bookedAt": "2026-12-18T19:20:00",
     "scheduledRelease": null,
-    "location": "N108",
+    "location": "J102",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -1682,7 +1682,7 @@
     "name": "ANDERSON, MEGAN SASHA",
     "bookedAt": "2026-12-16T16:40:00",
     "scheduledRelease": null,
-    "location": "J105",
+    "location": "R107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
