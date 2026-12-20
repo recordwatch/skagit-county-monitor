@@ -5,7 +5,7 @@
     "name": "ANGULO, JAVIER TOBIAS",
     "bookedAt": "2026-12-20T04:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J105",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -1069,7 +1069,7 @@
     "name": "DICKERSON, MONTRELL LAMONT",
     "bookedAt": "2026-12-17T18:10:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "P208",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
