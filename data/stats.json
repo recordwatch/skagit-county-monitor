@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T00:11:19",
+  "generatedAt": "2026-12-20T00:37:38",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 984,
-    "bookingsObserved": 781,
+    "bookingsTracked": 985,
+    "bookingsObserved": 782,
     "releasesObserved": 830,
-    "inCustody": 154,
-    "uniquePeople": 912
+    "inCustody": 155,
+    "uniquePeople": 913
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 4,
+      "booked": 5,
       "released": 2
     },
     {
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 241,
+      "count": 242,
       "pct": 7.9
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 151,
+      "count": 152,
       "pct": 5
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 78,
+      "count": 79,
       "pct": 2.6
     },
     {
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 210,
+      "count": 211,
       "pct": 21.4,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 208,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 150,
-      "pct": 15.3,
+      "pct": 15.2,
       "label": "WA STATE PATROL"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 89,
-      "pct": 9.1,
+      "pct": 9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 355,
-      "pct": 11.6,
+      "count": 358,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 208,
+      "count": 209,
       "pct": 21.2
     },
     {
@@ -394,7 +394,7 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 153,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -424,7 +424,7 @@
     {
       "name": "OTHER COUNTY HOLDS",
       "count": 30,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -638,12 +638,12 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 49.6,
+    "currentMedianDaysHeld": 49.3,
     "currentLongestDaysHeld": 1038.3
   },
   "bond": {
     "withBond": 103,
-    "noBond": 51,
+    "noBond": 52,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 16717000
