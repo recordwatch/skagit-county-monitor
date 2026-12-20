@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:11:23",
+  "generatedAt": "2026-12-19T19:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 984,
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 209,
-      "pct": 21.3,
+      "count": 210,
+      "pct": 21.4,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 127,
-      "pct": 12.9,
+      "count": 128,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 76,
-      "pct": 7.7,
+      "count": 74,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {

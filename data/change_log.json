@@ -43,13 +43,13 @@
     "bookedAt": "2026-12-19T13:35:00",
     "scheduledRelease": null,
     "location": "J207",
-    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-19T13:00:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "bondTotal": 2000,
@@ -64,7 +64,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
         "description": "THEFT 3RD DEG",
@@ -76,7 +76,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -92,13 +92,13 @@
     "bookedAt": "2026-12-19T10:25:00",
     "scheduledRelease": null,
     "location": "R102",
-    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-19T09:31:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": 1000,
@@ -113,7 +113,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "status": "in_custody",
