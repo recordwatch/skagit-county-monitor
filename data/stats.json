@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:11:17",
+  "generatedAt": "2026-12-20T06:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 989,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 244,
+      "count": 245,
       "pct": 8
     },
     {
@@ -203,8 +203,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 68,
-      "pct": 2.2
+      "count": 69,
+      "pct": 2.3
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -228,8 +228,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 47,
-      "pct": 1.5
+      "count": 48,
+      "pct": 1.6
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 128,
-      "pct": 13,
+      "count": 129,
+      "pct": 13.1,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DEPARTMENT OF CORRECTIONS",
       "count": 40,
-      "pct": 4.1,
+      "pct": 4,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1404,
-      "pct": 45.9,
+      "count": 1412,
+      "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "BMC",
       "count": 323,
-      "pct": 10.6,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 154,
-      "pct": 15.6
+      "count": 155,
+      "pct": 15.7
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 123,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "DUI CITATION ARREST",
@@ -414,12 +414,12 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 39,
-      "pct": 4
+      "pct": 3.9
     },
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 38,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -639,7 +639,7 @@
       }
     ],
     "currentMedianDaysHeld": 47.8,
-    "currentLongestDaysHeld": 1038.5
+    "currentLongestDaysHeld": 1038.6
   },
   "bond": {
     "withBond": 104,
