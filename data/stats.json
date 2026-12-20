@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:11:18",
+  "generatedAt": "2026-12-20T07:06:25",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 989,
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 102,
-      "pct": 3.3
+      "count": 103,
+      "pct": 3.4
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -228,8 +228,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 48,
-      "pct": 1.6
+      "count": 47,
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1412,
+      "count": 1413,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -604,8 +604,8 @@
     }
   ],
   "releaseSources": {
-    "official": 823,
-    "observed": 7,
+    "official": 825,
+    "observed": 5,
     "reportOnly": 40
   },
   "stay": {
@@ -638,7 +638,7 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 47.8,
+    "currentMedianDaysHeld": 47.9,
     "currentLongestDaysHeld": 1038.6
   },
   "bond": {
