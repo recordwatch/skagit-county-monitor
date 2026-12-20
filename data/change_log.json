@@ -1,5 +1,29 @@
 [
   {
+    "id": "112425-20261220044500",
+    "nameNumber": "112425",
+    "name": "ANGULO, JAVIER TOBIAS",
+    "bookedAt": "2026-12-20T04:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T05:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "744817-20261220020000",
     "nameNumber": "744817",
     "name": "BAUDO, CASEY ANDREW",
@@ -10,7 +34,7 @@
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": "2026-12-16T22:47:00",
+        "arrestDate": "2026-12-19T22:47:00",
         "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
