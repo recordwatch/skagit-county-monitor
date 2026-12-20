@@ -1,5 +1,29 @@
 [
   {
+    "id": "633751-20261220102000",
+    "nameNumber": "633751",
+    "name": "GREEN, BREANN MARIE",
+    "bookedAt": "2026-12-20T10:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T11:28:32",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "112425-20261220044500",
     "nameNumber": "112425",
     "name": "ANGULO, JAVIER TOBIAS",
