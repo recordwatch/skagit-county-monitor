@@ -1,11 +1,48 @@
 [
   {
+    "id": "744817-20261220020000",
+    "nameNumber": "744817",
+    "name": "BAUDO, CASEY ANDREW",
+    "bookedAt": "2026-12-20T02:00:00",
+    "scheduledRelease": null,
+    "location": "J104",
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-16T22:47:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-19T22:47:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01062694",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T04:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "710023-20261220012000",
     "nameNumber": "710023",
     "name": "MORALES, JOHNNY LUIS",
     "bookedAt": "2026-12-20T01:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -66,7 +103,7 @@
     "name": "WYNN, BRANDON MAKEL",
     "bookedAt": "2026-12-20T01:05:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J101",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -28209,6 +28246,18 @@
       },
       {
         "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-03-12T00:00:00",
+        "incident": "26-M03484",
+        "court": "SC",
+        "courtReference": "26-1-00214-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY COMMITMENT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "RECKLESS ENDANGERMENT",
         "offenseDate": "2026-03-12T00:00:00",
         "incident": "26-M03484",
         "court": "SC",
