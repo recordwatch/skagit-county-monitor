@@ -6,17 +6,54 @@
     "bookedAt": "2026-12-20T15:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-20T16:44:35",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DISORDERLY CONDUCT ABUSIVE LANGUAGE",
+        "offenseDate": "2025-01-06T00:00:00",
+        "incident": "25-M17373",
+        "court": "SC",
+        "courtReference": "25-1-00697-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2025-10-29T00:00:00",
+        "incident": "25-M17373",
+        "court": "SC",
+        "courtReference": "25-1-00697-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DISORDERLY CONDUCT ABUSIVE LANGUAGE",
+        "offenseDate": "2025-01-06T00:00:00",
+        "incident": "25-M17373",
+        "court": "SC",
+        "courtReference": "25-1-00697-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-20T16:11:24",
     "releasedAt": null,
