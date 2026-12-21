@@ -557,8 +557,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-19T14:11:24",
-    "releasedAt": "2026-12-20T14:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-20T13:51:38",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -3506,8 +3506,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-14T14:11:15",
-    "releasedAt": "2026-12-20T15:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-20T14:42:03",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -3718,7 +3718,7 @@
         "courtReference": "26-1-00014-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "FELONY COMMITMENT ARREST",
         "agency": "WA STATE PATROL"
       },
@@ -3730,7 +3730,7 @@
         "courtReference": "26-1-00014-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "FELONY COMMITMENT ARREST",
         "agency": "WA STATE PATROL"
       }
