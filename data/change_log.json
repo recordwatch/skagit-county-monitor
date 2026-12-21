@@ -3735,10 +3735,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T10:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T08:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
