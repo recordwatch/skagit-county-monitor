@@ -1,11 +1,35 @@
 [
   {
+    "id": "495282-20261220170000",
+    "nameNumber": "495282",
+    "name": "PETERSON, JARED JAMES",
+    "bookedAt": "2026-12-20T17:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-20T16:30:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T17:53:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "278451-20261220151500",
     "nameNumber": "278451",
     "name": "HOGAN, DAVID ANTHONY",
     "bookedAt": "2026-12-20T15:15:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
