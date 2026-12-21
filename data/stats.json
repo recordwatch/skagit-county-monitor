@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:11:21",
+  "generatedAt": "2026-12-20T19:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 992,
@@ -228,8 +228,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 47,
-      "pct": 1.5
+      "count": 48,
+      "pct": 1.6
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 99,
-      "pct": 3.2,
+      "count": 100,
+      "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 692,
+      "count": 693,
       "pct": 94.5
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1039.1
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 55,
+    "withBond": 106,
+    "noBond": 54,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16726500
+    "totalBond": 16736500
   },
   "chargesPerBooking": 3.1
 }
