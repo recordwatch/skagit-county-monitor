@@ -1,5 +1,42 @@
 [
   {
+    "id": "544384-20261221054500",
+    "nameNumber": "544384",
+    "name": "HANZELKA, CADY MARINNA",
+    "bookedAt": "2026-12-21T05:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-21T04:56:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RAPE 3RD DVPA",
+        "offenseDate": "2026-12-21T03:23:00",
+        "incident": "26-15141",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T09:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "495282-20261220170000",
     "nameNumber": "495282",
     "name": "PETERSON, JARED JAMES",
@@ -5613,10 +5650,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T10:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T09:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
