@@ -1,5 +1,90 @@
 [
   {
+    "id": "694572-20261221081500",
+    "nameNumber": "694572",
+    "name": "ROCK, ALIJA CINCERE",
+    "bookedAt": "2026-12-21T08:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-21T04:55:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 105000,
+    "charges": [
+      {
+        "description": "ROBBERY 1ST/BODILY INJURY",
+        "offenseDate": "2026-09-12T00:00:00",
+        "incident": "26-M13773",
+        "court": "SC",
+        "courtReference": "26-1-00619-29",
+        "bailAmount": 100000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 4TH",
+        "offenseDate": "2026-09-12T00:00:00",
+        "incident": "26-M13773",
+        "court": "SC",
+        "courtReference": "26-1-00619-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-21T04:34:00",
+        "incident": "26-15142",
+        "court": "DC",
+        "courtReference": "6A0448667",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2026-12-21T04:34:00",
+        "incident": "26-15142",
+        "court": "DC",
+        "courtReference": "6A0448667",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2025-08-16T00:00:00",
+        "incident": "25-B05869",
+        "court": "BMC",
+        "courtReference": "5A0566535",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T10:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "544384-20261221054500",
     "nameNumber": "544384",
     "name": "HANZELKA, CADY MARINNA",
@@ -3174,7 +3259,7 @@
     "name": "MCKELVIN, CAYLEIGH A'MIYA",
     "bookedAt": "2026-12-15T14:30:00",
     "scheduledRelease": null,
-    "location": "J206",
+    "location": "R204",
     "arrestingAgency": "ISLAND COUNTY SHERIFF",
     "arrestType": "OTHER COUNTY HOLDS",
     "arrests": [

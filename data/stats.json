@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T09:11:22",
+  "generatedAt": "2026-12-21T10:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 993,
-    "bookingsObserved": 790,
+    "bookingsTracked": 994,
+    "bookingsObserved": 791,
     "releasesObserved": 834,
-    "inCustody": 159,
-    "uniquePeople": 919
+    "inCustody": 160,
+    "uniquePeople": 920
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 245,
+      "count": 246,
       "pct": 8
     },
     {
@@ -189,7 +189,7 @@
     {
       "name": "ASSAULT 4TH DEGREE DV",
       "count": 103,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -252,27 +252,27 @@
       "pct": 1.2
     },
     {
-      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "name": "DWLS/R 2ND DEGREE",
       "count": 35,
       "pct": 1.1
     },
     {
-      "name": "DWLS/R 1ST DEGREE",
-      "count": 34,
+      "name": "PROTECTION ORDER VIOL PREV CONVICTION-DV-FELONY",
+      "count": 35,
       "pct": 1.1
     }
   ],
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 213,
-      "pct": 21.5,
+      "count": 214,
+      "pct": 21.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 211,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1417,
+      "count": 1419,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 554,
-      "pct": 18,
+      "count": 556,
+      "pct": 18.1,
       "label": "Skagit County District Court"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "BMC",
-      "count": 323,
+      "count": 324,
       "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
@@ -358,13 +358,13 @@
     {
       "name": "AMC",
       "count": 143,
-      "pct": 4.7,
+      "pct": 4.6,
       "label": "Anacortes Municipal Court"
     },
     {
       "name": "SWMC",
       "count": 100,
-      "pct": 3.3,
+      "pct": 3.2,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 208,
-      "pct": 21
+      "pct": 20.9
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 124,
-      "pct": 12.5
+      "count": 125,
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 15,
-      "pct": 10
+      "count": 14,
+      "pct": 9.3
     },
     {
       "name": "K",
@@ -582,15 +582,15 @@
     },
     {
       "name": "R",
-      "count": 13,
-      "pct": 8.7
+      "count": 14,
+      "pct": 9.3
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 693,
-      "pct": 94.5
+      "count": 696,
+      "pct": 94.6
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 49,
+    "currentMedianDaysHeld": 48.4,
     "currentLongestDaysHeld": 1039.7
   },
   "bond": {
-    "withBond": 106,
+    "withBond": 107,
     "noBond": 53,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16736500
+    "totalBond": 16841500
   },
   "chargesPerBooking": 3.1
 }
