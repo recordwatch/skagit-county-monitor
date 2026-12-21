@@ -407,7 +407,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -415,9 +415,9 @@
         "incident": "26-M17720",
         "court": "MVMC",
         "courtReference": "6A0383643",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -428,8 +428,8 @@
         "court": "MVMC",
         "courtReference": "6A0451507",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -665,10 +665,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T03:11:27",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -763,10 +763,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T00:37:38",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -871,7 +871,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -879,9 +879,9 @@
         "incident": "24-B07210",
         "court": "BMC",
         "courtReference": "4A0610528",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -959,10 +959,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T03:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1008,10 +1008,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T02:11:25",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1040,7 +1040,7 @@
         "courtReference": "6A0379972",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -1052,7 +1052,7 @@
         "courtReference": "6A0379972",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -1424,10 +1424,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T22:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -2539,10 +2539,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T14:05:55",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T14:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
