@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T11:11:24",
+  "generatedAt": "2026-12-21T12:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 995,
-    "bookingsObserved": 792,
+    "bookingsTracked": 996,
+    "bookingsObserved": 793,
     "releasesObserved": 834,
-    "inCustody": 161,
-    "uniquePeople": 920
+    "inCustody": 162,
+    "uniquePeople": 921
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 3,
+      "booked": 4,
       "released": 2
     }
   ],
@@ -177,12 +177,12 @@
       "pct": 5.7
     },
     {
-      "name": "DWLS/R 3RD DEGREE",
-      "count": 153,
+      "name": "HOLD FOR OTHER AGNCY",
+      "count": 154,
       "pct": 5
     },
     {
-      "name": "HOLD FOR OTHER AGNCY",
+      "name": "DWLS/R 3RD DEGREE",
       "count": 153,
       "pct": 5
     },
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 90,
-      "pct": 9.1,
+      "pct": 9,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -319,8 +319,8 @@
     },
     {
       "name": "ISLAND COUNTY SHERIFF",
-      "count": 11,
-      "pct": 1.1,
+      "count": 12,
+      "pct": 1.2,
       "label": "ISLAND COUNTY SHERIFF"
     }
   ],
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 148,
+      "count": 149,
       "pct": 4.8,
       "label": "Other"
     },
@@ -404,7 +404,7 @@
     {
       "name": "DUI CITATION ARREST",
       "count": 83,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -423,8 +423,8 @@
     },
     {
       "name": "OTHER COUNTY HOLDS",
-      "count": 30,
-      "pct": 3
+      "count": 31,
+      "pct": 3.1
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1076,
-      "pct": 47.9
+      "count": 1085,
+      "pct": 48.1
     },
     {
       "name": "Sentence Complete Release",
       "count": 235,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
@@ -486,7 +486,7 @@
     {
       "name": "Dismissed",
       "count": 136,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "Amended",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 14,
-      "pct": 9.3
+      "count": 15,
+      "pct": 9.9
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,22 +563,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "N",
       "count": 15,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 13.3
+      "pct": 13.2
     },
     {
       "name": "R",
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 694,
-      "pct": 94.6
+      "count": 688,
+      "pct": 94.5
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 47.9,
+    "currentMedianDaysHeld": 47,
     "currentLongestDaysHeld": 1039.8
   },
   "bond": {
-    "withBond": 107,
-    "noBond": 54,
+    "withBond": 105,
+    "noBond": 57,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16840500
+    "totalBond": 16828000
   },
   "chargesPerBooking": 3.1
 }
