@@ -1,5 +1,54 @@
 [
   {
+    "id": "221168-20261221135000",
+    "nameNumber": "221168",
+    "name": "PATTERSON, CHANEL LYNN",
+    "bookedAt": "2026-12-21T13:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-21T13:40:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-08-01T00:00:00",
+        "incident": "26-09203",
+        "court": "DC",
+        "courtReference": "6A0296013",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "HIT AND RUN-DAMAGE ONLY",
+        "offenseDate": "2026-08-01T00:00:00",
+        "incident": "26-09203",
+        "court": "DC",
+        "courtReference": "6A0296013",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "435314-20261221120000",
     "nameNumber": "435314",
     "name": "CASTELLANOS, DAVID",
@@ -434,10 +483,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T11:28:32",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -886,10 +935,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T11:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1057,10 +1106,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T23:11:33",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1179,10 +1228,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T21:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
