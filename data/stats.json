@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:11:23",
+  "generatedAt": "2026-12-22T06:11:35",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1003,
@@ -475,8 +475,8 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 168,
-      "pct": 7.4
+      "count": 170,
+      "pct": 7.5
     },
     {
       "name": "Serving Commit",
@@ -638,8 +638,8 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51.3,
-    "currentLongestDaysHeld": 1040.5
+    "currentMedianDaysHeld": 51.4,
+    "currentLongestDaysHeld": 1040.6
   },
   "bond": {
     "withBond": 108,
