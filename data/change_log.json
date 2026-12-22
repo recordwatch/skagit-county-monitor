@@ -5,7 +5,7 @@
     "name": "ZEHNER, CARL TY",
     "bookedAt": "2026-12-21T19:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -22537,7 +22537,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22549,7 +22549,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22561,7 +22561,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22573,7 +22573,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22585,7 +22585,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22597,7 +22597,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -22609,7 +22609,7 @@
         "courtReference": "23-1-00476-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "REVOCATION OF PR",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -58387,7 +58387,7 @@
         "courtReference": "26-1-00162-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -58411,7 +58411,7 @@
         "courtReference": "26-1-00162-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -58447,7 +58447,7 @@
         "courtReference": "26-1-00162-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -62453,7 +62453,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -62501,7 +62501,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -62513,7 +62513,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -62525,7 +62525,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       },
@@ -62537,7 +62537,7 @@
         "courtReference": "24-1-00117-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Pending Transport",
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "DRUG TASK FORCE"
       }
