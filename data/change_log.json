@@ -399,8 +399,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-21T12:11:19",
-    "releasedAt": "2026-12-21T20:11:31",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T19:40:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -558,8 +558,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-21T09:11:22",
-    "releasedAt": "2026-12-21T20:11:31",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T19:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -717,8 +717,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-20T11:28:32",
-    "releasedAt": "2026-12-21T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T14:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -899,8 +899,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-20T04:11:19",
-    "releasedAt": "2026-12-21T16:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T15:38:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -960,8 +960,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-20T03:11:27",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1082,8 +1082,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-20T00:37:38",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1205,8 +1205,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-19T11:11:22",
-    "releasedAt": "2026-12-21T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1278,8 +1278,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-19T03:11:17",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1327,8 +1327,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-19T02:11:25",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1376,8 +1376,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-18T23:11:33",
-    "releasedAt": "2026-12-21T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1498,8 +1498,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-18T21:11:20",
-    "releasedAt": "2026-12-21T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T14:28:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1743,8 +1743,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-17T22:11:20",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:00:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2858,8 +2858,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-16T14:05:55",
-    "releasedAt": "2026-12-21T14:11:23",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T13:33:15",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -4348,8 +4348,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-14T10:11:17",
-    "releasedAt": "2026-12-21T08:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T07:35:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -6226,8 +6226,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-11T10:11:15",
-    "releasedAt": "2026-12-21T09:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-21T08:46:23",
+    "releaseSource": "official",
     "baseline": false
   },
   {
