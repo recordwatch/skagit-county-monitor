@@ -1,5 +1,138 @@
 [
   {
+    "id": "511593-20261222115000",
+    "nameNumber": "511593",
+    "name": "CHABOT, PHILLIP LYLE",
+    "bookedAt": "2026-12-22T11:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-22T11:26:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 22000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-22T11:26:00",
+        "incident": "26-B09086",
+        "court": "BMC",
+        "courtReference": "6A0429159",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-22T11:26:00",
+        "incident": "26-B09086",
+        "court": "BMC",
+        "courtReference": "6A0429159",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": 20000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION OF ANOTHERS IDENT",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND AN ACCESS DEVICE",
+        "offenseDate": "2025-03-18T00:00:00",
+        "incident": "25-03054",
+        "court": "SC",
+        "courtReference": "26-1-00099-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T14:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "613699-20261221230000",
     "nameNumber": "613699",
     "name": "VARGAS-VENTURA, FLOR",
