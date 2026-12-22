@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T17:13:37",
+  "generatedAt": "2026-12-21T18:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1000,
-    "bookingsObserved": 797,
+    "bookingsTracked": 1001,
+    "bookingsObserved": 798,
     "releasesObserved": 845,
-    "inCustody": 155,
-    "uniquePeople": 922
+    "inCustody": 156,
+    "uniquePeople": 923
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 8,
+      "booked": 9,
       "released": 13
     }
   ],
@@ -461,16 +461,16 @@
     {
       "name": "Own Recognizance Release",
       "count": 1098,
-      "pct": 48.4
+      "pct": 48.3
     },
     {
       "name": "Sentence Complete Release",
       "count": 235,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
-      "count": 174,
+      "count": 175,
       "pct": 7.7
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 9.1
+      "count": 14,
+      "pct": 9.7
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 11.2
+      "pct": 11
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -563,27 +563,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "N",
-      "count": 12,
-      "pct": 8.4
+      "count": 13,
+      "pct": 9
     },
     {
       "name": "P",
       "count": 27,
-      "pct": 18.9
+      "pct": 18.6
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 14
+      "pct": 13.8
     },
     {
       "name": "R",
       "count": 12,
-      "pct": 8.4
+      "pct": 8.3
     }
   ],
   "bailTypes": [
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51,
-    "currentLongestDaysHeld": 1040
+    "currentMedianDaysHeld": 50.9,
+    "currentLongestDaysHeld": 1040.1
   },
   "bond": {
     "withBond": 105,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16822000
+    "totalBond": 16817000
   },
   "chargesPerBooking": 3.1
 }
