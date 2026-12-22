@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:11:34",
+  "generatedAt": "2026-12-22T04:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1003,
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 103,
-      "pct": 3.3
+      "count": 104,
+      "pct": 3.4
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -228,7 +228,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 48,
+      "count": 47,
       "pct": 1.5
     },
     {
@@ -638,8 +638,8 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51.2,
-    "currentLongestDaysHeld": 1040.4
+    "currentMedianDaysHeld": 51.3,
+    "currentLongestDaysHeld": 1040.5
   },
   "bond": {
     "withBond": 108,
