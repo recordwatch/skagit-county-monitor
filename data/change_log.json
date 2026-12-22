@@ -15,7 +15,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -47,7 +47,7 @@
         "incident": "26-W00053",
         "court": "SWMC",
         "courtReference": "6A0067605",
-        "bailAmount": 1500,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -262,10 +262,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T15:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -360,10 +360,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T13:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -456,7 +456,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 105000,
+    "bondTotal": 108000,
     "charges": [
       {
         "description": "ROBBERY 1ST/BODILY INJURY",
@@ -488,8 +488,8 @@
         "incident": "26-15142",
         "court": "DC",
         "courtReference": "6A0448667",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 7000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -501,7 +501,7 @@
         "court": "DC",
         "courtReference": "6A0448667",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -512,7 +512,7 @@
         "incident": "25-B05869",
         "court": "BMC",
         "courtReference": "5A0566535",
-        "bailAmount": 5000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI CITATION ARREST",
@@ -25226,7 +25226,7 @@
         "courtReference": "PA0009555",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Serving Commit",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       }
