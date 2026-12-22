@@ -100,8 +100,8 @@ roster, tracks bookings and releases, and serves a static site.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger should be an external **cron-job.org** job that POSTs
-  every 30 minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every hour (measured 2026-12-21: median gap 1 hour over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/skagit-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`, using the same fine-grained token as the other
   county repos (Actions: read & write). That token must include this repo.
