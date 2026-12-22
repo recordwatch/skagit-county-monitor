@@ -287,10 +287,10 @@
         "agency": "ISLAND COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T12:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T20:11:31",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -446,10 +446,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T09:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-21T20:11:31",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
