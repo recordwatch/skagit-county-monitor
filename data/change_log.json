@@ -235,7 +235,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -243,9 +243,9 @@
         "incident": "26-09203",
         "court": "DC",
         "courtReference": "6A0296013",
-        "bailAmount": 1500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -256,8 +256,8 @@
         "court": "DC",
         "courtReference": "6A0296013",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -321,7 +321,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -329,9 +329,9 @@
         "incident": "26-B09063",
         "court": "BMC",
         "courtReference": "6A0447292",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -341,9 +341,9 @@
         "incident": "26-B07692",
         "court": "BMC",
         "courtReference": "6A0423786",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -353,9 +353,9 @@
         "incident": "26-M15517",
         "court": "BMC",
         "courtReference": "6A0429528",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -605,7 +605,7 @@
     "name": "HOGAN, DAVID ANTHONY",
     "bookedAt": "2026-12-20T15:15:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "P206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -987,10 +987,10 @@
         "offenseDate": "2026-12-19T21:44:00",
         "incident": "26-15104",
         "court": "SC",
-        "courtReference": "26-1-00689-29",
+        "courtReference": "INV",
         "bailAmount": 100000,
         "bailType": "SCRAM With Bail",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1008,6 +1008,18 @@
       },
       {
         "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-19T21:44:00",
+        "incident": "26-15104",
+        "court": "SC",
+        "courtReference": "26-1-00689-29",
+        "bailAmount": null,
+        "bailType": "SCRAM With Bail",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "VEHICULAR HOMICIDE UNDER INFLUENCE INTOXICATING LIQUOR/DRUG",
         "offenseDate": "2026-12-19T21:44:00",
         "incident": "26-15104",
         "court": "SC",
@@ -3638,10 +3650,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T20:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T10:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
