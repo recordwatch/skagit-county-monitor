@@ -3589,7 +3589,7 @@
     "name": "TIZOL, SANTIAGO",
     "bookedAt": "2026-12-15T19:00:00",
     "scheduledRelease": null,
-    "location": "K101",
+    "location": null,
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -3599,7 +3599,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -3631,9 +3631,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "KITSAP 23385101",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": "Pending Transport",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -22687,10 +22687,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-12T15:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T09:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -58187,10 +58187,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T09:11:22",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -58525,10 +58525,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T09:11:22",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -62615,10 +62615,10 @@
         "agency": "DRUG TASK FORCE"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T09:11:22",
+    "releaseSource": "observed",
     "baseline": true
   }
 ]
