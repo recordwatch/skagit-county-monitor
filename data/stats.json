@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T01:11:19",
+  "generatedAt": "2026-12-22T02:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1002,
-    "bookingsObserved": 799,
+    "bookingsTracked": 1003,
+    "bookingsObserved": 800,
     "releasesObserved": 847,
-    "inCustody": 155,
-    "uniquePeople": 924
+    "inCustody": 156,
+    "uniquePeople": 925
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 10,
+      "booked": 11,
       "released": 15
     },
     {
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 247,
+      "count": 248,
       "pct": 8
     },
     {
@@ -194,7 +194,7 @@
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
       "count": 79,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -229,7 +229,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 48,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 213,
-      "pct": 21.3,
+      "count": 214,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1427,
+      "count": 1429,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -340,13 +340,13 @@
     {
       "name": "MVMC",
       "count": 361,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
       "count": 327,
-      "pct": 10.6,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 100,
-      "pct": 3.2,
+      "count": 102,
+      "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 158,
-      "pct": 15.8
+      "count": 159,
+      "pct": 15.9
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -475,8 +475,8 @@
     },
     {
       "name": "Dept Of Corrections Release",
-      "count": 163,
-      "pct": 7.2
+      "count": 168,
+      "pct": 7.4
     },
     {
       "name": "Serving Commit",
@@ -504,13 +504,13 @@
       "pct": 2.2
     },
     {
-      "name": "Pending Transport",
-      "count": 23,
-      "pct": 1
-    },
-    {
       "name": "Sanction Release",
       "count": 19,
+      "pct": 0.8
+    },
+    {
+      "name": "Pending Transport",
+      "count": 18,
       "pct": 0.8
     },
     {
@@ -589,8 +589,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 701,
-      "pct": 94.3
+      "count": 703,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51.3,
-    "currentLongestDaysHeld": 1040.3
+    "currentMedianDaysHeld": 51.2,
+    "currentLongestDaysHeld": 1040.4
   },
   "bond": {
-    "withBond": 107,
+    "withBond": 108,
     "noBond": 48,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17029000
+    "totalBond": 17030500
   },
   "chargesPerBooking": 3.1
 }
