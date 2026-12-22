@@ -6,17 +6,30 @@
     "bookedAt": "2026-12-21T19:10:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-21T18:22:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "WA STATE PATROL"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-21T18:22:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "397027",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-21T21:11:37",
     "releasedAt": null,
@@ -569,7 +582,7 @@
       },
       {
         "description": "HOLD FOR OTHER AGNCY",
-        "offenseDate": null,
+        "offenseDate": "2025-03-14T00:00:00",
         "incident": null,
         "court": "OTHR",
         "courtReference": "CLARK 5A0069065",
@@ -658,10 +671,10 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "26-1-00690-29",
+        "courtReference": "INV",
         "bailAmount": 100000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -670,7 +683,7 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV 26-B09032",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -682,7 +695,7 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV 26-B09032",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -697,7 +710,7 @@
         "courtReference": "INV 26-B09032",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -706,7 +719,7 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV 26-B09032",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -718,7 +731,7 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV 26-B09032",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -733,7 +746,7 @@
         "courtReference": "INV 26-B09032",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -742,7 +755,7 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV 26-B09032",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -754,7 +767,19 @@
         "offenseDate": "2026-12-19T23:57:00",
         "incident": "26-B09032",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00690-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 1ST DVPA",
+        "offenseDate": "2026-12-19T23:57:00",
+        "incident": "26-B09032",
+        "court": "SC",
+        "courtReference": "26-1-00690-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
@@ -882,16 +907,40 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "VEHICULAR HOMICIDE",
         "offenseDate": "2026-12-19T21:44:00",
         "incident": "26-15104",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00689-29",
+        "bailAmount": 100000,
+        "bailType": "SCRAM With Bail",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-19T21:44:00",
+        "incident": "26-15104",
+        "court": "SC",
+        "courtReference": "26-1-00689-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "SCRAM With Bail",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-19T21:44:00",
+        "incident": "26-15104",
+        "court": "SC",
+        "courtReference": "26-1-00689-29",
+        "bailAmount": null,
+        "bailType": "SCRAM With Bail",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1274,16 +1323,16 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY DVPA",
         "offenseDate": "2026-12-18T19:05:00",
         "incident": "26-15060",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00691-29",
+        "bailAmount": 15000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1293,9 +1342,9 @@
         "offenseDate": "2026-12-18T19:05:00",
         "incident": "26-15060",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00691-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1305,9 +1354,9 @@
         "offenseDate": "2026-12-18T19:05:00",
         "incident": "26-15060",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00691-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"

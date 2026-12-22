@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:11:37",
+  "generatedAt": "2026-12-21T22:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1002,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 246,
+      "count": 247,
       "pct": 8
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 156,
-      "pct": 5
+      "count": 157,
+      "pct": 5.1
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -203,8 +203,8 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 69,
-      "pct": 2.2
+      "count": 70,
+      "pct": 2.3
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 151,
-      "pct": 15.1,
+      "count": 152,
+      "pct": 15.2,
       "label": "WA STATE PATROL"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1424,
+      "count": 1427,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 151,
+      "count": 152,
       "pct": 4.9,
       "label": "Other"
     },
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 125,
-      "pct": 12.5
+      "count": 126,
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 1099,
-      "pct": 48.4
+      "pct": 48.3
     },
     {
       "name": "Sentence Complete Release",
@@ -470,8 +470,8 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 175,
-      "pct": 7.7
+      "count": 178,
+      "pct": 7.8
     },
     {
       "name": "Dept Of Corrections Release",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 697,
-      "pct": 94.7
+      "count": 701,
+      "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
-      "count": 33,
-      "pct": 4.5
+      "count": 36,
+      "pct": 4.8
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 54
       }
     ],
-    "currentMedianDaysHeld": 51.1,
+    "currentMedianDaysHeld": 51.2,
     "currentLongestDaysHeld": 1040.2
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 50,
+    "withBond": 107,
+    "noBond": 48,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16914000
+    "totalBond": 17029000
   },
   "chargesPerBooking": 3.1
 }
