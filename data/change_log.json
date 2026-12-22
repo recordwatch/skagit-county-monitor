@@ -447,13 +447,13 @@
     "bookedAt": "2026-12-21T08:15:00",
     "scheduledRelease": null,
     "location": "J102",
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
-    "arrestType": "FELONY WARRANT ARREST",
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-21T04:55:00",
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": 105000,
@@ -467,8 +467,8 @@
         "bailAmount": 100000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
         "description": "ASSAULT 4TH",
@@ -479,8 +479,8 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
         "description": "DUI",
@@ -491,8 +491,8 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
         "description": "DWLS/R 2ND DEGREE",
@@ -503,8 +503,8 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
         "description": "DWLS/R 2ND DEGREE",
@@ -515,8 +515,8 @@
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
-        "arrestType": "FELONY WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "status": "in_custody",

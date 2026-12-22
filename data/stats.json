@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:11:21",
+  "generatedAt": "2026-12-22T05:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1003,
@@ -264,16 +264,16 @@
   ],
   "topAgencies": [
     {
-      "name": "MOUNT VERNON POLICE DEPT",
-      "count": 216,
-      "pct": 21.6,
-      "label": "MOUNT VERNON POLICE DEPT"
+      "name": "SKAGIT COUNTY SHERIFF",
+      "count": 215,
+      "pct": 21.5,
+      "label": "SKAGIT COUNTY SHERIFF"
     },
     {
-      "name": "SKAGIT COUNTY SHERIFF",
-      "count": 214,
-      "pct": 21.4,
-      "label": "SKAGIT COUNTY SHERIFF"
+      "name": "MOUNT VERNON POLICE DEPT",
+      "count": 215,
+      "pct": 21.5,
+      "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "WA STATE PATROL",
@@ -398,13 +398,13 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 126,
-      "pct": 12.6
+      "count": 125,
+      "pct": 12.5
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 83,
-      "pct": 8.3
+      "count": 84,
+      "pct": 8.4
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
