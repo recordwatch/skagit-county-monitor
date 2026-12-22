@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:38:04",
+  "generatedAt": "2026-12-22T08:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1003,
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 125,
-      "pct": 12.5
+      "count": 124,
+      "pct": 12.4
     },
     {
       "name": "DUI CITATION ARREST",
@@ -413,8 +413,8 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 40,
-      "pct": 4
+      "count": 41,
+      "pct": 4.1
     },
     {
       "name": "FELONY COMMITMENT ARREST",
