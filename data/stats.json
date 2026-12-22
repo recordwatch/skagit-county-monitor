@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:11:23",
+  "generatedAt": "2026-12-22T13:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1003,
@@ -547,13 +547,13 @@
     },
     {
       "name": "K",
-      "count": 14,
-      "pct": 10.1
+      "count": 15,
+      "pct": 10.8
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 7.2
+      "count": 9,
+      "pct": 6.5
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -567,8 +567,8 @@
     },
     {
       "name": "N",
-      "count": 9,
-      "pct": 6.5
+      "count": 8,
+      "pct": 5.8
     },
     {
       "name": "P",
@@ -577,8 +577,8 @@
     },
     {
       "name": "Q",
-      "count": 20,
-      "pct": 14.4
+      "count": 21,
+      "pct": 15.1
     },
     {
       "name": "R",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 699,
+      "count": 700,
       "pct": 94.2
     },
     {
@@ -638,15 +638,15 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 52.5,
-    "currentLongestDaysHeld": 1005.5
+    "currentMedianDaysHeld": 52.6,
+    "currentLongestDaysHeld": 1005.6
   },
   "bond": {
     "withBond": 105,
     "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17027500
+    "totalBond": 16981500
   },
   "chargesPerBooking": 3.1
 }
