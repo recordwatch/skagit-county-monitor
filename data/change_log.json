@@ -1,5 +1,78 @@
 [
   {
+    "id": "253862-20261223012500",
+    "nameNumber": "253862",
+    "name": "LOPEZ, ESPERANZA RENEE MARIE",
+    "bookedAt": "2026-12-23T01:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "745109-20261223003000",
+    "nameNumber": "745109",
+    "name": "BROWN, AJJAHNAE LARRISHA",
+    "bookedAt": "2026-12-23T00:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-22T23:56:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-22T23:52:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00901625",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-22T23:52:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00901626",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "182627-20261222214500",
     "nameNumber": "182627",
     "name": "HENDERSON-WM, RYAN PATRICK",
