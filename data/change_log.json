@@ -1,5 +1,29 @@
 [
   {
+    "id": "69355-20261222160000",
+    "nameNumber": "69355",
+    "name": "HARRIMAN, SHILOH MICHELE",
+    "bookedAt": "2026-12-22T16:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T19:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "449218-20261222155500",
     "nameNumber": "449218",
     "name": "GARCIA, SANTIAGO JR",
@@ -78,7 +102,7 @@
     "name": "BUCHANAN, MICKIE RYAN",
     "bookedAt": "2026-12-22T14:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N105",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -173,7 +197,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 32000,
+    "bondTotal": 37000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -289,7 +313,7 @@
         "incident": "23-08793",
         "court": "DC",
         "courtReference": "C00068606",
-        "bailAmount": 5000,
+        "bailAmount": 10000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -9840,10 +9864,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T23:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T19:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -20189,10 +20213,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-16T17:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T19:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
