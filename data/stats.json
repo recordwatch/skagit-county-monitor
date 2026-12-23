@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T22:11:22",
+  "generatedAt": "2026-12-22T23:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1008,
-    "bookingsObserved": 805,
+    "bookingsTracked": 1009,
+    "bookingsObserved": 806,
     "releasesObserved": 860,
-    "inCustody": 148,
-    "uniquePeople": 928
+    "inCustody": 149,
+    "uniquePeople": 929
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 5,
+      "booked": 6,
       "released": 13
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 158,
+      "count": 159,
       "pct": 5.1
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 51,
-      "pct": 1.6
+      "count": 52,
+      "pct": 1.7
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 217,
-      "pct": 21.5,
+      "count": 218,
+      "pct": 21.6,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1441,
-      "pct": 46.2,
+      "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 365,
+      "count": 366,
       "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 153,
+      "count": 154,
       "pct": 4.9,
       "label": "Other"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 213,
-      "pct": 21.2
+      "pct": 21.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 157,
-      "pct": 15.6
+      "count": 158,
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,18 +542,18 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 9.4
+      "count": 14,
+      "pct": 10
     },
     {
       "name": "K",
       "count": 15,
-      "pct": 10.8
+      "pct": 10.7
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -573,12 +573,12 @@
     {
       "name": "P",
       "count": 26,
-      "pct": 18.7
+      "pct": 18.6
     },
     {
       "name": "Q",
       "count": 19,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "R",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 704,
-      "pct": 94.2
+      "count": 705,
+      "pct": 94.3
     },
     {
       "name": "SCRAM With Bail",
       "count": 37,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 52,
-    "currentLongestDaysHeld": 1005.9
+    "currentMedianDaysHeld": 51.9,
+    "currentLongestDaysHeld": 1006
   },
   "bond": {
-    "withBond": 106,
+    "withBond": 107,
     "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16995500
+    "totalBond": 16996500
   },
   "chargesPerBooking": 3.1
 }
