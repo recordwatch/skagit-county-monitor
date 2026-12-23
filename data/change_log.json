@@ -575,16 +575,16 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "MAL MISCH 2 >750",
         "offenseDate": "2026-12-21T09:45:00",
         "incident": "26-M18482",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00694-29",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -833,7 +833,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 108000,
+    "bondTotal": 103000,
     "charges": [
       {
         "description": "ROBBERY 1ST/BODILY INJURY",
@@ -865,7 +865,7 @@
         "incident": "26-15142",
         "court": "DC",
         "courtReference": "6A0448667",
-        "bailAmount": 7000,
+        "bailAmount": 2000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI CITATION ARREST",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:11:22",
+  "generatedAt": "2026-12-22T22:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1008,
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 703,
+      "count": 704,
       "pct": 94.2
     },
     {
@@ -642,11 +642,11 @@
     "currentLongestDaysHeld": 1005.9
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 43,
+    "withBond": 106,
+    "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16999500
+    "totalBond": 16995500
   },
   "chargesPerBooking": 3.1
 }
