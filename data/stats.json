@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:11:22",
+  "generatedAt": "2026-12-23T07:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1012,
@@ -604,8 +604,8 @@
     }
   ],
   "releaseSources": {
-    "official": 842,
-    "observed": 18,
+    "official": 855,
+    "observed": 5,
     "reportOnly": 40
   },
   "stay": {
@@ -615,11 +615,11 @@
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 304
+        "count": 305
       },
       {
         "label": "1–3 days",
-        "count": 236
+        "count": 235
       },
       {
         "label": "3–7 days",
