@@ -372,10 +372,10 @@
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T17:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-23T09:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
