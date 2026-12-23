@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T13:12:51",
+  "generatedAt": "2026-12-23T14:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1013,
-    "bookingsObserved": 810,
+    "bookingsTracked": 1015,
+    "bookingsObserved": 812,
     "releasesObserved": 868,
-    "inCustody": 145,
-    "uniquePeople": 933
+    "inCustody": 147,
+    "uniquePeople": 935
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 4,
+      "booked": 6,
       "released": 8
     }
   ],
@@ -173,13 +173,13 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 180,
+      "count": 181,
       "pct": 5.7
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 159,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -219,16 +219,16 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 52,
-      "pct": 1.7
-    },
-    {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 50,
       "pct": 1.6
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 49,
+      "count": 50,
+      "pct": 1.6
+    },
+    {
+      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+      "count": 50,
       "pct": 1.6
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 216,
-      "pct": 21.3,
+      "count": 217,
+      "pct": 21.4,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 75,
-      "pct": 7.4,
+      "count": 76,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,25 +327,25 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1454,
-      "pct": 46.2,
+      "count": 1461,
+      "pct": 46.3,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 562,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 370,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
       "name": "BMC",
-      "count": 330,
+      "count": 331,
       "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
@@ -388,8 +388,8 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 161,
-      "pct": 15.9
+      "count": 162,
+      "pct": 16
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -398,7 +398,7 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 124,
+      "count": 125,
       "pct": 12.3
     },
     {
@@ -414,12 +414,12 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 42,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 38,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -485,8 +485,8 @@
     },
     {
       "name": "Dismissed",
-      "count": 140,
-      "pct": 6
+      "count": 142,
+      "pct": 6.1
     },
     {
       "name": "Amended",
@@ -501,7 +501,7 @@
     {
       "name": "Shuttle Release",
       "count": 50,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "Sanction Release",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 692,
-      "pct": 94.1
+      "count": 694,
+      "pct": 94.4
     },
     {
       "name": "SCRAM With Bail",
-      "count": 37,
-      "pct": 5
+      "count": 35,
+      "pct": 4.8
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 52.8,
+    "currentMedianDaysHeld": 52.5,
     "currentLongestDaysHeld": 1006.6
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 43,
+    "withBond": 103,
+    "noBond": 44,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16898000
+    "totalBond": 16874000
   },
   "chargesPerBooking": 3.1
 }

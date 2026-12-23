@@ -1,5 +1,151 @@
 [
   {
+    "id": "740943-20261223125500",
+    "nameNumber": "740943",
+    "name": "STOKES, JARRED BRANFORD",
+    "bookedAt": "2026-12-23T12:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-23T12:55:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 25000,
+    "charges": [
+      {
+        "description": "HARASSEMENT/THREATS TO KILL - FELONY",
+        "offenseDate": "2026-09-09T00:00:00",
+        "incident": "26-A05590",
+        "court": "SC",
+        "courtReference": "26-1-00621-29",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T14:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "256603-20261223115000",
+    "nameNumber": "256603",
+    "name": "CORNWELL, DEVIN WILLIAM",
+    "bookedAt": "2026-12-23T11:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-23T11:31:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMENT DVPA",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "HARASSMENT/PRIOR CON - FELONY",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "TAMPERING W WITNESS",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "INTERFERE W/REPORTING DOM VIOL",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2026-12-23T11:31:00",
+        "incident": "26-15057",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-10-02T00:00:00",
+        "incident": "25-B07367",
+        "court": "BMC",
+        "courtReference": "5A0458209",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T14:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "681280-20261223092200",
     "nameNumber": "681280",
     "name": "SIERRA-CRUZ, MIGUEL",
@@ -11794,7 +11940,7 @@
     "name": "SCHILLING, JACOB MILES",
     "bookedAt": "2026-12-02T20:20:00",
     "scheduledRelease": null,
-    "location": "P203",
+    "location": "P205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -25982,7 +26128,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 50000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI FELONY",
@@ -25990,9 +26136,9 @@
         "incident": null,
         "court": "SC",
         "courtReference": "26-1-00624-29",
-        "bailAmount": 50000,
-        "bailType": "SCRAM With Bail",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
@@ -26003,8 +26149,8 @@
         "court": "SC",
         "courtReference": "26-1-00624-29",
         "bailAmount": null,
-        "bailType": "SCRAM With Bail",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "WA STATE PATROL"
       },
