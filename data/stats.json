@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:35:26",
+  "generatedAt": "2026-12-22T18:11:34",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1007,
@@ -183,7 +183,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 155,
+      "count": 156,
       "pct": 5
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 103,
+      "count": 104,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1105,
-      "pct": 48.1
+      "count": 1112,
+      "pct": 48.5
     },
     {
       "name": "Sentence Complete Release",
-      "count": 243,
-      "pct": 10.6
+      "count": 238,
+      "pct": 10.4
     },
     {
       "name": "Declined To Prosecute",
@@ -480,8 +480,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 147,
-      "pct": 6.4
+      "count": 145,
+      "pct": 6.3
     },
     {
       "name": "Dismissed",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 701,
+      "count": 703,
       "pct": 94.2
     },
     {
@@ -639,14 +639,14 @@
       }
     ],
     "currentMedianDaysHeld": 51.7,
-    "currentLongestDaysHeld": 1005.7
+    "currentLongestDaysHeld": 1005.8
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 46,
+    "withBond": 106,
+    "noBond": 45,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 16990500
+    "totalBond": 16996500
   },
   "chargesPerBooking": 3.1
 }
