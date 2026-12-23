@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:11:22",
+  "generatedAt": "2026-12-22T17:35:26",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1007,
@@ -173,7 +173,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 178,
+      "count": 179,
       "pct": 5.7
     },
     {
@@ -264,16 +264,16 @@
   ],
   "topAgencies": [
     {
+      "name": "MOUNT VERNON POLICE DEPT",
+      "count": 216,
+      "pct": 21.5,
+      "label": "MOUNT VERNON POLICE DEPT"
+    },
+    {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 216,
       "pct": 21.5,
       "label": "SKAGIT COUNTY SHERIFF"
-    },
-    {
-      "name": "MOUNT VERNON POLICE DEPT",
-      "count": 215,
-      "pct": 21.4,
-      "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "WA STATE PATROL",
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 362,
+      "count": 363,
       "pct": 11.6,
       "label": "Mount Vernon Municipal Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 211,
-      "pct": 21
+      "count": 212,
+      "pct": 21.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 124,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "DUI CITATION ARREST",
@@ -460,13 +460,13 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1104,
-      "pct": 48.3
+      "count": 1105,
+      "pct": 48.1
     },
     {
       "name": "Sentence Complete Release",
-      "count": 236,
-      "pct": 10.3
+      "count": 243,
+      "pct": 10.6
     },
     {
       "name": "Declined To Prosecute",
@@ -547,13 +547,13 @@
     },
     {
       "name": "K",
-      "count": 16,
-      "pct": 11.4
+      "count": 15,
+      "pct": 10.7
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 6.4
+      "count": 10,
+      "pct": 7.1
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -589,13 +589,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 709,
-      "pct": 94.3
+      "count": 701,
+      "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
       "count": 37,
-      "pct": 4.9
+      "pct": 5
     },
     {
       "name": "Cash Only",
@@ -638,15 +638,15 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 51.6,
+    "currentMedianDaysHeld": 51.7,
     "currentLongestDaysHeld": 1005.7
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 45,
+    "withBond": 105,
+    "noBond": 46,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17006500
+    "totalBond": 16990500
   },
   "chargesPerBooking": 3.1
 }
