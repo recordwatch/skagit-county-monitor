@@ -29,7 +29,7 @@
     "name": "GARCIA, SANTIAGO JR",
     "bookedAt": "2026-12-22T15:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N203",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -79,17 +79,30 @@
     "bookedAt": "2026-12-22T14:45:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-22T14:10:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-22T14:10:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "20-1-00560-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-22T17:11:22",
     "releasedAt": null,
@@ -2520,7 +2533,7 @@
     "nameNumber": "300138",
     "name": "MUSTAIN, NICHOLAS ALEXANDER",
     "bookedAt": "2026-12-17T08:20:00",
-    "scheduledRelease": null,
+    "scheduledRelease": "2026-12-22T19:58:35",
     "location": "P107",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -5761,7 +5774,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 7500,
+    "bondTotal": 3500,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -5805,9 +5818,9 @@
         "incident": "24-A02004",
         "court": "AMC",
         "courtReference": "4A0211432",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -5817,9 +5830,9 @@
         "incident": "24-A04303",
         "court": "AMC",
         "courtReference": "4A0163661",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -35058,10 +35071,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-23T23:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-22T20:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
