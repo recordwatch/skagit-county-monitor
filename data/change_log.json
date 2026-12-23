@@ -1,5 +1,29 @@
 [
   {
+    "id": "91456-20261222142000",
+    "nameNumber": "91456",
+    "name": "BUCHANAN, MICKIE RYAN",
+    "bookedAt": "2026-12-22T14:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T16:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "511593-20261222115000",
     "nameNumber": "511593",
     "name": "CHABOT, PHILLIP LYLE",
@@ -1996,7 +2020,7 @@
     "name": "DICKERSON, MONTRELL LAMONT",
     "bookedAt": "2026-12-17T18:10:00",
     "scheduledRelease": null,
-    "location": "P208",
+    "location": "K207",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
