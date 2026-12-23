@@ -1,5 +1,54 @@
 [
   {
+    "id": "315069-20261223025000",
+    "nameNumber": "315069",
+    "name": "LEDING, JASON LOUIS",
+    "bookedAt": "2026-12-23T02:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-23T02:19:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "BUY/SELL VEH W/ALTERED SERIAL NUMBER",
+        "offenseDate": "2026-06-17T00:00:00",
+        "incident": "26-B04420",
+        "court": "BMC",
+        "courtReference": "6A0336282",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "TRIP PERMIT VIOLATION",
+        "offenseDate": "2026-06-17T00:00:00",
+        "incident": "26-B04420",
+        "court": "BMC",
+        "courtReference": "6A0336282",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T04:11:24",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "253862-20261223012500",
     "nameNumber": "253862",
     "name": "LOPEZ, ESPERANZA RENEE MARIE",
@@ -107,7 +156,7 @@
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": "2026-12-22T23:56:00",
+        "arrestDate": "2026-12-22T23:52:00",
         "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }

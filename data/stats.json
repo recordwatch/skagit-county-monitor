@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T03:11:22",
+  "generatedAt": "2026-12-23T04:11:24",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1011,
-    "bookingsObserved": 808,
+    "bookingsTracked": 1012,
+    "bookingsObserved": 809,
     "releasesObserved": 860,
-    "inCustody": 151,
-    "uniquePeople": 931
+    "inCustody": 152,
+    "uniquePeople": 932
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 35,
-      "pct": 3.5,
+      "count": 36,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1450,
-      "pct": 46.2,
+      "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 328,
-      "pct": 10.4,
+      "count": 330,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 158,
-      "pct": 15.6
+      "count": 159,
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 712,
+      "count": 714,
       "pct": 94.3
     },
     {
@@ -638,15 +638,15 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 50.7,
-    "currentLongestDaysHeld": 1006.1
+    "currentMedianDaysHeld": 50.2,
+    "currentLongestDaysHeld": 1006.2
   },
   "bond": {
-    "withBond": 109,
+    "withBond": 110,
     "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17004000
+    "totalBond": 17006000
   },
   "chargesPerBooking": 3.1
 }
