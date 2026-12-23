@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:11:22",
+  "generatedAt": "2026-12-23T15:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1015,
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 104,
+      "count": 105,
       "pct": 3.3
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "RECKLESS DRIVING",
       "count": 71,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
@@ -222,13 +222,13 @@
       "pct": 1.6
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
       "count": 50,
       "pct": 1.6
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 50,
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 49,
       "pct": 1.6
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1461,
+      "count": 1462,
       "pct": 46.3,
       "label": "Skagit County Superior Court"
     },
@@ -460,18 +460,18 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1132,
-      "pct": 48.7
+      "count": 1133,
+      "pct": 48.6
     },
     {
       "name": "Sentence Complete Release",
       "count": 239,
-      "pct": 10.3
+      "pct": 10.2
     },
     {
       "name": "Declined To Prosecute",
-      "count": 179,
-      "pct": 7.7
+      "count": 184,
+      "pct": 7.9
     },
     {
       "name": "Dept Of Corrections Release",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 13,
-      "pct": 9.6
+      "count": 12,
+      "pct": 8.9
     },
     {
       "name": "K",
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 6.7
+      "count": 10,
+      "pct": 7.4
     },
     {
       "name": "MALE INMATE WORKER (E103)",
@@ -638,7 +638,7 @@
         "count": 57
       }
     ],
-    "currentMedianDaysHeld": 52.5,
+    "currentMedianDaysHeld": 52.6,
     "currentLongestDaysHeld": 1006.6
   },
   "bond": {
