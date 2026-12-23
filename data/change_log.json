@@ -917,7 +917,7 @@
     "name": "CRISE, JUSTIN THOMAS",
     "bookedAt": "2026-12-21T15:00:00",
     "scheduledRelease": null,
-    "location": "N108",
+    "location": "Q201",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -2960,10 +2960,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T09:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-23T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -44748,7 +44748,7 @@
     "name": "MARTINEZ, CHRISTOPHER GABRIEL",
     "bookedAt": "2026-10-06T20:50:00",
     "scheduledRelease": null,
-    "location": "M101",
+    "location": null,
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
