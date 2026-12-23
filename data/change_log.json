@@ -5,14 +5,14 @@
     "name": "LEDING, JASON LOUIS",
     "bookedAt": "2026-12-23T02:50:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "location": "N204",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-23T02:19:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": 2000,
@@ -27,7 +27,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       },
       {
         "description": "TRIP PERMIT VIOLATION",
@@ -39,7 +39,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -54,7 +54,7 @@
     "name": "LOPEZ, ESPERANZA RENEE MARIE",
     "bookedAt": "2026-12-23T01:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J206",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -79,7 +79,7 @@
         "agency": "ANACORTES POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2026-12-23T00:55:00",
         "incident": "26-A07689",
         "court": "AMC",
@@ -367,7 +367,7 @@
         "courtReference": "20-1-00560-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
@@ -2955,7 +2955,7 @@
         "courtReference": "DOC 25-1-00411-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Dept Of Corrections Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
