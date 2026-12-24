@@ -1,5 +1,29 @@
 [
   {
+    "id": "708087-20261223163800",
+    "nameNumber": "708087",
+    "name": "LOZANO-ALVARADO, LUIS ALBERTO",
+    "bookedAt": "2026-12-23T16:38:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T18:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "457379-20261223155000",
     "nameNumber": "457379",
     "name": "DUNAWAY, LARS RAY",
