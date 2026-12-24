@@ -1,5 +1,42 @@
 [
   {
+    "id": "306724-20261224011500",
+    "nameNumber": "306724",
+    "name": "MORGAN, DANIEL LEE",
+    "bookedAt": "2026-12-24T01:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-24T00:31:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "HIT AND RUN ACCIDENT/INJURY-FELONY",
+        "offenseDate": "2026-06-29T00:00:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "26-1-00360-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "708087-20261223163800",
     "nameNumber": "708087",
     "name": "LOZANO-ALVARADO, LUIS ALBERTO",
