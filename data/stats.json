@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:11:16",
+  "generatedAt": "2026-12-23T17:42:57",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1017,
@@ -229,7 +229,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 49,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1467,
+      "count": 1468,
       "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
