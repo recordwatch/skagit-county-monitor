@@ -5,7 +5,7 @@
     "name": "STOKES, JARRED BRANFORD",
     "bookedAt": "2026-12-23T12:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -42,7 +42,7 @@
     "name": "CORNWELL, DEVIN WILLIAM",
     "bookedAt": "2026-12-23T11:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -601,7 +601,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 250000,
     "charges": [
       {
         "description": "ROBBERY 1ST/DEADLY WEAPON",
@@ -609,8 +609,8 @@
         "incident": "26-15153",
         "court": "SC",
         "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 250000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -620,9 +620,21 @@
         "offenseDate": "2026-12-21T00:00:00",
         "incident": "26-15153",
         "court": "SC",
+        "courtReference": "26-1-00696-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "KIDNAPPING 1ST DEG -BOD INJRY",
+        "offenseDate": "2026-12-21T00:00:00",
+        "incident": "26-15153",
+        "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -634,19 +646,7 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": "Declined To Prosecute",
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SKAGIT COUNTY SHERIFF"
-      },
-      {
-        "description": "KIDNAPPING 1ST DEG -BOD INJRY",
-        "offenseDate": "2026-12-21T00:00:00",
-        "incident": "26-15153",
-        "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -664,14 +664,38 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "KIDNAPPING 1ST DEG -BOD INJRY",
+        "description": "KIDNAPPING 1ST DEG",
         "offenseDate": "2026-12-21T00:00:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00696-29",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": "Declined To Prosecute",
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "KIDNAPPING 1ST DEG",
+        "offenseDate": "2026-12-21T00:00:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "26-1-00696-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 1ST FIREARM/DEADLY WEAPON",
+        "offenseDate": "2026-12-21T00:00:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "26-1-00696-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -855,7 +879,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 3500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -863,9 +887,9 @@
         "incident": "26-15178",
         "court": "SC",
         "courtReference": "26-1-00693-29",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -876,8 +900,8 @@
         "court": "SC",
         "courtReference": "26-1-00693-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -887,9 +911,9 @@
         "incident": "26-W00053",
         "court": "SWMC",
         "courtReference": "6A0067605",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -900,8 +924,8 @@
         "court": "SWMC",
         "courtReference": "6A0067605",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1918,7 +1942,7 @@
     "name": "WYNN, BRANDON MAKEL",
     "bookedAt": "2026-12-20T01:05:00",
     "scheduledRelease": null,
-    "location": "J101",
+    "location": "N106",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
