@@ -1,5 +1,91 @@
 [
   {
+    "id": "745182-20261224141000",
+    "nameNumber": "745182",
+    "name": "ATDAYEV, ARSLAN",
+    "bookedAt": "2026-12-24T14:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-24T13:34:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-24T13:41:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01096678",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "51194-20261224135500",
+    "nameNumber": "51194",
+    "name": "WALDEN, JEFFREY LEE",
+    "bookedAt": "2026-12-24T13:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-24T12:44:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 1ST DEGREE",
+        "offenseDate": "2026-12-21T09:09:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMENT",
+        "offenseDate": "2026-12-21T09:09:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "599491-20261224114500",
     "nameNumber": "599491",
     "name": "DELEON-QUINTERO, STEPHANY",
@@ -320,16 +406,16 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ASSAULT 2ND DVPA",
         "offenseDate": "2026-12-23T13:29:00",
         "incident": "26-M18582",
         "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
+        "courtReference": "26-1-00698-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -339,9 +425,9 @@
         "offenseDate": "2026-12-23T13:29:00",
         "incident": "26-M18582",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00698-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -351,9 +437,9 @@
         "offenseDate": "2026-12-23T13:29:00",
         "incident": "26-M18582",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00698-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -365,8 +451,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -393,7 +479,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 25000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "HARASSEMENT/THREATS TO KILL - FELONY",
@@ -401,7 +487,7 @@
         "incident": "26-A05590",
         "court": "SC",
         "courtReference": "26-1-00621-29",
-        "bailAmount": 25000,
+        "bailAmount": 10000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",

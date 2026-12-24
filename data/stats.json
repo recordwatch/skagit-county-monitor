@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T14:11:30",
+  "generatedAt": "2026-12-24T15:11:19",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1021,
-    "bookingsObserved": 818,
+    "bookingsTracked": 1023,
+    "bookingsObserved": 820,
     "releasesObserved": 876,
-    "inCustody": 145,
-    "uniquePeople": 940
+    "inCustody": 147,
+    "uniquePeople": 942
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 3,
+      "booked": 5,
       "released": 5
     }
   ],
@@ -198,7 +198,7 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 73,
+      "count": 74,
       "pct": 2.3
     },
     {
@@ -264,21 +264,21 @@
   ],
   "topAgencies": [
     {
-      "name": "MOUNT VERNON POLICE DEPT",
-      "count": 220,
-      "pct": 21.6,
-      "label": "MOUNT VERNON POLICE DEPT"
-    },
-    {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 219,
+      "count": 220,
       "pct": 21.5,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
+      "name": "MOUNT VERNON POLICE DEPT",
+      "count": 220,
+      "pct": 21.5,
+      "label": "MOUNT VERNON POLICE DEPT"
+    },
+    {
       "name": "WA STATE PATROL",
-      "count": 153,
-      "pct": 15,
+      "count": 154,
+      "pct": 15.1,
       "label": "WA STATE PATROL"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 76,
-      "pct": 7.5,
+      "pct": 7.4,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1473,
+      "count": 1475,
       "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 566,
+      "count": 567,
       "pct": 17.8,
       "label": "Skagit County District Court"
     },
@@ -383,12 +383,12 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 217,
+      "count": 218,
       "pct": 21.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 164,
+      "count": 165,
       "pct": 16.1
     },
     {
@@ -399,7 +399,7 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 126,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "DUI CITATION ARREST",
@@ -409,7 +409,7 @@
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 74,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -470,7 +470,7 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 188,
+      "count": 189,
       "pct": 8
     },
     {
@@ -486,7 +486,7 @@
     {
       "name": "Dismissed",
       "count": 142,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "Amended",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 715,
+      "count": 720,
       "pct": 94.6
     },
     {
@@ -638,15 +638,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 53.5,
+    "currentMedianDaysHeld": 52.2,
     "currentLongestDaysHeld": 1007.6
   },
   "bond": {
-    "withBond": 103,
+    "withBond": 105,
     "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17633500
+    "totalBond": 17624500
   },
   "chargesPerBooking": 3.1
 }
