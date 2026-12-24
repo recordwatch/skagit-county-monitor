@@ -62,7 +62,7 @@
         "courtReference": "6A0392087",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -16202,10 +16202,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T11:11:13",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-24T10:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
