@@ -1,5 +1,90 @@
 [
   {
+    "id": "457379-20261223155000",
+    "nameNumber": "457379",
+    "name": "DUNAWAY, LARS RAY",
+    "bookedAt": "2026-12-23T15:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T17:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "280298-20261223143500",
+    "nameNumber": "280298",
+    "name": "CLARK, CARL LEE",
+    "bookedAt": "2026-12-23T14:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-23T13:42:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DVPA",
+        "offenseDate": "2026-12-23T13:29:00",
+        "incident": "26-M18582",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMENT DVPA",
+        "offenseDate": "2026-12-23T13:29:00",
+        "incident": "26-M18582",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMENT DVPA",
+        "offenseDate": "2026-12-23T13:29:00",
+        "incident": "26-M18582",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T17:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "740943-20261223125500",
     "nameNumber": "740943",
     "name": "STOKES, JARRED BRANFORD",
@@ -930,10 +1015,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T02:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-23T17:11:16",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -989,7 +1074,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 500000,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -997,9 +1082,9 @@
         "incident": "26-15153",
         "court": "SC",
         "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailAmount": 500000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1010,8 +1095,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1020,9 +1105,9 @@
         "offenseDate": "2026-12-21T12:45:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1032,9 +1117,9 @@
         "offenseDate": "2026-12-21T12:45:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1044,9 +1129,9 @@
         "offenseDate": "2026-12-21T09:09:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1056,9 +1141,9 @@
         "offenseDate": "2026-12-21T09:09:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1070,8 +1155,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1080,9 +1165,9 @@
         "offenseDate": "2026-12-21T09:09:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1092,9 +1177,21 @@
         "offenseDate": "2026-12-21T09:09:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00695-29",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ROBBERY 1ST DEGREE",
+        "offenseDate": "2026-12-21T09:09:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "26-1-00695-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1106,20 +1203,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
-        "arrestType": "INVESTIGATIVE HOLD",
-        "agency": "SKAGIT COUNTY SHERIFF"
-      },
-      {
-        "description": "ROBBERY 1ST DEGREE",
-        "offenseDate": "2026-12-21T09:09:00",
-        "incident": "26-15153",
-        "court": "SC",
-        "courtReference": "INV",
-        "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1130,8 +1215,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1142,8 +1227,8 @@
         "court": "SC",
         "courtReference": "INV",
         "bailAmount": null,
-        "bailType": null,
-        "disposition": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -53298,10 +53383,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-23T17:11:16",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
