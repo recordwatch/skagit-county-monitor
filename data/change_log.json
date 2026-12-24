@@ -39,7 +39,7 @@
   {
     "id": "745153-20261224004400",
     "nameNumber": "745153",
-    "name": "PARISO, LEON",
+    "name": "APARICIO-RAMON, LEON",
     "bookedAt": "2026-12-24T00:44:00",
     "scheduledRelease": null,
     "location": null,
@@ -52,7 +52,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -60,8 +60,8 @@
         "incident": "26-15256",
         "court": "DC",
         "courtReference": "6A0392087",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1832,7 +1832,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DISORDERLY CONDUCT ABUSIVE LANGUAGE",
@@ -1876,9 +1876,9 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "CLARK 5A0069065",
-        "bailAmount": 2500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": "Pending Transport",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Shuttle Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
