@@ -42,10 +42,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T18:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-23T21:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -54,12 +54,12 @@
     "name": "DUNAWAY, LARS RAY",
     "bookedAt": "2026-12-23T15:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J203",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
       {
-        "arrestDate": "2026-12-23T18:34:41",
+        "arrestDate": "2026-12-23T11:54:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -2541,7 +2541,7 @@
     "name": "WOLFE, DAWN ASHLEE",
     "bookedAt": "2026-12-18T19:35:00",
     "scheduledRelease": null,
-    "location": "J210",
+    "location": "R207",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
