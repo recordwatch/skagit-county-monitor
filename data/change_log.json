@@ -67,10 +67,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T03:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-24T11:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -686,7 +686,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -694,9 +694,9 @@
         "incident": "25-M11100",
         "court": "MVMC",
         "courtReference": "5A0505353",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -2649,7 +2649,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 15000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY DVPA",
@@ -2657,9 +2657,9 @@
         "incident": "26-15060",
         "court": "SC",
         "courtReference": "26-1-00691-29",
-        "bailAmount": 15000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -2670,8 +2670,8 @@
         "court": "SC",
         "courtReference": "26-1-00691-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -2682,8 +2682,8 @@
         "court": "SC",
         "courtReference": "26-1-00691-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
