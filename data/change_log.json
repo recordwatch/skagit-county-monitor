@@ -138,7 +138,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "KIDNAPPING 1ST DEG",
@@ -160,6 +160,30 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ROBBERY 2ND DEGREE",
+        "offenseDate": "2026-10-13T00:00:00",
+        "incident": "26-SP1614",
+        "court": "SC",
+        "courtReference": "26-1-00575-29",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-10-13T00:00:00",
+        "incident": "26-SP1614",
+        "court": "SC",
+        "courtReference": "26-1-00575-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1883,10 +1907,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T16:11:24",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-24T09:11:30",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -16141,10 +16165,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T11:11:13",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-24T09:11:30",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -16173,7 +16197,7 @@
         "courtReference": "3A0130193",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "DUI COMMITMENT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
