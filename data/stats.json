@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T15:11:19",
+  "generatedAt": "2026-12-24T16:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1023,
     "bookingsObserved": 820,
-    "releasesObserved": 876,
-    "inCustody": 147,
+    "releasesObserved": 877,
+    "inCustody": 146,
     "uniquePeople": 942
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-24",
       "booked": 5,
-      "released": 5
+      "released": 6
     }
   ],
   "topCharges": [
@@ -208,13 +208,13 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION-DV",
-      "count": 57,
+      "count": 58,
       "pct": 1.8
     },
     {
       "name": "RESISTING ARREST",
-      "count": 55,
-      "pct": 1.7
+      "count": 56,
+      "pct": 1.8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1475,
+      "count": 1478,
       "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 11,
-      "pct": 8.2
+      "count": 12,
+      "pct": 9
     },
     {
       "name": "K",
@@ -582,14 +582,14 @@
     },
     {
       "name": "R",
-      "count": 12,
-      "pct": 9
+      "count": 11,
+      "pct": 8.2
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 720,
+      "count": 723,
       "pct": 94.6
     },
     {
@@ -605,11 +605,11 @@
   ],
   "releaseSources": {
     "official": 866,
-    "observed": 10,
+    "observed": 11,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 873,
+    "releasedCount": 874,
     "medianDays": 1.6,
     "meanDays": 22.8,
     "buckets": [
@@ -623,7 +623,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 77
+        "count": 78
       },
       {
         "label": "1–4 weeks",
@@ -638,15 +638,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 52.2,
-    "currentLongestDaysHeld": 1007.6
+    "currentMedianDaysHeld": 52.9,
+    "currentLongestDaysHeld": 1007.7
   },
   "bond": {
     "withBond": 105,
-    "noBond": 42,
+    "noBond": 41,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17624500
+    "totalBond": 17674500
   },
   "chargesPerBooking": 3.1
 }

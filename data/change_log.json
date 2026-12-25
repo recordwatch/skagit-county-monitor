@@ -91,7 +91,7 @@
     "name": "DELEON-QUINTERO, STEPHANY",
     "bookedAt": "2026-12-24T11:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J105",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -516,7 +516,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 1000,
+    "bondTotal": 51000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
@@ -535,7 +535,7 @@
         "offenseDate": "2026-12-23T11:31:00",
         "incident": "26-15057",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "24-1-00612-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -597,6 +597,42 @@
         "court": "BMC",
         "courtReference": "5A0458209",
         "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "BURGLARY 2ND DEGREE",
+        "offenseDate": "2024-08-10T00:00:00",
+        "incident": "24-10099",
+        "court": "SC",
+        "courtReference": "24-1-00612-29",
+        "bailAmount": 50000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION-DV",
+        "offenseDate": "2024-08-10T00:00:00",
+        "incident": "24-10099",
+        "court": "SC",
+        "courtReference": "24-1-00612-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2024-08-10T00:00:00",
+        "incident": "24-10099",
+        "court": "SC",
+        "courtReference": "24-1-00612-29",
+        "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -2883,10 +2919,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T23:11:33",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-24T16:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
