@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T20:11:20",
+  "generatedAt": "2026-12-24T21:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1023,
-    "bookingsObserved": 820,
+    "bookingsTracked": 1024,
+    "bookingsObserved": 821,
     "releasesObserved": 878,
-    "inCustody": 145,
-    "uniquePeople": 942
+    "inCustody": 146,
+    "uniquePeople": 943
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 5,
+      "booked": 6,
       "released": 7
     }
   ],
@@ -264,16 +264,16 @@
   ],
   "topAgencies": [
     {
+      "name": "MOUNT VERNON POLICE DEPT",
+      "count": 221,
+      "pct": 21.6,
+      "label": "MOUNT VERNON POLICE DEPT"
+    },
+    {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 220,
       "pct": 21.5,
       "label": "SKAGIT COUNTY SHERIFF"
-    },
-    {
-      "name": "MOUNT VERNON POLICE DEPT",
-      "count": 220,
-      "pct": 21.5,
-      "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "WA STATE PATROL",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1481,
+      "count": 1485,
       "pct": 46.5,
       "label": "Skagit County Superior Court"
     },
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 372,
+      "count": 374,
       "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
@@ -358,7 +358,7 @@
     {
       "name": "AMC",
       "count": 145,
-      "pct": 4.6,
+      "pct": 4.5,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -394,12 +394,12 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 159,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 126,
-      "pct": 12.3
+      "count": 127,
+      "pct": 12.4
     },
     {
       "name": "DUI CITATION ARREST",
@@ -589,7 +589,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 731,
+      "count": 737,
       "pct": 94.7
     },
     {
@@ -638,15 +638,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 53.8,
-    "currentLongestDaysHeld": 1007.8
+    "currentMedianDaysHeld": 53.1,
+    "currentLongestDaysHeld": 1007.9
   },
   "bond": {
-    "withBond": 104,
+    "withBond": 105,
     "noBond": 41,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17773500
+    "totalBond": 17824500
   },
   "chargesPerBooking": 3.1
 }

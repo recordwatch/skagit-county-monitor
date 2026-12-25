@@ -1,5 +1,102 @@
 [
   {
+    "id": "636241-20261224193000",
+    "nameNumber": "636241",
+    "name": "SERRANO-NAVA, JONATHAN JANDEL",
+    "bookedAt": "2026-12-24T19:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-24T19:05:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 51000,
+    "charges": [
+      {
+        "description": "VEHICLE ASSAULT-RECKLESS",
+        "offenseDate": "2026-02-22T00:00:00",
+        "incident": "26-M02550",
+        "court": "SC",
+        "courtReference": "26-1-00658-29",
+        "bailAmount": 50000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 3RD - BODILY HARM BY WEAPON",
+        "offenseDate": "2026-02-22T00:00:00",
+        "incident": "26-M02550",
+        "court": "SC",
+        "courtReference": "26-1-00658-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSS FIREARMS MINOR W/O ADULT",
+        "offenseDate": "2026-02-22T00:00:00",
+        "incident": "26-M02550",
+        "court": "SC",
+        "courtReference": "26-1-00658-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ALTERING INDENTIFYING MARKS",
+        "offenseDate": "2026-02-22T00:00:00",
+        "incident": "26-M02550",
+        "court": "SC",
+        "courtReference": "26-1-00658-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CARRY CONCEALED PISTOL W/OUT PERMIT",
+        "offenseDate": "2026-12-24T19:05:00",
+        "incident": "26-M18636",
+        "court": "MVMC",
+        "courtReference": "6A0426451",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "PISTOL POSSESSION 18-20YO VIOL",
+        "offenseDate": "2026-12-24T19:05:00",
+        "incident": "26-M18636",
+        "court": "MVMC",
+        "courtReference": "6A0426451",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T21:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "745182-20261224141000",
     "nameNumber": "745182",
     "name": "ATDAYEV, ARSLAN",
