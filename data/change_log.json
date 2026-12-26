@@ -2868,10 +2868,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T18:10:51",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-25T21:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
