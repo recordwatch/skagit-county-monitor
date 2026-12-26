@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:11:20",
+  "generatedAt": "2026-12-26T07:06:39",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1027,
@@ -599,8 +599,8 @@
     }
   ],
   "releaseSources": {
-    "official": 875,
-    "observed": 6,
+    "official": 876,
+    "observed": 5,
     "reportOnly": 40
   },
   "stay": {
