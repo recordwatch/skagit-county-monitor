@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:11:21",
+  "generatedAt": "2026-12-26T15:26:40",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1029,
@@ -528,7 +528,7 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
@@ -542,43 +542,43 @@
     },
     {
       "name": "J",
-      "count": 12,
-      "pct": 8.8
+      "count": 13,
+      "pct": 9.4
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "MALE WORK RELEASE (E102)",
-      "count": 12,
-      "pct": 8.8
+      "count": 11,
+      "pct": 8
     },
     {
       "name": "N",
       "count": 16,
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "P",
       "count": 23,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "Q",
-      "count": 22,
-      "pct": 16.1
+      "count": 23,
+      "pct": 16.7
     },
     {
       "name": "R",
       "count": 10,
-      "pct": 7.3
+      "pct": 7.2
     }
   ],
   "bailTypes": [
