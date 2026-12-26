@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T12:11:23",
+  "generatedAt": "2026-12-26T13:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1027,
-    "bookingsObserved": 824,
+    "bookingsTracked": 1028,
+    "bookingsObserved": 825,
     "releasesObserved": 881,
-    "inCustody": 146,
+    "inCustody": 147,
     "uniquePeople": 945
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -198,7 +198,7 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 74,
+      "count": 75,
       "pct": 2.3
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 222,
-      "pct": 21.6,
+      "count": 223,
+      "pct": 21.7,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "BURLINGTON POLICE DEPT",
       "count": 134,
-      "pct": 13.1,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 375,
+      "count": 376,
       "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 160,
-      "pct": 15.6
+      "count": 161,
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 743,
+      "count": 744,
       "pct": 94.8
     },
     {
@@ -633,15 +633,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 53.5,
-    "currentLongestDaysHeld": 1009.5
+    "currentMedianDaysHeld": 53,
+    "currentLongestDaysHeld": 1009.6
   },
   "bond": {
-    "withBond": 108,
+    "withBond": 109,
     "noBond": 38,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17838500
+    "totalBond": 17841000
   },
   "chargesPerBooking": 3.1
 }

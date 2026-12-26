@@ -1,5 +1,42 @@
 [
   {
+    "id": "536523-20261226120800",
+    "nameNumber": "536523",
+    "name": "JACKSON, MAURICE JR",
+    "bookedAt": "2026-12-26T12:08:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-26T11:29:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-06-10T00:00:00",
+        "incident": "26-M08336",
+        "court": "MVMC",
+        "courtReference": "6A0328956",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T13:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "529442-20261225224000",
     "nameNumber": "529442",
     "name": "FEELY, THOMAS JOSEPH",
