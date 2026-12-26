@@ -42,7 +42,7 @@
     "name": "JACKSON, MAURICE JR",
     "bookedAt": "2026-12-26T12:08:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -116,10 +116,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-26T00:11:35",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-26T15:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
