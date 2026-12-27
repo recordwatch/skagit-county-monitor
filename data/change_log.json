@@ -1,5 +1,29 @@
 [
   {
+    "id": "626643-20261227121500",
+    "nameNumber": "626643",
+    "name": "AUSTIN, MARC KEITH",
+    "bookedAt": "2026-12-27T12:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T13:11:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "293861-20261227032500",
     "nameNumber": "293861",
     "name": "GARCIA-PADILLA, ALAN JOSE",
