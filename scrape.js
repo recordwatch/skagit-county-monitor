@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchRoster, fetchReleaseReport, bookingId } from './scrapers/skagit.js';
+import { fetchRoster, fetchReleaseReport, bookingId, isLocalIso } from './scrapers/skagit.js';
 import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
@@ -256,7 +256,15 @@ async function run() {
   // incarceration time (the same id). Fall back to the scrape where they
   // went missing, and retry the match on later runs.
   const report = await fetchReleaseReport();
-  const reportById = new Map(report.people.filter(p => p.releasedAt).map(p => [p.id, p]));
+  // Only a time that parses counts: a row showing "Pending" or a bare date is
+  // left out (logged), so it can't be stored as official, and a report-only
+  // booking is added once its time parses.
+  for (const p of report.people) {
+    if (p.releasedAt && !isLocalIso(p.releasedAt)) {
+      console.log(`  RELEASE TIME UNREADABLE: ${p.id} shows ${JSON.stringify(p.releasedAt)}; not used until it parses`);
+    }
+  }
+  const reportById = new Map(report.people.filter(p => isLocalIso(p.releasedAt)).map(p => [p.id, p]));
   // A corrected booking keeps its original id, but the report uses the
   // county's current time, so also look it up by the id that time gives.
   const reportFor = entry =>

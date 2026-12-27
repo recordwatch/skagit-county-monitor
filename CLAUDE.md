@@ -61,7 +61,13 @@ roster, tracks bookings and releases, and serves a static site.
   address and `data/` is public.
 - Release: `releaseSource: 'official'` when the release report lists the
   same id, else `'observed'` (scrape time); retried for 3 days because the
-  report only updates at 6 a.m.
+  report only updates at 6 a.m. Only a release time that is a real time
+  (`isLocalIso()` in `scrapers/skagit.js`: right shape and every part in
+  range) counts, because `toLocalIso()` returns the county's raw text when
+  it can't parse it (fixed 2026-12-27; before, "Pending" would have been
+  stored as an official time; 0 bad values in the data then). A report row
+  with an unreadable time is logged as `RELEASE TIME UNREADABLE` and ignored
+  until it parses, so a report-only booking is added later.
 - Bookings that start and end between two runs never reach the roster; the
   release report still lists them, so they're added with
   `fromReleaseReport: true` (no dispositions on those charges).
