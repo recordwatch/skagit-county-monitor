@@ -213,3 +213,51 @@ test('someone simply still in custody: no REAPPEARED line, no releaseReversals',
   assert.doesNotMatch(r.out, /REAPPEARED/);
   assert.equal(r.after.some(e => 'releaseReversals' in e), false);
 });
+
+// ── Release times: only a time that parses is official ───────────────────────
+
+const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
+const BAD_TIMES = { blank: '', pending: 'Pending', 'date only': '12/09/26', 'out of range': '25:99:00 12/09/26', garbage: 'N/A' };
+
+test('release report with an unparseable release time: release is observed at our scrape time, never official', () => {
+  for (const [label, value] of Object.entries(BAD_TIMES)) {
+    const r = scrapeWith(3, page(people(1, 2)), { releasesHtml: page([{ ...person(3), releasedAt: value }], 'release') });
+    assert.equal(r.code, 0, `${label}: ${r.out}`);
+    const e = r.after.find(x => x.nameNumber === person(3).num);
+    assert.equal(e.status, 'released', label);
+    assert.equal(e.releaseSource, 'observed', `${label}: labeled ${e.releaseSource} with releasedAt ${JSON.stringify(e.releasedAt)}`);
+    assert.match(e.releasedAt, ISO, label);
+  }
+});
+
+test('earlier observed release, report now shows an unparseable time: stays observed', () => {
+  const r = scrapeWith(3, page(people(1, 2)), {
+    releasesHtml: page([{ ...person(3), releasedAt: 'Pending' }], 'release'),
+    edit: log => log.map((e, i) => i === 2 ? { ...e, status: 'released', releasedAt: '2026-12-26T09:00:00', releaseSource: 'observed' } : e),
+  });
+  assert.equal(r.code, 0, r.out);
+  const e = r.after.find(x => x.nameNumber === person(3).num);
+  assert.equal(e.releaseSource, 'observed', `releasedAt ${JSON.stringify(e.releasedAt)}`);
+  assert.equal(e.releasedAt, '2026-12-26T09:00:00');
+});
+
+test('report-only booking with an unparseable time: not stored as official', () => {
+  const r = scrapeWith(2, page(people(1, 2)), { releasesHtml: page([{ ...person(9), releasedAt: 'Pending' }], 'release') });
+  assert.equal(r.code, 0, r.out);
+  const bad = r.after.filter(e => e.releaseSource === 'official' && !ISO.test(e.releasedAt || ''));
+  assert.deepEqual(bad.map(e => [e.id, e.releasedAt]), []);
+});
+
+test('a good release time is still official (control)', () => {
+  const r = scrapeWith(3, page(people(1, 2)), { releasesHtml: page([person(3)], 'release') });
+  const e = r.after.find(x => x.nameNumber === person(3).num);
+  assert.equal(e.releaseSource, 'official');
+  assert.equal(e.releasedAt, '2026-12-09T09:30:00');
+});
+
+test('isLocalIso: only a real time in range passes', async () => {
+  const { isLocalIso } = await import('../scrapers/skagit.js');
+  for (const ok of ['2026-12-09T09:30:00', '2026-12-31T23:59:59', '2028-02-29T00:00:00']) assert.equal(isLocalIso(ok), true, ok);
+  for (const bad of [null, undefined, '', 'Pending', '12/09/26', '2026-12-09T25:99:00', '2026-12-09T24:00:00',
+    '2026-02-30T09:00:00', '2026-13-01T09:00:00', '2026-12-09', ' 2026-12-09T09:30:00']) assert.equal(isLocalIso(bad), false, String(bad));
+});

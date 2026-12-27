@@ -59,6 +59,19 @@ export function toLocalIso(text) {
   return `20${yy}-${mo}-${dd}T${hh}:${mi}:${ss}`;
 }
 
+// True only for a real local time, YYYY-MM-DDTHH:MM:SS with every part in
+// range. toLocalIso() returns the county's raw text when it can't parse it
+// ("Pending", a bare date), and the shape alone lets "25:99:00" through, so
+// a release is labeled official only when this says yes (added 2026-12-27).
+export function isLocalIso(text) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})$/.exec(text || '');
+  if (!m) return false;
+  const [y, mo, d, h, mi, s] = m.slice(1).map(Number);
+  const day = new Date(Date.UTC(y, mo - 1, d));
+  return day.getUTCFullYear() === y && day.getUTCMonth() === mo - 1 && day.getUTCDate() === d &&
+    h <= 23 && mi <= 59 && s <= 59;
+}
+
 // "Name Number" is a per-person number (it's also the VINE offender ID), so
 // a booking is identified by name number + incarceration time.
 export function bookingId(nameNumber, bookedAt) {
