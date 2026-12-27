@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T14:11:21",
+  "generatedAt": "2026-12-27T15:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1033,
-    "bookingsObserved": 830,
+    "bookingsTracked": 1034,
+    "bookingsObserved": 831,
     "releasesObserved": 883,
-    "inCustody": 150,
+    "inCustody": 151,
     "uniquePeople": 950
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -169,7 +169,7 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 207,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 106,
+      "count": 107,
       "pct": 3.3
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 52,
-      "pct": 1.6
+      "count": 53,
+      "pct": 1.7
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 224,
-      "pct": 21.7,
+      "count": 225,
+      "pct": 21.8,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 223,
-      "pct": 21.6,
+      "count": 224,
+      "pct": 21.7,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -333,13 +333,13 @@
     },
     {
       "name": "DC",
-      "count": 575,
+      "count": 576,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 378,
+      "count": 379,
       "pct": 11.8,
       "label": "Mount Vernon Municipal Court"
     },
@@ -358,7 +358,7 @@
     {
       "name": "AMC",
       "count": 146,
-      "pct": 4.6,
+      "pct": 4.5,
       "label": "Anacortes Municipal Court"
     },
     {
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 220,
-      "pct": 21.3
+      "count": 222,
+      "pct": 21.5
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -584,13 +584,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 745,
+      "count": 746,
       "pct": 94.8
     },
     {
       "name": "SCRAM With Bail",
       "count": 35,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "Cash Only",
@@ -637,11 +637,11 @@
     "currentLongestDaysHeld": 1010.6
   },
   "bond": {
-    "withBond": 111,
+    "withBond": 112,
     "noBond": 39,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17843000
+    "totalBond": 17844000
   },
   "chargesPerBooking": 3.1
 }
