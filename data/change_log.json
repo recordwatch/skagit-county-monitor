@@ -9695,10 +9695,10 @@
         "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T20:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-26T17:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
