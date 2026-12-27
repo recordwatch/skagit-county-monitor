@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T05:11:20",
+  "generatedAt": "2026-12-27T06:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1031,
-    "bookingsObserved": 828,
+    "bookingsTracked": 1032,
+    "bookingsObserved": 829,
     "releasesObserved": 883,
-    "inCustody": 148,
-    "uniquePeople": 948
+    "inCustody": 149,
+    "uniquePeople": 949
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 253,
+      "count": 254,
       "pct": 7.9
     },
     {
@@ -213,8 +213,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 56,
-      "pct": 1.7
+      "count": 57,
+      "pct": 1.8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -271,7 +271,7 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 222,
+      "count": 223,
       "pct": 21.6,
       "label": "SKAGIT COUNTY SHERIFF"
     },
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 573,
+      "count": 575,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 220,
-      "pct": 21.4
+      "pct": 21.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 86,
-      "pct": 8.3
+      "count": 87,
+      "pct": 8.4
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 744,
+      "count": 745,
       "pct": 94.8
     },
     {
@@ -633,15 +633,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 52.7,
-    "currentLongestDaysHeld": 1010.2
+    "currentMedianDaysHeld": 51.7,
+    "currentLongestDaysHeld": 1010.3
   },
   "bond": {
-    "withBond": 110,
+    "withBond": 111,
     "noBond": 38,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17842500
+    "totalBond": 17843000
   },
   "chargesPerBooking": 3.1
 }

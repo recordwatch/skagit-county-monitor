@@ -1,5 +1,54 @@
 [
   {
+    "id": "293861-20261227032500",
+    "nameNumber": "293861",
+    "name": "GARCIA-PADILLA, ALAN JOSE",
+    "bookedAt": "2026-12-27T03:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-27T01:45:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-27T01:45:00",
+        "incident": "26-15344",
+        "court": "DC",
+        "courtReference": "6A0454785",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-27T01:45:00",
+        "incident": "26-15344",
+        "court": "DC",
+        "courtReference": "6A0454786",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T06:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "376393-20261227024500",
     "nameNumber": "376393",
     "name": "DIAZ-RAMIREZ, ISRAEL J",
