@@ -1,5 +1,29 @@
 [
   {
+    "id": "745269-20261227202000",
+    "nameNumber": "745269",
+    "name": "JULIUS-TRONSON, BENITA V.M.",
+    "bookedAt": "2026-12-27T20:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T22:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "559800-20261227195500",
     "nameNumber": "559800",
     "name": "JUAREZ-GONZALEZ, EFREN",
@@ -15,7 +39,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -49,6 +73,18 @@
         "courtReference": "6A0404302",
         "bailAmount": null,
         "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2018-11-02T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0006509",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
