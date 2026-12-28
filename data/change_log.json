@@ -5,13 +5,13 @@
     "name": "JULIUS-TRONSON, BENITA V.M.",
     "bookedAt": "2026-12-27T20:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R205",
     "arrestingAgency": "WA STATE PATROL",
-    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrestType": "DUI CITATION ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-27T18:29:00",
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
     ],
@@ -26,7 +26,7 @@
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
-        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
     ],

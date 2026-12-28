@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:11:29",
+  "generatedAt": "2026-12-28T00:47:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1036,
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 223,
-      "pct": 21.5
+      "count": 222,
+      "pct": 21.4
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 88,
-      "pct": 8.5
+      "count": 89,
+      "pct": 8.6
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 11,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -553,32 +553,32 @@
     {
       "name": "M",
       "count": 10,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "N",
       "count": 21,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "P",
       "count": 22,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "Q",
       "count": 22,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "R",
-      "count": 10,
-      "pct": 7.1
+      "count": 11,
+      "pct": 7.7
     }
   ],
   "bailTypes": [
