@@ -287,10 +287,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T15:11:23",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T11:51:48",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1556,10 +1556,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T11:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T11:51:48",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
