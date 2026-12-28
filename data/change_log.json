@@ -1,11 +1,107 @@
 [
   {
+    "id": "332089-20261228133000",
+    "nameNumber": "332089",
+    "name": "SCHEND, ZACHARY CHRISTIAN A",
+    "bookedAt": "2026-12-28T13:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "323149-20261228133000",
+    "nameNumber": "323149",
+    "name": "SIMMONS, RILEY MICHAEL",
+    "bookedAt": "2026-12-28T13:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "74918-20261228130500",
+    "nameNumber": "74918",
+    "name": "PARKER, AMBER JENAE",
+    "bookedAt": "2026-12-28T13:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "59806-20261228124000",
+    "nameNumber": "59806",
+    "name": "RAKKE, MARY JANE",
+    "bookedAt": "2026-12-28T12:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "716414-20261228123000",
     "nameNumber": "716414",
     "name": "MITCHELTREE-MCKEE, HAILEY NICHOLE",
     "bookedAt": "2026-12-28T12:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J101",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -214,10 +310,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T22:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -287,10 +383,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T21:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T15:11:19",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
