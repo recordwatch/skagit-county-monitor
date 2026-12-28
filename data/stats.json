@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T20:11:22",
+  "generatedAt": "2026-12-27T21:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1034,
-    "bookingsObserved": 831,
+    "bookingsTracked": 1035,
+    "bookingsObserved": 832,
     "releasesObserved": 884,
-    "inCustody": 150,
-    "uniquePeople": 950
+    "inCustody": 151,
+    "uniquePeople": 951
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 254,
+      "count": 255,
       "pct": 7.9
     },
     {
@@ -178,13 +178,13 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 161,
+      "count": 162,
       "pct": 5
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 159,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -193,8 +193,8 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 81,
-      "pct": 2.5
+      "count": 82,
+      "pct": 2.6
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -219,7 +219,7 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 53,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 225,
-      "pct": 21.8,
+      "count": 226,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 77,
-      "pct": 7.5,
+      "pct": 7.4,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1488,
-      "pct": 46.4,
+      "pct": 46.3,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "MVMC",
-      "count": 379,
-      "pct": 11.8,
+      "count": 382,
+      "pct": 11.9,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 87,
-      "pct": 8.4
+      "count": 88,
+      "pct": 8.5
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -634,11 +634,11 @@
       }
     ],
     "currentMedianDaysHeld": 52.3,
-    "currentLongestDaysHeld": 1010.8
+    "currentLongestDaysHeld": 1010.9
   },
   "bond": {
     "withBond": 111,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17829000

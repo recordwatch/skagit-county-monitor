@@ -1,5 +1,66 @@
 [
   {
+    "id": "559800-20261227195500",
+    "nameNumber": "559800",
+    "name": "JUAREZ-GONZALEZ, EFREN",
+    "bookedAt": "2026-12-27T19:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-27T16:35:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-27T16:35:00",
+        "incident": "26-M18732",
+        "court": "MVMC",
+        "courtReference": "6A0404302",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-12-27T16:35:00",
+        "incident": "26-M18732",
+        "court": "MVMC",
+        "courtReference": "6A0404302",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
+        "offenseDate": "2026-12-27T16:35:00",
+        "incident": "26-M18732",
+        "court": "MVMC",
+        "courtReference": "6A0404302",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T21:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "694735-20261227124500",
     "nameNumber": "694735",
     "name": "GOMEZ, VICTORIA ROSE",
