@@ -189,7 +189,7 @@
     "name": "JULIUS-TRONSON, BENITA V.M.",
     "bookedAt": "2026-12-27T20:20:00",
     "scheduledRelease": null,
-    "location": "R205",
+    "location": null,
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -361,10 +361,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T13:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -410,10 +410,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T06:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -447,10 +447,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T04:11:27",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -496,10 +496,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-26T18:11:32",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -753,10 +753,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-25T00:43:01",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T14:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
