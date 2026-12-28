@@ -1,5 +1,42 @@
 [
   {
+    "id": "716414-20261228123000",
+    "nameNumber": "716414",
+    "name": "MITCHELTREE-MCKEE, HAILEY NICHOLE",
+    "bookedAt": "2026-12-28T12:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-28T09:55:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-28T09:55:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01102710",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T13:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "406738-20261228101500",
     "nameNumber": "406738",
     "name": "BEST, JESSICA LOUISE",
@@ -172,7 +209,7 @@
         "courtReference": "T01091091",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -319,7 +356,7 @@
         "courtReference": "6A0363402",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -346,7 +383,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -356,7 +393,7 @@
         "courtReference": "6A0454785",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -366,9 +403,9 @@
         "incident": "26-15344",
         "court": "DC",
         "courtReference": "6A0454786",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -405,7 +442,7 @@
         "courtReference": "6A0454778",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -496,10 +533,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-26T14:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T13:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -911,7 +948,7 @@
     "name": "DELEON-QUINTERO, STEPHANY",
     "bookedAt": "2026-12-24T11:45:00",
     "scheduledRelease": null,
-    "location": "J105",
+    "location": null,
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
