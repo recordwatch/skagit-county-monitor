@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T08:11:37",
+  "generatedAt": "2026-12-28T09:11:34",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1036,
-    "bookingsObserved": 833,
+    "bookingsTracked": 1037,
+    "bookingsObserved": 834,
     "releasesObserved": 885,
-    "inCustody": 151,
-    "uniquePeople": 952
+    "inCustody": 152,
+    "uniquePeople": 953
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 0,
+      "booked": 1,
       "released": 1
     }
   ],
@@ -194,7 +194,7 @@
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
       "count": 82,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -223,7 +223,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 50,
+      "count": 51,
       "pct": 1.6
     },
     {
@@ -249,7 +249,7 @@
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
       "count": 37,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "DWLS/R 2ND DEGREE",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 226,
-      "pct": 21.8,
+      "count": 227,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1488,
+      "count": 1491,
       "pct": 46.3,
       "label": "Skagit County Superior Court"
     },
@@ -394,7 +394,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 162,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -418,8 +418,8 @@
     },
     {
       "name": "FELONY COMMITMENT ARREST",
-      "count": 38,
-      "pct": 3.7
+      "count": 39,
+      "pct": 3.8
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -480,8 +480,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 144,
-      "pct": 6.1
+      "count": 147,
+      "pct": 6.2
     },
     {
       "name": "Dismissed",
@@ -522,8 +522,8 @@
   "housingUnits": [
     {
       "name": "COMMUNITY SERVICE WORK",
-      "count": 4,
-      "pct": 2.8
+      "count": 5,
+      "pct": 3.5
     },
     {
       "name": "DORM 1 (E101)",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 14,
-      "pct": 9.9
+      "count": 13,
+      "pct": 9.2
     },
     {
       "name": "K",
@@ -633,12 +633,12 @@
         "count": 59
       }
     ],
-    "currentMedianDaysHeld": 52.7,
-    "currentLongestDaysHeld": 1011.3
+    "currentMedianDaysHeld": 51.9,
+    "currentLongestDaysHeld": 1011.4
   },
   "bond": {
     "withBond": 111,
-    "noBond": 40,
+    "noBond": 41,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17684000
