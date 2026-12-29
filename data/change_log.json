@@ -1,5 +1,186 @@
 [
   {
+    "id": "732335-20261228151000",
+    "nameNumber": "732335",
+    "name": "BRIONES-BARCENAS, SERGIO",
+    "bookedAt": "2026-12-28T15:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "649018-20261228151000",
+    "nameNumber": "649018",
+    "name": "CUNNINGHAM, MARK COLIN",
+    "bookedAt": "2026-12-28T15:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "578899-20261228151000",
+    "nameNumber": "578899",
+    "name": "DORSEY, STEVEN BERT",
+    "bookedAt": "2026-12-28T15:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "313601-20261228151000",
+    "nameNumber": "313601",
+    "name": "FRYBERG, ROZA MAE",
+    "bookedAt": "2026-12-28T15:10:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T17:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "74918-20261228130500",
+    "nameNumber": "74918",
+    "name": "PARKER, AMBER JENAE",
+    "bookedAt": "2026-12-28T14:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-28T13:30:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "FORGERY KNOWINGLY USE/POSSES/DISPOSE FORGED DOC",
+        "offenseDate": "2026-12-28T13:30:00",
+        "incident": "26-15369",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-28T13:30:00",
+        "incident": "26-15369",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": null,
+        "incident": "25-M13595",
+        "court": "SC",
+        "courtReference": "25-1-00675-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": null,
+        "incident": "25-M13595",
+        "court": "SC",
+        "courtReference": "25-1-00675-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": null,
+        "incident": "25-M13595",
+        "court": "SC",
+        "courtReference": "25-1-00675-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T15:11:19",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "332089-20261228133000",
     "nameNumber": "332089",
     "name": "SCHEND, ZACHARY CHRISTIAN A",
@@ -30,41 +211,30 @@
     "bookedAt": "2026-12-28T13:30:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-28T12:30:00",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
     "bondTotal": null,
-    "charges": [],
-    "status": "in_custody",
-    "firstSeen": "2026-12-28T15:11:19",
-    "releasedAt": null,
-    "releaseSource": null,
-    "baseline": false
-  },
-  {
-    "id": "74918-20261228130500",
-    "nameNumber": "74918",
-    "name": "PARKER, AMBER JENAE",
-    "bookedAt": "2026-12-28T13:05:00",
-    "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
-    "arrests": [
+    "charges": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "description": "COMMUNITY CUSTODY VIOLATOR",
+        "offenseDate": "2026-12-28T12:30:00",
+        "incident": null,
+        "court": "SC",
+        "courtReference": "23-1-00266-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
     "status": "in_custody",
     "firstSeen": "2026-12-28T15:11:19",
     "releasedAt": null,
@@ -1020,7 +1190,7 @@
     "name": "WALDEN, JEFFREY LEE",
     "bookedAt": "2026-12-24T13:55:00",
     "scheduledRelease": null,
-    "location": "Q105",
+    "location": null,
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -1040,7 +1210,7 @@
         "courtReference": "INV",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
@@ -1049,10 +1219,22 @@
         "offenseDate": "2026-12-21T09:09:00",
         "incident": "26-15153",
         "court": "SC",
-        "courtReference": "INV",
+        "courtReference": "26-1-00702-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Cash Bail Release",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      },
+      {
+        "description": "ASSAULT 2ND INTENT TO COMMIT FELONY",
+        "offenseDate": "2026-12-21T09:09:00",
+        "incident": "26-15153",
+        "court": "SC",
+        "courtReference": "26-1-00702-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Cash Bail Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -1069,7 +1251,7 @@
     "name": "DELEON-QUINTERO, STEPHANY",
     "bookedAt": "2026-12-24T11:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J105",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -4345,7 +4527,7 @@
         "courtReference": "26-1-00687-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Pending Transport",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "ANACORTES POLICE DEPT"
       }

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T16:11:20",
+  "generatedAt": "2026-12-28T17:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1044,
-    "bookingsObserved": 841,
+    "bookingsTracked": 1048,
+    "bookingsObserved": 845,
     "releasesObserved": 896,
-    "inCustody": 148,
-    "uniquePeople": 959
+    "inCustody": 152,
+    "uniquePeople": 961
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 8,
+      "booked": 12,
       "released": 12
     }
   ],
@@ -169,12 +169,12 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
       "count": 208,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 182,
-      "pct": 5.6
+      "count": 183,
+      "pct": 5.7
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -218,8 +218,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 53,
-      "pct": 1.6
+      "count": 55,
+      "pct": 1.7
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -229,7 +229,7 @@
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
       "count": 50,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -271,8 +271,8 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 225,
-      "pct": 21.6,
+      "count": 226,
+      "pct": 21.7,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 90,
-      "pct": 8.7,
+      "pct": 8.6,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 43,
-      "pct": 4.1,
+      "count": 44,
+      "pct": 4.2,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1492,
-      "pct": 46.3,
+      "count": 1499,
+      "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 582,
-      "pct": 18.1,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
@@ -389,22 +389,22 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 166,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 163,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 127,
-      "pct": 12.2
+      "count": 128,
+      "pct": 12.3
     },
     {
       "name": "DUI CITATION ARREST",
       "count": 90,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -413,13 +413,13 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 42,
-      "pct": 4
+      "count": 43,
+      "pct": 4.1
     },
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 39,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -461,7 +461,7 @@
     {
       "name": "Own Recognizance Release",
       "count": 1152,
-      "pct": 48.5
+      "pct": 48.4
     },
     {
       "name": "Sentence Complete Release",
@@ -470,8 +470,8 @@
     },
     {
       "name": "Declined To Prosecute",
-      "count": 191,
-      "pct": 8
+      "count": 192,
+      "pct": 8.1
     },
     {
       "name": "Dept Of Corrections Release",
@@ -510,7 +510,7 @@
     },
     {
       "name": "Pending Transport",
-      "count": 16,
+      "count": 17,
       "pct": 0.7
     },
     {
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 7.5
+      "count": 11,
+      "pct": 8.3
     },
     {
       "name": "K",
@@ -572,8 +572,8 @@
     },
     {
       "name": "Q",
-      "count": 22,
-      "pct": 16.5
+      "count": 21,
+      "pct": 15.8
     },
     {
       "name": "R",
@@ -584,8 +584,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 738,
-      "pct": 94.7
+      "count": 741,
+      "pct": 94.8
     },
     {
       "name": "SCRAM With Bail",
@@ -633,15 +633,15 @@
         "count": 59
       }
     ],
-    "currentMedianDaysHeld": 53.1,
+    "currentMedianDaysHeld": 52.2,
     "currentLongestDaysHeld": 1011.7
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 43,
+    "withBond": 106,
+    "noBond": 46,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17669000
+    "totalBond": 17679000
   },
   "chargesPerBooking": 3.1
 }
