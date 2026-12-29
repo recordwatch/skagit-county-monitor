@@ -1190,8 +1190,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T22:11:20",
-    "releasedAt": "2026-12-28T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T14:03:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1263,8 +1263,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T21:11:22",
-    "releasedAt": "2026-12-28T15:11:19",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T14:25:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1300,8 +1300,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T15:11:23",
-    "releasedAt": "2026-12-28T11:51:48",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T11:13:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1337,8 +1337,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T13:11:18",
-    "releasedAt": "2026-12-28T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T13:44:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1386,8 +1386,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T06:11:21",
-    "releasedAt": "2026-12-28T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T13:44:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1423,8 +1423,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-27T04:11:27",
-    "releasedAt": "2026-12-28T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T13:44:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1472,8 +1472,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-26T18:11:32",
-    "releasedAt": "2026-12-28T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T13:44:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1509,8 +1509,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-26T14:11:21",
-    "releasedAt": "2026-12-28T13:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T12:30:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1729,8 +1729,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-25T00:43:01",
-    "releasedAt": "2026-12-28T14:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T13:44:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1924,8 +1924,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-24T15:11:19",
-    "releasedAt": "2026-12-28T18:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T17:12:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2033,8 +2033,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-24T13:06:53",
-    "releasedAt": "2026-12-28T22:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T21:15:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2581,8 +2581,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-23T11:11:21",
-    "releasedAt": "2026-12-28T11:51:48",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T11:39:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -2825,8 +2825,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-22T23:11:21",
-    "releasedAt": "2026-12-28T11:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-28T10:40:22",
+    "releaseSource": "official",
     "baseline": false
   },
   {
