@@ -1,5 +1,42 @@
 [
   {
+    "id": "198888-20261229140000",
+    "nameNumber": "198888",
+    "name": "FORNSBY, SHEENA ELAINE",
+    "bookedAt": "2026-12-29T14:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
+    "arrestType": "DEPT OF CORRECTIONS HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-29T14:41:05",
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-29T13:30:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "26-1-00093-29",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DEPT OF CORRECTIONS HOLD",
+        "agency": "DEPARTMENT OF CORRECTIONS"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T15:11:32",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "505686-20261229122000",
     "nameNumber": "505686",
     "name": "DIAZ-HERNANDEZ, MATTHEW JESUS",
@@ -554,7 +591,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 19000,
+    "bondTotal": 14000,
     "charges": [
       {
         "description": "POSS STOLEN PROP 2ND ACCESS DEVICE/CREDIT CARD",
@@ -730,7 +767,7 @@
         "incident": "23-B03728",
         "court": "BMC",
         "courtReference": "3A0416998",
-        "bailAmount": 2500,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -742,7 +779,7 @@
         "incident": "24-B03542",
         "court": "BMC",
         "courtReference": "4A0210873",
-        "bailAmount": 1000,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -754,7 +791,7 @@
         "incident": "24-B03619",
         "court": "BMC",
         "courtReference": "4A0484361",
-        "bailAmount": 2000,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -778,7 +815,7 @@
         "incident": "25-B07586",
         "court": "BMC",
         "courtReference": "5A0938849",
-        "bailAmount": 1000,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -790,7 +827,7 @@
         "incident": "25-B09192",
         "court": "BMC",
         "courtReference": "5A0734886",
-        "bailAmount": 1000,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -802,7 +839,7 @@
         "incident": "26-B04450",
         "court": "BMC",
         "courtReference": "6A0295045",
-        "bailAmount": 1000,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -2276,7 +2313,7 @@
     "name": "DUNAWAY, LARS RAY",
     "bookedAt": "2026-12-23T15:50:00",
     "scheduledRelease": null,
-    "location": "P208",
+    "location": "P205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -3929,7 +3966,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 103000,
+    "bondTotal": 102000,
     "charges": [
       {
         "description": "ROBBERY 1ST/BODILY INJURY",
@@ -3985,9 +4022,9 @@
         "incident": "25-B05869",
         "court": "BMC",
         "courtReference": "5A0566535",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -6368,7 +6405,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 44000,
+    "bondTotal": 29000,
     "charges": [
       {
         "description": "DANGEROUS WEAPONS",
@@ -6556,9 +6593,9 @@
         "incident": "25-M06829",
         "court": "MVMC",
         "courtReference": "5A0433677",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6568,9 +6605,9 @@
         "incident": "25-M06750",
         "court": "MVMC",
         "courtReference": "5A0143540",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6580,9 +6617,9 @@
         "incident": "25-M05026",
         "court": "MVMC",
         "courtReference": "5A0300182",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6592,9 +6629,9 @@
         "incident": "25-M13699",
         "court": "MVMC",
         "courtReference": "5A0717763",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6604,9 +6641,9 @@
         "incident": "25-M09402",
         "court": "MVMC",
         "courtReference": "5A0532560",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6653,8 +6690,8 @@
         "court": "MVMC",
         "courtReference": "5A0717763",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -6665,8 +6702,8 @@
         "court": "MVMC",
         "courtReference": "5A0717763",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },

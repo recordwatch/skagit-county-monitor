@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T14:11:22",
+  "generatedAt": "2026-12-29T15:11:32",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1056,
-    "bookingsObserved": 853,
+    "bookingsTracked": 1057,
+    "bookingsObserved": 854,
     "releasesObserved": 907,
-    "inCustody": 149,
-    "uniquePeople": 968
+    "inCustody": 150,
+    "uniquePeople": 969
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 5,
+      "booked": 6,
       "released": 10
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 163,
+      "count": 164,
       "pct": 5
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "DEPARTMENT OF CORRECTIONS",
-      "count": 45,
-      "pct": 4.3,
+      "count": 46,
+      "pct": 4.4,
       "label": "DEPARTMENT OF CORRECTIONS"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 157,
+      "count": 158,
       "pct": 4.8,
       "label": "Other"
     },
@@ -413,8 +413,8 @@
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
-      "count": 44,
-      "pct": 4.2
+      "count": 45,
+      "pct": 4.3
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1160,
-      "pct": 48.5
+      "count": 1167,
+      "pct": 48.7
     },
     {
       "name": "Sentence Complete Release",
@@ -471,7 +471,7 @@
     {
       "name": "Declined To Prosecute",
       "count": 193,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "Dept Of Corrections Release",
@@ -485,13 +485,13 @@
     },
     {
       "name": "Dismissed",
-      "count": 142,
-      "pct": 5.9
+      "count": 143,
+      "pct": 6
     },
     {
       "name": "Amended",
       "count": 116,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "Bail Bond Release",
@@ -584,8 +584,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 777,
-      "pct": 94.1
+      "count": 769,
+      "pct": 94
     },
     {
       "name": "SCRAM With Bail",
@@ -595,7 +595,7 @@
     {
       "name": "Cash Only",
       "count": 7,
-      "pct": 0.8
+      "pct": 0.9
     }
   ],
   "releaseSources": {
@@ -638,10 +638,10 @@
   },
   "bond": {
     "withBond": 113,
-    "noBond": 36,
+    "noBond": 37,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17974000
+    "totalBond": 17953000
   },
   "chargesPerBooking": 3.1
 }
