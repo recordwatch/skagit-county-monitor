@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:11:18",
+  "generatedAt": "2026-12-29T09:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1054,
@@ -177,14 +177,14 @@
       "pct": 5.9
     },
     {
-      "name": "DWLS/R 3RD DEGREE",
+      "name": "HOLD FOR OTHER AGNCY",
       "count": 163,
       "pct": 5
     },
     {
-      "name": "HOLD FOR OTHER AGNCY",
-      "count": 162,
-      "pct": 4.9
+      "name": "DWLS/R 3RD DEGREE",
+      "count": 163,
+      "pct": 5
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1522,
-      "pct": 46.5,
+      "count": 1521,
+      "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 156,
+      "count": 157,
       "pct": 4.8,
       "label": "Other"
     },
@@ -500,7 +500,7 @@
     },
     {
       "name": "Shuttle Release",
-      "count": 52,
+      "count": 53,
       "pct": 2.2
     },
     {
@@ -634,7 +634,7 @@
       }
     ],
     "currentMedianDaysHeld": 50.5,
-    "currentLongestDaysHeld": 1012.3
+    "currentLongestDaysHeld": 1012.4
   },
   "bond": {
     "withBond": 116,

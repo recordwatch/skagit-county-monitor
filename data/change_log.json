@@ -22,10 +22,10 @@
         "offenseDate": "2026-12-29T00:00:00",
         "incident": null,
         "court": "OTHR",
-        "courtReference": "990510777",
+        "courtReference": "SEATTLE 990510777",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Shuttle Release",
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "OTHER AGNCY BIL"
       }
@@ -906,10 +906,10 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "COMMUNITY CUSTODY VIOLATOR",
+        "description": "HOLD FOR OTHER AGNCY",
         "offenseDate": "2026-12-28T12:30:00",
         "incident": null,
-        "court": "SC",
+        "court": "OTHR",
         "courtReference": "DOC 23-1-00266-29",
         "bailAmount": null,
         "bailType": null,
