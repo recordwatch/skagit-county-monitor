@@ -53,18 +53,43 @@
     "name": "BARELA, JOSE ALFREDO",
     "bookedAt": "2026-12-28T22:20:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "location": "N107",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-28T22:01:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DRIV W SUSP VEH REG",
+        "offenseDate": "2025-07-11T00:00:00",
+        "incident": "25-M11168",
+        "court": "MVMC",
+        "courtReference": "5A0623125",
+        "bailAmount": 1500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2025-07-11T00:00:00",
+        "incident": "25-M11168",
+        "court": "MVMC",
+        "courtReference": "5A0623125",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T02:11:21",
     "releasedAt": null,
@@ -321,7 +346,7 @@
     "name": "FRYBERG, ROZA MAE",
     "bookedAt": "2026-12-28T15:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R206",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -748,7 +773,7 @@
         "offenseDate": "2026-12-28T00:00:00",
         "incident": null,
         "court": "SC",
-        "courtReference": "13-1-00437-1",
+        "courtReference": "DOC 13-1-00437-1",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -785,7 +810,7 @@
         "offenseDate": "2026-12-28T12:30:00",
         "incident": null,
         "court": "SC",
-        "courtReference": "23-1-00266-29",
+        "courtReference": "DOC 23-1-00266-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
