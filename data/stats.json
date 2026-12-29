@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:11:21",
+  "generatedAt": "2026-12-29T00:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1049,
@@ -9,11 +9,6 @@
     "uniquePeople": 962
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-29",
-      "booked": 8,
-      "released": 8
-    },
     {
       "date": "2026-11-30",
       "booked": 10,
@@ -158,13 +153,18 @@
       "date": "2026-12-28",
       "booked": 13,
       "released": 13
+    },
+    {
+      "date": "2026-12-29",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
       "count": 259,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -214,7 +214,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 57,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
@@ -244,7 +244,7 @@
     {
       "name": "ATTEMPT TO ELUDE",
       "count": 44,
-      "pct": 1.4
+      "pct": 1.3
     },
     {
       "name": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1518,
-      "pct": 46.6,
+      "count": 1521,
+      "pct": 46.7,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 585,
-      "pct": 18,
+      "pct": 17.9,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
       "count": 383,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,12 +543,12 @@
     {
       "name": "J",
       "count": 13,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "M",
@@ -562,29 +562,29 @@
     },
     {
       "name": "N",
-      "count": 17,
-      "pct": 12.2
+      "count": 18,
+      "pct": 12.9
     },
     {
       "name": "P",
       "count": 22,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "R",
       "count": 9,
-      "pct": 6.5
+      "pct": 6.4
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 760,
+      "count": 763,
       "pct": 94.1
     },
     {
@@ -641,7 +641,7 @@
     "noBond": 40,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17917000
+    "totalBond": 17922000
   },
   "chargesPerBooking": 3.1
 }

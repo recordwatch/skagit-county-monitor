@@ -66,7 +66,7 @@
     "name": "BRIONES-BARCENAS, SERGIO",
     "bookedAt": "2026-12-28T15:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -247,7 +247,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "POSS STOLEN PROP 2ND ACCESS DEVICE/CREDIT CARD",
@@ -363,6 +363,42 @@
         "incident": "26-B03512",
         "court": "SC",
         "courtReference": "26-1-00255-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
+        "offenseDate": "2026-01-13T00:00:00",
+        "incident": "26-B00543",
+        "court": "SC",
+        "courtReference": "26-1-00082-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
+        "offenseDate": "2026-01-21T00:00:00",
+        "incident": "26-B00543",
+        "court": "SC",
+        "courtReference": "26-1-00082-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
+        "offenseDate": "2026-01-21T00:00:00",
+        "incident": "26-B00543",
+        "court": "SC",
+        "courtReference": "26-1-00082-29",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
