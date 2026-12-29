@@ -5190,7 +5190,7 @@
     "name": "DICKERSON, MONTRELL LAMONT",
     "bookedAt": "2026-12-17T18:10:00",
     "scheduledRelease": null,
-    "location": "K207",
+    "location": null,
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
