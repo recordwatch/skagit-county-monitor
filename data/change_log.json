@@ -6,17 +6,54 @@
     "bookedAt": "2026-12-29T10:20:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-29T09:49:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-29T09:49:00",
+        "incident": "26-M18791",
+        "court": "MVMC",
+        "courtReference": "6A0455323",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-29T09:49:00",
+        "incident": "26-M18791",
+        "court": "MVMC",
+        "courtReference": "6A0455323",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-10-26T00:00:00",
+        "incident": "26-M15871",
+        "court": "MVMC",
+        "courtReference": "26CR261826",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T11:11:24",
     "releasedAt": null,
@@ -91,10 +128,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T03:11:23",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T12:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -165,10 +202,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T02:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T12:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -187,7 +224,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 1500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DRIV W SUSP VEH REG",
@@ -195,9 +232,9 @@
         "incident": "25-M11168",
         "court": "MVMC",
         "courtReference": "5A0623125",
-        "bailAmount": 1500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -208,8 +245,8 @@
         "court": "MVMC",
         "courtReference": "5A0623125",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -2292,10 +2329,10 @@
         "offenseDate": "2026-12-23T13:29:00",
         "incident": "26-M18582",
         "court": "SC",
-        "courtReference": "26-1-00698-29",
+        "courtReference": "INV",
         "bailAmount": 5000,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Declined To Prosecute",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -2312,7 +2349,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH DEGREE DVPA",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2026-12-23T13:29:00",
         "incident": "26-M18582",
         "court": "SC",
@@ -2332,6 +2369,18 @@
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": "Declined To Prosecute",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 2ND DEADLY WEAPON-DV",
+        "offenseDate": "2026-12-23T13:29:00",
+        "incident": "26-M18582",
+        "court": "SC",
+        "courtReference": "26-1-00698-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -3067,7 +3116,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "KIDNAPPING 1ST DEG",
+        "description": "KIDNAPPING FELONY",
         "offenseDate": "2026-12-21T00:00:00",
         "incident": "26-15153",
         "court": "SC",
@@ -3079,7 +3128,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       },
       {
-        "description": "KIDNAPPING 1ST DEG",
+        "description": "KIDNAPPING FELONY",
         "offenseDate": "2026-12-21T00:00:00",
         "incident": "26-15153",
         "court": "SC",
@@ -3563,7 +3612,7 @@
     "name": "CRISE, JUSTIN THOMAS",
     "bookedAt": "2026-12-21T15:00:00",
     "scheduledRelease": null,
-    "location": "Q104",
+    "location": "Q108",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
