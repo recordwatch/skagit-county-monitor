@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:11:19",
+  "generatedAt": "2026-12-28T16:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1044,
@@ -168,8 +168,8 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 207,
-      "pct": 6.4
+      "count": 208,
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 227,
-      "pct": 21.8,
+      "count": 228,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 225,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1491,
+      "count": 1492,
       "pct": 46.3,
       "label": "Skagit County Superior Court"
     },
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 382,
+      "count": 383,
       "pct": 11.9,
       "label": "Mount Vernon Municipal Court"
     },
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 222,
-      "pct": 21.4
+      "pct": 21.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -393,8 +393,8 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 162,
-      "pct": 15.6
+      "count": 163,
+      "pct": 15.7
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 737,
+      "count": 738,
       "pct": 94.7
     },
     {
@@ -634,14 +634,14 @@
       }
     ],
     "currentMedianDaysHeld": 53.1,
-    "currentLongestDaysHeld": 1011.6
+    "currentLongestDaysHeld": 1011.7
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 44,
+    "withBond": 105,
+    "noBond": 43,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17666500
+    "totalBond": 17669000
   },
   "chargesPerBooking": 3.1
 }
