@@ -30,10 +30,10 @@
         "agency": "OTHER AGNCY BIL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T05:11:35",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -856,7 +856,7 @@
     "name": "SCHEND, ZACHARY CHRISTIAN A",
     "bookedAt": "2026-12-28T13:30:00",
     "scheduledRelease": null,
-    "location": "M103",
+    "location": null,
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -893,7 +893,7 @@
     "name": "SIMMONS, RILEY MICHAEL",
     "bookedAt": "2026-12-28T13:30:00",
     "scheduledRelease": null,
-    "location": "N104",
+    "location": null,
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
@@ -959,7 +959,7 @@
         "offenseDate": null,
         "incident": null,
         "court": "SC",
-        "courtReference": "2310055129",
+        "courtReference": "23-1-00551-29",
         "bailAmount": null,
         "bailType": null,
         "disposition": null,
@@ -1519,7 +1519,7 @@
     "name": "JACKSON, MAURICE JR",
     "bookedAt": "2026-12-26T12:08:00",
     "scheduledRelease": null,
-    "location": "N204",
+    "location": "K205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -1605,7 +1605,7 @@
     "name": "MARTINEZ-VEGA, VICENTE",
     "bookedAt": "2026-12-25T02:05:00",
     "scheduledRelease": null,
-    "location": "N206",
+    "location": "P104",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -2251,7 +2251,7 @@
     "name": "CLARK, CARL LEE",
     "bookedAt": "2026-12-23T14:35:00",
     "scheduledRelease": null,
-    "location": "N202",
+    "location": "P206",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -4871,7 +4871,7 @@
     "name": "GOMEZ, FEDERICO",
     "bookedAt": "2026-12-18T13:00:00",
     "scheduledRelease": "2027-04-17T13:00:00",
-    "location": "P104",
+    "location": "MALE WORK RELEASE (E102)",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR COMMITMENT ARREST",
     "arrests": [
@@ -5215,10 +5215,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T20:11:14",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T10:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -13060,7 +13060,7 @@
     "name": "BROOKS, BRIAN ANDREW",
     "bookedAt": "2026-12-04T10:55:00",
     "scheduledRelease": "2026-12-30T18:00:00",
-    "location": "P201",
+    "location": "MALE WORK RELEASE (E102)",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -59167,10 +59167,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T10:11:21",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
