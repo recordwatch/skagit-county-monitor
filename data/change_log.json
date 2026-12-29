@@ -15,7 +15,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 2000,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "DWLS/R 1ST DEGREE",
@@ -36,6 +36,18 @@
         "court": "DC",
         "courtReference": "T00766828",
         "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-09-16T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00766829",
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
@@ -139,7 +151,7 @@
     "name": "CUNNINGHAM, MARK COLIN",
     "bookedAt": "2026-12-28T15:10:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -176,18 +188,43 @@
     "name": "DORSEY, STEVEN BERT",
     "bookedAt": "2026-12-28T15:10:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "location": "N108",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2026-12-28T15:10:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "FORGERY",
+        "offenseDate": "2023-08-25T00:00:00",
+        "incident": "23-M15738",
+        "court": "SC",
+        "courtReference": "23-1-00726-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2023-08-25T00:00:00",
+        "incident": "23-M15738",
+        "court": "SC",
+        "courtReference": "23-1-00726-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-28T17:11:22",
     "releasedAt": null,
@@ -1532,10 +1569,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T13:06:53",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-28T22:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
