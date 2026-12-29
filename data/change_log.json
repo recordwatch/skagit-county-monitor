@@ -1,5 +1,42 @@
 [
   {
+    "id": "505686-20261229122000",
+    "nameNumber": "505686",
+    "name": "DIAZ-HERNANDEZ, MATTHEW JESUS",
+    "bookedAt": "2026-12-29T12:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-29T12:20:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 35000,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DEADLY WEAPON",
+        "offenseDate": "2026-10-19T00:00:00",
+        "incident": "26-M15613",
+        "court": "SC",
+        "courtReference": "26-1-00680",
+        "bailAmount": 35000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T13:11:20",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "258537-20261229102000",
     "nameNumber": "258537",
     "name": "HAMMOND, RANDY RAY JR",
@@ -251,10 +288,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T02:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T13:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -1065,10 +1102,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-28T13:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T13:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -2397,7 +2434,7 @@
     "name": "STOKES, JARRED BRANFORD",
     "bookedAt": "2026-12-23T12:55:00",
     "scheduledRelease": null,
-    "location": "N202",
+    "location": "P206",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
