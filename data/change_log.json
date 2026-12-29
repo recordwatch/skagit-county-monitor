@@ -1,5 +1,29 @@
 [
   {
+    "id": "258537-20261229102000",
+    "nameNumber": "258537",
+    "name": "HAMMOND, RANDY RAY JR",
+    "bookedAt": "2026-12-29T10:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:11:24",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "595180-20261229035000",
     "nameNumber": "595180",
     "name": "JOHNSON, DESHAWN LAVON",
