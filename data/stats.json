@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T10:11:21",
+  "generatedAt": "2026-12-29T10:36:56",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1054,
     "bookingsObserved": 851,
-    "releasesObserved": 900,
-    "inCustody": 154,
+    "releasesObserved": 902,
+    "inCustody": 152,
     "uniquePeople": 967
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-29",
       "booked": 3,
-      "released": 3
+      "released": 5
     }
   ],
   "topCharges": [
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1154,
+      "count": 1155,
       "pct": 48.4
     },
     {
@@ -600,17 +600,17 @@
   ],
   "releaseSources": {
     "official": 892,
-    "observed": 8,
+    "observed": 10,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 897,
+    "releasedCount": 899,
     "medianDays": 1.7,
     "meanDays": 22.6,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 320
+        "count": 322
       },
       {
         "label": "1–3 days",
@@ -633,12 +633,12 @@
         "count": 59
       }
     ],
-    "currentMedianDaysHeld": 51.3,
+    "currentMedianDaysHeld": 52.9,
     "currentLongestDaysHeld": 1012.4
   },
   "bond": {
     "withBond": 115,
-    "noBond": 39,
+    "noBond": 37,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17935500
