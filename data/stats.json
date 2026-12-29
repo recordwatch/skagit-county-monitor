@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:11:21",
+  "generatedAt": "2026-12-28T23:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1049,
@@ -232,13 +232,13 @@
       "pct": 1.5
     },
     {
-      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
-      "count": 45,
-      "pct": 1.4
+      "name": "IDENTITY THEFT 2ND",
+      "count": 48,
+      "pct": 1.5
     },
     {
-      "name": "IDENTITY THEFT 2ND",
-      "count": 44,
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 45,
       "pct": 1.4
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 230,
-      "pct": 22,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 135,
-      "pct": 12.9,
+      "count": 136,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 77,
-      "pct": 7.4,
+      "pct": 7.3,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1508,
-      "pct": 46.4,
+      "count": 1518,
+      "pct": 46.6,
       "label": "Skagit County Superior Court"
     },
     {
@@ -389,17 +389,17 @@
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 166,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 164,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 131,
-      "pct": 12.5
+      "count": 132,
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
@@ -584,18 +584,18 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 750,
-      "pct": 94
+      "count": 760,
+      "pct": 94.1
     },
     {
       "name": "SCRAM With Bail",
       "count": 42,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "name": "Cash Only",
       "count": 6,
-      "pct": 0.8
+      "pct": 0.7
     }
   ],
   "releaseSources": {
@@ -633,15 +633,15 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 53.3,
-    "currentLongestDaysHeld": 1011.9
+    "currentMedianDaysHeld": 53.4,
+    "currentLongestDaysHeld": 1012
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 41,
+    "withBond": 112,
+    "noBond": 40,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17912000
+    "totalBond": 17917000
   },
   "chargesPerBooking": 3.1
 }
