@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:11:23",
+  "generatedAt": "2026-12-28T20:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1048,
@@ -173,8 +173,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 184,
-      "pct": 5.7
+      "count": 188,
+      "pct": 5.8
     },
     {
       "name": "DWLS/R 3RD DEGREE",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1505,
+      "count": 1506,
       "pct": 46.5,
       "label": "Skagit County Superior Court"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 335,
-      "pct": 10.3,
+      "count": 339,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.6
+      "pct": 9.5
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,37 +543,37 @@
     {
       "name": "J",
       "count": 13,
-      "pct": 9.6
+      "pct": 9.5
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 10.3
+      "pct": 10.2
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 7.4
+      "count": 11,
+      "pct": 8
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "N",
       "count": 15,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "P",
       "count": 22,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "R",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 746,
+      "count": 751,
       "pct": 94.8
     },
     {
@@ -641,7 +641,7 @@
     "noBond": 44,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17839000
+    "totalBond": 17886000
   },
   "chargesPerBooking": 3.1
 }
