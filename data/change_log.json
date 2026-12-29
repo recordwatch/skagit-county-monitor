@@ -54795,11 +54795,18 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": "2026-12-28T07:11:18",
-    "releaseSource": "observed",
-    "baseline": true
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": true,
+    "releaseReversals": [
+      {
+        "releasedAt": "2026-12-28T07:11:18",
+        "releaseSource": "observed",
+        "reversedAt": "2026-12-28T18:49:46"
+      }
+    ]
   },
   {
     "id": "704769-20260811234000",
