@@ -1,5 +1,77 @@
 [
   {
+    "id": "745305-20261229001500",
+    "nameNumber": "745305",
+    "name": "STEVENSON, ROBERT BRIAN",
+    "bookedAt": "2026-12-29T00:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "611511-20261228231500",
+    "nameNumber": "611511",
+    "name": "BRADLEY, MIAH ROSE",
+    "bookedAt": "2026-12-28T23:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "230352-20261228222000",
+    "nameNumber": "230352",
+    "name": "BARELA, JOSE ALFREDO",
+    "bookedAt": "2026-12-28T22:20:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T02:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "32010-20261228194000",
     "nameNumber": "32010",
     "name": "JACKSON, JACOB CARL",
@@ -49,6 +121,18 @@
         "courtReference": "T00766829",
         "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "WA STATE PATROL"
+      },
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-28T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "DOC 22-1-01527-37",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "WA STATE PATROL"

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T01:11:22",
+  "generatedAt": "2026-12-29T02:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1049,
-    "bookingsObserved": 846,
+    "bookingsTracked": 1052,
+    "bookingsObserved": 849,
     "releasesObserved": 897,
-    "inCustody": 152,
-    "uniquePeople": 962
+    "inCustody": 155,
+    "uniquePeople": 965
   },
   "bookingsByDay": [
     {
@@ -151,12 +151,12 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 13,
+      "booked": 15,
       "released": 13
     },
     {
       "date": "2026-12-29",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 160,
+      "count": 161,
       "pct": 4.9
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 154,
+      "count": 155,
       "pct": 4.7,
       "label": "Other"
     },
@@ -633,12 +633,12 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 53.5,
+    "currentMedianDaysHeld": 51.7,
     "currentLongestDaysHeld": 1012.1
   },
   "bond": {
     "withBond": 112,
-    "noBond": 40,
+    "noBond": 43,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17930500
