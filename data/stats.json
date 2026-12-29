@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T04:11:21",
+  "generatedAt": "2026-12-29T05:11:35",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1053,
-    "bookingsObserved": 850,
+    "bookingsTracked": 1054,
+    "bookingsObserved": 851,
     "releasesObserved": 897,
-    "inCustody": 156,
-    "uniquePeople": 966
+    "inCustody": 157,
+    "uniquePeople": 967
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 161,
+      "count": 162,
       "pct": 4.9
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 231,
-      "pct": 22,
+      "pct": 21.9,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
       "count": 91,
-      "pct": 8.7,
+      "pct": 8.6,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "OTHR",
-      "count": 155,
-      "pct": 4.7,
+      "count": 156,
+      "pct": 4.8,
       "label": "Other"
     },
     {
@@ -404,7 +404,7 @@
     {
       "name": "DUI CITATION ARREST",
       "count": 91,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -423,8 +423,8 @@
     },
     {
       "name": "OTHER COUNTY HOLDS",
-      "count": 31,
-      "pct": 2.9
+      "count": 32,
+      "pct": 3
     },
     {
       "name": "DUI COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9
+      "pct": 8.9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,43 +542,43 @@
     },
     {
       "name": "J",
-      "count": 14,
-      "pct": 9.7
+      "count": 15,
+      "pct": 10.3
     },
     {
       "name": "K",
       "count": 14,
-      "pct": 9.7
+      "pct": 9.6
     },
     {
       "name": "M",
       "count": 11,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 11,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "N",
       "count": 21,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "P",
       "count": 22,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "R",
       "count": 10,
-      "pct": 6.9
+      "pct": 6.8
     }
   ],
   "bailTypes": [
@@ -633,12 +633,12 @@
         "count": 58
       }
     ],
-    "currentMedianDaysHeld": 51.1,
+    "currentMedianDaysHeld": 50.4,
     "currentLongestDaysHeld": 1012.2
   },
   "bond": {
     "withBond": 115,
-    "noBond": 41,
+    "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17935500

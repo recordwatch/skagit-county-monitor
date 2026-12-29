@@ -1,11 +1,48 @@
 [
   {
+    "id": "595180-20261229035000",
+    "nameNumber": "595180",
+    "name": "JOHNSON, DESHAWN LAVON",
+    "bookedAt": "2026-12-29T03:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "OTHER AGNCY BIL",
+    "arrestType": "OTHER COUNTY HOLDS",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-29T03:35:00",
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "offenseDate": "2026-12-29T00:00:00",
+        "incident": null,
+        "court": "OTHR",
+        "courtReference": "990510777",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "OTHER COUNTY HOLDS",
+        "agency": "OTHER AGNCY BIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T05:11:35",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "690028-20261229014500",
     "nameNumber": "690028",
     "name": "BEFFERT, VALERY LYN",
     "bookedAt": "2026-12-29T01:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J204",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
