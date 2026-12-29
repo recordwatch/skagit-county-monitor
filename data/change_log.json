@@ -247,7 +247,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 18500,
     "charges": [
       {
         "description": "POSS STOLEN PROP 2ND ACCESS DEVICE/CREDIT CARD",
@@ -394,12 +394,108 @@
         "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
+        "description": "THEFT WITH INTENT TO RESELL - 2ND DEG",
         "offenseDate": "2026-01-21T00:00:00",
         "incident": "26-B00543",
         "court": "SC",
         "courtReference": "26-1-00082-29",
         "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-01-21T00:00:00",
+        "incident": "26-B00543",
+        "court": "SC",
+        "courtReference": "26-1-00082-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-05-21T00:00:00",
+        "incident": "23-B03728",
+        "court": "BMC",
+        "courtReference": "3A0416998",
+        "bailAmount": 2500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2024-05-23T00:00:00",
+        "incident": "24-B03542",
+        "court": "BMC",
+        "courtReference": "4A0210873",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2024-05-27T00:00:00",
+        "incident": "24-B03619",
+        "court": "BMC",
+        "courtReference": "4A0484361",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+        "offenseDate": "2024-05-27T00:00:00",
+        "incident": "24-B03619",
+        "court": "BMC",
+        "courtReference": "4A0484361",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-11-19T00:00:00",
+        "incident": "25-B07586",
+        "court": "BMC",
+        "courtReference": "5A0938849",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-12-01T00:00:00",
+        "incident": "25-B09192",
+        "court": "BMC",
+        "courtReference": "5A0734886",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-06-17T00:00:00",
+        "incident": "26-B04450",
+        "court": "BMC",
+        "courtReference": "6A0295045",
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
