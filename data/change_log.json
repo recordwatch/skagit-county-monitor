@@ -15,7 +15,7 @@
         "agency": "OTHER AGNCY BIL"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "HOLD FOR OTHER AGNCY",
@@ -23,8 +23,8 @@
         "incident": null,
         "court": "OTHR",
         "courtReference": "990510777",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "OTHER COUNTY HOLDS",
         "agency": "OTHER AGNCY BIL"
