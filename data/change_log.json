@@ -1029,7 +1029,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 14000,
+    "bondTotal": 13500,
     "charges": [
       {
         "description": "POSS STOLEN PROP 2ND ACCESS DEVICE/CREDIT CARD",
@@ -1229,7 +1229,7 @@
         "incident": "24-B03619",
         "court": "BMC",
         "courtReference": "4A0484361",
-        "bailAmount": 1000,
+        "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
