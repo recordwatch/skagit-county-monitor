@@ -61,6 +61,43 @@
     "baseline": false
   },
   {
+    "id": "645363-20261230114500",
+    "nameNumber": "645363",
+    "name": "MUNIZ, MELECIO MAURICE",
+    "bookedAt": "2026-12-30T11:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "DUI WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-30T11:45:00",
+        "arrestType": "DUI WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2020-09-08T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "XZ0407297",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "DUI WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T14:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "434159-20261230100000",
     "nameNumber": "434159",
     "name": "GOMEZ-VILLEGAS, JOSE DEJESUS",
@@ -27638,7 +27675,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "ROBBERY 1ST/BODILY INJURY",
@@ -27646,9 +27683,9 @@
         "incident": "26-M13773",
         "court": "SC",
         "courtReference": "26-1-00617-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -27659,8 +27696,8 @@
         "court": "SC",
         "courtReference": "26-1-00617-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Cash Bail Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
