@@ -1,5 +1,78 @@
 [
   {
+    "id": "401367-20261229153500",
+    "nameNumber": "401367",
+    "name": "DAVIS, PARKER DOUGLAS",
+    "bookedAt": "2026-12-29T15:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-29T15:18:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 4000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-12-29T15:07:00",
+        "incident": "26-M18810",
+        "court": "MVMC",
+        "courtReference": "6A0335292",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2025-11-20T00:00:00",
+        "incident": "25-M18533",
+        "court": "MVMC",
+        "courtReference": "5A0930253",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-02-03T00:00:00",
+        "incident": "26-M01677",
+        "court": "MVMC",
+        "courtReference": "6A0082765",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2025-11-18T00:00:00",
+        "incident": "25-M18411",
+        "court": "MVMC",
+        "courtReference": "5A0912895",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T18:11:21",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "430379-20261229140500",
     "nameNumber": "430379",
     "name": "WILLIS, KYLE WAYNE",
@@ -126,7 +199,7 @@
     "name": "FORNSBY, SHEENA ELAINE",
     "bookedAt": "2026-12-29T14:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R102",
     "arrestingAgency": "DEPARTMENT OF CORRECTIONS",
     "arrestType": "DEPT OF CORRECTIONS HOLD",
     "arrests": [
