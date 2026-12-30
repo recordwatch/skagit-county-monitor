@@ -25,7 +25,7 @@
         "courtReference": "T0109196",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI CITATION ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -52,7 +52,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 3500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -60,9 +60,9 @@
         "incident": "26-02338",
         "court": "DC",
         "courtReference": "C00069135",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -72,9 +72,9 @@
         "incident": "26-M03074",
         "court": "MVMC",
         "courtReference": "6A0128311",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -84,9 +84,9 @@
         "incident": "25-W06122",
         "court": "SWMC",
         "courtReference": "5A0814577",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -96,9 +96,9 @@
         "incident": "25-13474",
         "court": "DC",
         "courtReference": "5A0900675",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -259,7 +259,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 4000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -267,9 +267,9 @@
         "incident": "26-M18810",
         "court": "MVMC",
         "courtReference": "6A0335292",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -279,9 +279,9 @@
         "incident": "25-M18533",
         "court": "MVMC",
         "courtReference": "5A0930253",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -291,9 +291,9 @@
         "incident": "26-M01677",
         "court": "MVMC",
         "courtReference": "6A0082765",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -303,9 +303,9 @@
         "incident": "25-M18411",
         "court": "MVMC",
         "courtReference": "5A0912895",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -332,7 +332,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 22500,
+    "bondTotal": 18000,
     "charges": [
       {
         "description": "THEFT WITH INTENT TO RESELL",
@@ -400,7 +400,7 @@
         "incident": "25-B09092",
         "court": "BMC",
         "courtReference": "5A0848087",
-        "bailAmount": 7500,
+        "bailAmount": 3000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
@@ -527,7 +527,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 3000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -535,9 +535,9 @@
         "incident": "26-M18791",
         "court": "MVMC",
         "courtReference": "6A0455323",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -548,8 +548,8 @@
         "court": "MVMC",
         "courtReference": "6A0455323",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -559,9 +559,9 @@
         "incident": "26-M15871",
         "court": "MVMC",
         "courtReference": "26CR261826",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -652,7 +652,7 @@
     "name": "STEVENSON, ROBERT BRIAN",
     "bookedAt": "2026-12-29T00:15:00",
     "scheduledRelease": null,
-    "location": "N106",
+    "location": "Q104",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -970,7 +970,7 @@
     "name": "DORSEY, STEVEN BERT",
     "bookedAt": "2026-12-28T15:10:00",
     "scheduledRelease": null,
-    "location": "N108",
+    "location": "Q105",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -1525,7 +1525,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 2500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -1533,7 +1533,7 @@
         "incident": "25-M00578",
         "court": "MVMC",
         "courtReference": "5A0167482",
-        "bailAmount": 2500,
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
