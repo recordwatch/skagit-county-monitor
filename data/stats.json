@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:11:23",
+  "generatedAt": "2026-12-29T20:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1060,
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 234,
-      "pct": 22.1,
+      "count": 235,
+      "pct": 22.2,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 226,
-      "pct": 21.4,
+      "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1525,
-      "pct": 46.3,
+      "count": 1529,
+      "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
     {
@@ -384,12 +384,12 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 225,
-      "pct": 21.3
+      "pct": 21.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 167,
-      "pct": 15.8
+      "count": 168,
+      "pct": 15.9
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -414,7 +414,7 @@
     {
       "name": "DEPT OF CORRECTIONS HOLD",
       "count": 45,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "FELONY COMMITMENT ARREST",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 12,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,43 +542,43 @@
     },
     {
       "name": "J",
-      "count": 9,
-      "pct": 6.5
+      "count": 10,
+      "pct": 7.1
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 11.6
+      "pct": 11.4
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 13,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 10.9
+      "count": 16,
+      "pct": 11.4
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 18.1
+      "pct": 17.9
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 14.5
+      "pct": 14.3
     },
     {
       "name": "R",
       "count": 11,
-      "pct": 8
+      "pct": 7.9
     }
   ],
   "bailTypes": [
