@@ -15,7 +15,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 22500,
     "charges": [
       {
         "description": "THEFT WITH INTENT TO RESELL",
@@ -71,8 +71,44 @@
         "incident": "25-M16362",
         "court": "MVMC",
         "courtReference": "5A0870998",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": "2025-11-27T00:00:00",
+        "incident": "25-B09092",
+        "court": "BMC",
+        "courtReference": "5A0848087",
+        "bailAmount": 7500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2025-11-27T00:00:00",
+        "incident": "25-B09092",
+        "court": "BMC",
+        "courtReference": "5A0848087",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2025-11-27T00:00:00",
+        "incident": "25-B09092",
+        "court": "BMC",
+        "courtReference": "5A0848087",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "BURLINGTON POLICE DEPT"
@@ -568,10 +604,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-28T17:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T17:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -605,10 +641,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-28T17:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T17:11:20",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
