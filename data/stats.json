@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T02:11:17",
+  "generatedAt": "2026-12-30T03:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1062,
-    "bookingsObserved": 859,
+    "bookingsTracked": 1063,
+    "bookingsObserved": 860,
     "releasesObserved": 910,
-    "inCustody": 152,
-    "uniquePeople": 972
+    "inCustody": 153,
+    "uniquePeople": 973
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 260,
+      "count": 261,
       "pct": 7.9
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 159,
-      "pct": 15,
+      "count": 160,
+      "pct": 15.1,
       "label": "WA STATE PATROL"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 78,
-      "pct": 7.4,
+      "pct": 7.3,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "SC",
       "count": 1529,
-      "pct": 46.3,
+      "pct": 46.2,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 591,
+      "count": 592,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 91,
-      "pct": 8.6
+      "count": 92,
+      "pct": 8.7
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -434,7 +434,7 @@
     {
       "name": "DUI WARRANT ARREST",
       "count": 26,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -633,12 +633,12 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 52,
+    "currentMedianDaysHeld": 51.3,
     "currentLongestDaysHeld": 1013.1
   },
   "bond": {
     "withBond": 114,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17921500
