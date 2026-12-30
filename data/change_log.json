@@ -1,5 +1,42 @@
 [
   {
+    "id": "434159-20261230100000",
+    "nameNumber": "434159",
+    "name": "GOMEZ-VILLEGAS, JOSE DEJESUS",
+    "bookedAt": "2026-12-30T10:00:00",
+    "scheduledRelease": "2027-03-10T10:00:00",
+    "location": "ELECTRONIC HOME MONITORING",
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "DUI COMMITMENT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-30T10:00:00",
+        "arrestType": "DUI COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2021-01-12T00:00:00",
+        "incident": "21-W00223",
+        "court": "SWMC",
+        "courtReference": "SC72656",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Serving Commit",
+        "arrestType": "DUI COMMITMENT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T11:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "722593-20261230012000",
     "nameNumber": "722593",
     "name": "TORRES-LARRETA, DANIEL",
@@ -125,7 +162,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": 3500,
+    "bondTotal": null,
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -133,9 +170,9 @@
         "incident": "26-SP2031",
         "court": "DC",
         "courtReference": "6A0455495",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -145,9 +182,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "PA0009422",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       },
@@ -157,9 +194,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "PA0009423",
-        "bailAmount": 2000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
@@ -836,10 +873,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-28T21:11:30",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T11:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -6400,7 +6437,7 @@
     "name": "ANDERSON, MEGAN SASHA",
     "bookedAt": "2026-12-16T16:40:00",
     "scheduledRelease": null,
-    "location": "R107",
+    "location": "R106",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -6843,7 +6880,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 29000,
+    "bondTotal": 26000,
     "charges": [
       {
         "description": "DANGEROUS WEAPONS",
@@ -7091,9 +7128,9 @@
         "incident": "24-A04032",
         "court": "AMC",
         "courtReference": "4A0420292",
-        "bailAmount": 3000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -7104,8 +7141,8 @@
         "court": "AMC",
         "courtReference": "4A0420292",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Dismissed",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
