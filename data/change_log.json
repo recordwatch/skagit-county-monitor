@@ -1,5 +1,29 @@
 [
   {
+    "id": "9790-20261229173500",
+    "nameNumber": "9790",
+    "name": "DEUTSCH, STEPHANIE MARIE",
+    "bookedAt": "2026-12-29T17:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T19:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "401367-20261229153500",
     "nameNumber": "401367",
     "name": "DAVIS, PARKER DOUGLAS",
@@ -78,7 +102,7 @@
     "name": "WILLIS, KYLE WAYNE",
     "bookedAt": "2026-12-29T14:05:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [

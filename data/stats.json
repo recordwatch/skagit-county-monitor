@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T18:11:21",
+  "generatedAt": "2026-12-29T19:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1059,
-    "bookingsObserved": 856,
+    "bookingsTracked": 1060,
+    "bookingsObserved": 857,
     "releasesObserved": 910,
-    "inCustody": 149,
-    "uniquePeople": 970
+    "inCustody": 150,
+    "uniquePeople": 971
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 8,
+      "booked": 9,
       "released": 13
     }
   ],
@@ -528,12 +528,12 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 12,
-      "pct": 8.8
+      "pct": 8.7
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,37 +543,37 @@
     {
       "name": "J",
       "count": 9,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "K",
       "count": 16,
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "M",
       "count": 9,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 13,
-      "pct": 9.5
+      "pct": 9.4
     },
     {
       "name": "N",
-      "count": 14,
-      "pct": 10.2
+      "count": 15,
+      "pct": 10.9
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 18.2
+      "pct": 18.1
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "R",
@@ -633,12 +633,12 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 54.2,
+    "currentMedianDaysHeld": 53.3,
     "currentLongestDaysHeld": 1012.8
   },
   "bond": {
     "withBond": 112,
-    "noBond": 37,
+    "noBond": 38,
     "medianBond": 50000,
     "maxBond": 1350000,
     "totalBond": 17914500
