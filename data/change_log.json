@@ -67,10 +67,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T03:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -140,10 +140,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T00:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -201,10 +201,10 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T00:11:20",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -347,10 +347,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T18:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -603,10 +603,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T11:11:24",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T12:11:23",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
