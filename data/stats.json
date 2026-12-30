@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T15:11:32",
+  "generatedAt": "2026-12-29T16:11:48",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1057,
-    "bookingsObserved": 854,
-    "releasesObserved": 907,
+    "bookingsTracked": 1058,
+    "bookingsObserved": 855,
+    "releasesObserved": 908,
     "inCustody": 150,
     "uniquePeople": 969
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 6,
-      "released": 10
+      "booked": 7,
+      "released": 11
     }
   ],
   "topCharges": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 214,
+      "count": 215,
       "pct": 6.5
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
-      "count": 56,
+      "count": 57,
       "pct": 1.7
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 233,
-      "pct": 22.1,
+      "pct": 22,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "WA STATE PATROL",
       "count": 159,
-      "pct": 15.1,
+      "pct": 15,
       "label": "WA STATE PATROL"
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 136,
-      "pct": 12.9,
+      "count": 137,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1523,
+      "count": 1525,
       "pct": 46.4,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
       "count": 586,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 388,
-      "pct": 11.8,
+      "count": 391,
+      "pct": 11.9,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -387,12 +387,12 @@
       "pct": 21.2
     },
     {
-      "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 166,
-      "pct": 15.7
+      "name": "INVESTIGATIVE HOLD",
+      "count": 167,
+      "pct": 15.8
     },
     {
-      "name": "INVESTIGATIVE HOLD",
+      "name": "MISDEMEANOR WARRANT ARREST",
       "count": 166,
       "pct": 15.7
     },
@@ -429,7 +429,7 @@
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 28,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DUI WARRANT ARREST",
@@ -460,8 +460,8 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1167,
-      "pct": 48.7
+      "count": 1173,
+      "pct": 48.8
     },
     {
       "name": "Sentence Complete Release",
@@ -481,12 +481,12 @@
     {
       "name": "Serving Commit",
       "count": 150,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "Dismissed",
       "count": 143,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "Amended",
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 7.2
+      "count": 9,
+      "pct": 6.5
     },
     {
       "name": "K",
@@ -562,18 +562,18 @@
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 10.9
+      "count": 16,
+      "pct": 11.6
     },
     {
       "name": "P",
-      "count": 24,
-      "pct": 17.4
+      "count": 25,
+      "pct": 18.1
     },
     {
       "name": "Q",
-      "count": 21,
-      "pct": 15.2
+      "count": 20,
+      "pct": 14.5
     },
     {
       "name": "R",
@@ -584,13 +584,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 769,
+      "count": 765,
       "pct": 94
     },
     {
       "name": "SCRAM With Bail",
       "count": 42,
-      "pct": 5.1
+      "pct": 5.2
     },
     {
       "name": "Cash Only",
@@ -600,13 +600,13 @@
   ],
   "releaseSources": {
     "official": 892,
-    "observed": 15,
+    "observed": 16,
     "reportOnly": 40
   },
   "stay": {
-    "releasedCount": 904,
+    "releasedCount": 905,
     "medianDays": 1.6,
-    "meanDays": 22.4,
+    "meanDays": 22.6,
     "buckets": [
       {
         "label": "< 1 day",
@@ -630,18 +630,18 @@
       },
       {
         "label": "3+ months",
-        "count": 59
+        "count": 60
       }
     ],
-    "currentMedianDaysHeld": 54,
-    "currentLongestDaysHeld": 1012.6
+    "currentMedianDaysHeld": 53.2,
+    "currentLongestDaysHeld": 1012.7
   },
   "bond": {
-    "withBond": 113,
-    "noBond": 37,
+    "withBond": 111,
+    "noBond": 39,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17953000
+    "totalBond": 17898000
   },
   "chargesPerBooking": 3.1
 }

@@ -1,5 +1,90 @@
 [
   {
+    "id": "430379-20261229140500",
+    "nameNumber": "430379",
+    "name": "WILLIS, KYLE WAYNE",
+    "bookedAt": "2026-12-29T14:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-29T13:30:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "THEFT WITH INTENT TO RESELL",
+        "offenseDate": "2026-12-29T13:30:00",
+        "incident": "26-B09224",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB",
+        "offenseDate": "2026-12-29T13:30:00",
+        "incident": "26-B09224",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "offenseDate": "2025-09-18T00:00:00",
+        "incident": "25-M15151",
+        "court": "MVMC",
+        "courtReference": "5A0796024",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2017-10-17T00:00:00",
+        "incident": "25-M1683",
+        "court": "MVMC",
+        "courtReference": "5A0871002",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB",
+        "offenseDate": "2025-10-09T00:00:00",
+        "incident": "25-M16362",
+        "court": "MVMC",
+        "courtReference": "5A0870998",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T16:11:48",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "198888-20261229140000",
     "nameNumber": "198888",
     "name": "FORNSBY, SHEENA ELAINE",
@@ -79,7 +164,7 @@
     "name": "HAMMOND, RANDY RAY JR",
     "bookedAt": "2026-12-29T10:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -420,7 +505,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "FORGERY FALSELY MAKES/ALTERS WRITTEN DOC",
@@ -428,9 +513,9 @@
         "incident": "26-M03493",
         "court": "SC",
         "courtReference": "26-1-00147-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -441,8 +526,8 @@
         "court": "SC",
         "courtReference": "26-1-00147-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -452,9 +537,9 @@
         "incident": "26-B01871",
         "court": "SC",
         "courtReference": "26-1-00342-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -465,8 +550,8 @@
         "court": "SC",
         "courtReference": "26-1-00342-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -477,8 +562,8 @@
         "court": "SC",
         "courtReference": "26-1-00342-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       }
@@ -505,7 +590,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 5000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
@@ -513,9 +598,9 @@
         "incident": "24-B06773",
         "court": "SC",
         "courtReference": "24-1-00911-29",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -3956,7 +4041,7 @@
     "name": "ROCK, ALIJA CINCERE",
     "bookedAt": "2026-12-21T08:15:00",
     "scheduledRelease": null,
-    "location": "J102",
+    "location": "P205",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -55262,10 +55347,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T16:11:48",
+    "releaseSource": "observed",
     "baseline": true
   },
   {
@@ -62558,7 +62643,7 @@
       },
       {
         "description": "COMM WITH MINOR-IMORAL PURPOSE FELONY",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-11-10T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62570,7 +62655,7 @@
       },
       {
         "description": "INCEST 2ND DEGREE -ATTEMPT",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-10-01T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62582,7 +62667,7 @@
       },
       {
         "description": "INCEST 1ST DEGREE",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-10-01T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62594,7 +62679,7 @@
       },
       {
         "description": "CHILD MOLESTATION 2ND DEGREE -ATTEMPT",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-10-01T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62606,7 +62691,7 @@
       },
       {
         "description": "RAPE CHILD 2ND DEGREE",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-10-01T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62618,7 +62703,7 @@
       },
       {
         "description": "SEXUAL EXPLOIT MINOR THREAT OR FORCE",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-11-10T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62630,7 +62715,7 @@
       },
       {
         "description": "INTIMIDATING A WITNESS",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2025-07-31T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
@@ -62642,7 +62727,7 @@
       },
       {
         "description": "COMM WITH MINOR-IMORAL PURPOSE FELONY",
-        "offenseDate": "2026-01-22T08:41:00",
+        "offenseDate": "2024-11-11T00:00:00",
         "incident": "25-11026",
         "court": "SC",
         "courtReference": "26-1-00043-29",
