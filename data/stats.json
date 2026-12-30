@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:11:21",
+  "generatedAt": "2026-12-29T21:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1060,
@@ -178,7 +178,7 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 164,
+      "count": 165,
       "pct": 5
     },
     {
@@ -633,8 +633,8 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 53.3,
-    "currentLongestDaysHeld": 1012.8
+    "currentMedianDaysHeld": 53.4,
+    "currentLongestDaysHeld": 1012.9
   },
   "bond": {
     "withBond": 112,
