@@ -463,7 +463,7 @@
         "courtReference": "26-1-00093-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": null,
+        "disposition": "Sanction Release",
         "arrestType": "DEPT OF CORRECTIONS HOLD",
         "agency": "DEPARTMENT OF CORRECTIONS"
       }
@@ -507,8 +507,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-29T13:11:20",
-    "releasedAt": "2026-12-29T14:11:22",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T13:25:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -605,8 +605,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-29T05:11:35",
-    "releasedAt": "2026-12-29T10:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T09:40:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -642,8 +642,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-29T03:11:23",
-    "releasedAt": "2026-12-29T12:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T11:40:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -716,8 +716,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-29T02:11:21",
-    "releasedAt": "2026-12-29T12:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T11:40:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -765,8 +765,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-29T02:11:21",
-    "releasedAt": "2026-12-29T13:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T12:50:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -923,8 +923,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-28T17:11:22",
-    "releasedAt": "2026-12-29T17:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T16:45:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -960,8 +960,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-28T17:11:22",
-    "releasedAt": "2026-12-29T17:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T16:45:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1468,8 +1468,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-28T15:11:19",
-    "releasedAt": "2026-12-29T10:36:56",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T10:05:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1505,8 +1505,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-28T15:11:19",
-    "releasedAt": "2026-12-29T10:36:56",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T10:05:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1591,8 +1591,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-28T13:11:22",
-    "releasedAt": "2026-12-29T13:11:20",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T12:25:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -5814,8 +5814,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-17T20:11:14",
-    "releasedAt": "2026-12-29T10:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T09:40:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -59766,8 +59766,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-10-10T21:57:03",
-    "releasedAt": "2026-12-29T10:11:21",
-    "releaseSource": "observed",
+    "releasedAt": "2026-12-29T09:00:00",
+    "releaseSource": "official",
     "baseline": true
   },
   {
