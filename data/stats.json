@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:11:22",
+  "generatedAt": "2026-12-30T02:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1062,
@@ -542,8 +542,8 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 7.1
+      "count": 11,
+      "pct": 7.7
     },
     {
       "name": "K",
@@ -553,7 +553,7 @@
     {
       "name": "M",
       "count": 9,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "MALE WORK RELEASE (E102)",
@@ -563,22 +563,22 @@
     {
       "name": "N",
       "count": 17,
-      "pct": 12.1
+      "pct": 12
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "R",
       "count": 11,
-      "pct": 7.8
+      "pct": 7.7
     }
   ],
   "bailTypes": [
@@ -633,7 +633,7 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 51.9,
+    "currentMedianDaysHeld": 52,
     "currentLongestDaysHeld": 1013.1
   },
   "bond": {
