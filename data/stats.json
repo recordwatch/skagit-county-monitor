@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:11:21",
+  "generatedAt": "2026-12-30T13:37:02",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1065,
@@ -552,8 +552,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 6.6
+      "count": 10,
+      "pct": 7.3
     },
     {
       "name": "MALE WORK RELEASE (E102)",
@@ -572,8 +572,8 @@
     },
     {
       "name": "Q",
-      "count": 22,
-      "pct": 16.1
+      "count": 21,
+      "pct": 15.3
     },
     {
       "name": "R",
@@ -584,13 +584,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 764,
+      "count": 767,
       "pct": 94
     },
     {
       "name": "SCRAM With Bail",
       "count": 42,
-      "pct": 5.2
+      "pct": 5.1
     },
     {
       "name": "Cash Only",
@@ -637,11 +637,11 @@
     "currentLongestDaysHeld": 1013.6
   },
   "bond": {
-    "withBond": 110,
-    "noBond": 38,
+    "withBond": 111,
+    "noBond": 37,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17898000
+    "totalBond": 17908000
   },
   "chargesPerBooking": 3.1
 }

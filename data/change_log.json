@@ -15,7 +15,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "DUI",
@@ -23,8 +23,8 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00950388",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -36,7 +36,7 @@
         "court": "DC",
         "courtReference": "T00950388",
         "bailAmount": null,
-        "bailType": null,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -47,8 +47,8 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00950390",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI WARRANT ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
@@ -6926,7 +6926,7 @@
     "name": "BROOKS, JEFFREY SCOTT",
     "bookedAt": "2026-12-16T12:47:00",
     "scheduledRelease": null,
-    "location": "Q108",
+    "location": "M103",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
