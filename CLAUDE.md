@@ -123,6 +123,12 @@ roster, tracks bookings and releases, and serves a static site.
 - `data/stats.json` — precomputed stats (`stats.js`)
 - `data/status.json` — `{ inCustody, lastUpdated, rosterReportRunAt }`
 
+## Look
+- Gray look since 2026-12-30, shared with wajaildata.org: palette in `frontend/src/theme.css` (from `mason-jail-roster` `GRAY_COLORS`), Barlow Condensed headings, Lato body, Cardo italic names in a lighter card, charcoal top bar, double line kept under the header
+- Light only: dark mode and its toggle were removed (user's call); page is cream `#F2EFE6`, name cards `#FBF9F4`
+- Red, yellow and green are only for data, never decoration; no blue
+- Dates read like the dateline at the top (`prettyDateTime` and `longDateTime` in `frontend/src/format.js`)
+
 ## Local dev
 - `ROSTER_HTML_FILE=r.html RELEASES_HTML_FILE=rel.html node scrape.js` parses saved pages
 - Frontend: copy `data/*.json` into `frontend/public/data/`, then `cd frontend && npm run dev`
