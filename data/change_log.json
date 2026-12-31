@@ -1,5 +1,29 @@
 [
   {
+    "id": "305511-20261230153000",
+    "nameNumber": "305511",
+    "name": "BANTA, CHAD JAMESSON",
+    "bookedAt": "2026-12-30T15:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T16:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "608693-20261230120000",
     "nameNumber": "608693",
     "name": "ROSS, RAYMOND WILLIAM",
@@ -27702,10 +27726,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-11T11:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-30T16:11:22",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -34572,9 +34596,14 @@
         "arrestDate": "2026-10-31T17:30:00",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "arrestDate": "2026-12-30T15:00:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 35000,
     "charges": [
       {
         "description": "RESISTING ARREST",
@@ -34635,6 +34664,18 @@
         "disposition": "Sanction Release",
         "arrestType": "INVESTIGATIVE HOLD",
         "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 2ND BODILY HARM",
+        "offenseDate": "2026-11-29T00:00:00",
+        "incident": "26-14335",
+        "court": "SC",
+        "courtReference": "26-1-00707-29",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
       }
     ],
     "status": "in_custody",
