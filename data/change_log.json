@@ -6,13 +6,13 @@
     "bookedAt": "2026-12-31T01:00:00",
     "scheduledRelease": null,
     "location": "N203",
-    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T00:32:00",
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": 10000,
@@ -27,7 +27,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       },
       {
         "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
@@ -39,7 +39,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "status": "in_custody",
