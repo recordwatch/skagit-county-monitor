@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:11:21",
+  "generatedAt": "2026-12-31T01:44:48",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1068,
@@ -193,7 +193,7 @@
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
-      "count": 83,
+      "count": 84,
       "pct": 2.5
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 110,
+      "count": 111,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 769,
+      "count": 770,
       "pct": 94
     },
     {
