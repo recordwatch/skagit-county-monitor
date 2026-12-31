@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:11:22",
+  "generatedAt": "2026-12-30T17:11:21",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1067,
@@ -214,12 +214,12 @@
     {
       "name": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
       "count": 58,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
       "count": 58,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 235,
-      "pct": 22.1,
+      "pct": 22,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 226,
-      "pct": 21.2,
+      "count": 227,
+      "pct": 21.3,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 596,
+      "count": 597,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -387,14 +387,14 @@
       "pct": 21.2
     },
     {
-      "name": "INVESTIGATIVE HOLD",
+      "name": "MISDEMEANOR WARRANT ARREST",
       "count": 168,
       "pct": 15.8
     },
     {
-      "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 167,
-      "pct": 15.7
+      "name": "INVESTIGATIVE HOLD",
+      "count": 168,
+      "pct": 15.8
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -460,23 +460,23 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1188,
+      "count": 1193,
       "pct": 49
     },
     {
       "name": "Sentence Complete Release",
       "count": 242,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "Declined To Prosecute",
-      "count": 193,
+      "count": 195,
       "pct": 8
     },
     {
       "name": "Dept Of Corrections Release",
       "count": 176,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "Serving Commit",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 769,
+      "count": 773,
       "pct": 94
     },
     {
@@ -637,11 +637,11 @@
     "currentLongestDaysHeld": 1013.7
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 38,
+    "withBond": 113,
+    "noBond": 36,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17933000
+    "totalBond": 17921500
   },
   "chargesPerBooking": 3.1
 }
