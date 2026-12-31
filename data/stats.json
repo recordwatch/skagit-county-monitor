@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T03:11:20",
+  "generatedAt": "2026-12-31T04:11:23",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1069,
-    "bookingsObserved": 866,
+    "bookingsTracked": 1070,
+    "bookingsObserved": 867,
     "releasesObserved": 920,
-    "inCustody": 149,
-    "uniquePeople": 978
+    "inCustody": 150,
+    "uniquePeople": 979
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -189,7 +189,7 @@
     {
       "name": "ASSAULT 4TH DEGREE DV",
       "count": 108,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "VIOL DUI RESTRICTIONS - IGNITION INTERLOCK VIOLATION",
@@ -272,13 +272,13 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 227,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
       "count": 163,
-      "pct": 15.3,
+      "pct": 15.2,
       "label": "WA STATE PATROL"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 38,
+      "count": 39,
       "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1530,
-      "pct": 46,
+      "count": 1532,
+      "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
     {
@@ -384,7 +384,7 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 226,
-      "pct": 21.2
+      "pct": 21.1
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -398,7 +398,7 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 133,
+      "count": 134,
       "pct": 12.5
     },
     {
@@ -419,7 +419,7 @@
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 39,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -465,7 +465,7 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 243,
+      "count": 244,
       "pct": 10
     },
     {
@@ -480,8 +480,8 @@
     },
     {
       "name": "Serving Commit",
-      "count": 150,
-      "pct": 6.2
+      "count": 149,
+      "pct": 6.1
     },
     {
       "name": "Dismissed",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 10,
-      "pct": 7.2
+      "count": 11,
+      "pct": 7.9
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "M",
@@ -568,12 +568,12 @@
     {
       "name": "P",
       "count": 23,
-      "pct": 16.7
+      "pct": 16.5
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "R",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 770,
+      "count": 772,
       "pct": 94
     },
     {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 55.5,
-    "currentLongestDaysHeld": 1014.1
+    "currentMedianDaysHeld": 54.7,
+    "currentLongestDaysHeld": 1014.2
   },
   "bond": {
-    "withBond": 112,
+    "withBond": 113,
     "noBond": 37,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17912000
+    "totalBond": 17922000
   },
   "chargesPerBooking": 3.1
 }

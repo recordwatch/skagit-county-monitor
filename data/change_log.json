@@ -1,11 +1,60 @@
 [
   {
+    "id": "167531-20261231010000",
+    "nameNumber": "167531",
+    "name": "TSERGER, VLADIMIR N",
+    "bookedAt": "2026-12-31T01:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T00:32:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
+        "offenseDate": "2026-05-18T00:00:00",
+        "incident": "26-B03612",
+        "court": "SC",
+        "courtReference": "26-1-00274-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      },
+      {
+        "description": "MAL MIS 3RD-PHYCIAL DAMAGE",
+        "offenseDate": "2026-05-18T00:00:00",
+        "incident": "26-B03612",
+        "court": "SC",
+        "courtReference": "26-1-00274-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T04:11:23",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "470678-20261231005000",
     "nameNumber": "470678",
     "name": "VIVANCO-HERNANDEZ, VERONICA",
     "bookedAt": "2026-12-31T00:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J105",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -34547,7 +34596,7 @@
         "courtReference": "5A0261746",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       },
