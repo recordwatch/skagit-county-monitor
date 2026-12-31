@@ -1,5 +1,42 @@
 [
   {
+    "id": "739523-20261231064500",
+    "nameNumber": "739523",
+    "name": "HAMNER, APRIL DAWN",
+    "bookedAt": "2026-12-31T06:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T07:13:57",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "offenseDate": "2026-06-21T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "PA0009464",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T08:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "167531-20261231010000",
     "nameNumber": "167531",
     "name": "TSERGER, VLADIMIR N",
