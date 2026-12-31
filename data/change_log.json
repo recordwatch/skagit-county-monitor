@@ -103,7 +103,7 @@
     "name": "MUNIZ, MELECIO MAURICE",
     "bookedAt": "2026-12-30T11:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
@@ -1490,7 +1490,7 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": 30000,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "FORGERY KNOWINGLY USE/POSSES/DISPOSE FORGED DOC",
@@ -1522,8 +1522,8 @@
         "incident": "25-M13595",
         "court": "SC",
         "courtReference": "25-1-00675-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1535,7 +1535,7 @@
         "court": "SC",
         "courtReference": "25-1-00675-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
@@ -1547,7 +1547,7 @@
         "court": "SC",
         "courtReference": "25-1-00675-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
