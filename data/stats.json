@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:44:20",
+  "generatedAt": "2026-12-31T10:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1072,
@@ -460,7 +460,7 @@
   "dispositions": [
     {
       "name": "Own Recognizance Release",
-      "count": 1201,
+      "count": 1202,
       "pct": 49.2
     },
     {
@@ -491,7 +491,7 @@
     {
       "name": "Amended",
       "count": 116,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "Bail Bond Release",
@@ -641,7 +641,7 @@
     "noBond": 38,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17912000
+    "totalBond": 17921500
   },
   "chargesPerBooking": 3.1
 }
