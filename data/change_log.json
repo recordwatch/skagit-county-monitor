@@ -1,5 +1,54 @@
 [
   {
+    "id": "698052-20261231133000",
+    "nameNumber": "698052",
+    "name": "SNEKVIK, KATHERINE CHAN",
+    "bookedAt": "2026-12-31T13:30:00",
+    "scheduledRelease": null,
+    "location": "J208",
+    "arrestingAgency": "SKAGIT COUNTY JAIL",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T13:30:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "FORGERY FALSELY MAKES/ALTERS WRITTEN DOC",
+        "offenseDate": "2024-09-25T00:00:00",
+        "incident": "24-B00347",
+        "court": "SC",
+        "courtReference": "24-1-00716-29",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      },
+      {
+        "description": "FORGERY FALSELY MAKES/ALTERS WRITTEN DOC",
+        "offenseDate": "2024-01-11T00:00:00",
+        "incident": "24-B00347",
+        "court": "SC",
+        "courtReference": "24-1-00716-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY JAIL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T15:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "280298-20261231093000",
     "nameNumber": "280298",
     "name": "CLARK, CARL LEE",
@@ -16223,10 +16272,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T15:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T15:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
