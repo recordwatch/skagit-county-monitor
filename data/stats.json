@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:11:23",
+  "generatedAt": "2026-12-31T00:11:24",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1068,
@@ -9,11 +9,6 @@
     "uniquePeople": 977
   },
   "bookingsByDay": [
-    {
-      "date": "2026-12-01",
-      "booked": 13,
-      "released": 13
-    },
     {
       "date": "2026-12-02",
       "booked": 19,
@@ -158,13 +153,18 @@
       "date": "2026-12-30",
       "booked": 6,
       "released": 9
+    },
+    {
+      "date": "2026-12-31",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
       "count": 264,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -178,12 +178,12 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 167,
-      "pct": 5
+      "count": 168,
+      "pct": 5.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 165,
+      "count": 167,
       "pct": 5
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "OTHR",
-      "count": 158,
+      "count": 160,
       "pct": 4.8,
       "label": "Other"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "SWMC",
-      "count": 109,
+      "count": 110,
       "pct": 3.3,
       "label": "Sedro-Woolley Municipal Court"
     },
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 767,
+      "count": 769,
       "pct": 94
     },
     {
@@ -641,7 +641,7 @@
     "noBond": 37,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17906500
+    "totalBond": 17912000
   },
   "chargesPerBooking": 3.1
 }
