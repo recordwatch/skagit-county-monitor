@@ -1,5 +1,29 @@
 [
   {
+    "id": "470678-20261231005000",
+    "nameNumber": "470678",
+    "name": "VIVANCO-HERNANDEZ, VERONICA",
+    "bookedAt": "2026-12-31T00:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T02:11:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "682858-20261230222000",
     "nameNumber": "682858",
     "name": "HALL, JAMES EUGENE",
