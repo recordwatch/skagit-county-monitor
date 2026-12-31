@@ -5,7 +5,7 @@
     "name": "CLARK, CARL LEE",
     "bookedAt": "2026-12-31T09:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "P208",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -262,10 +262,10 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T23:11:23",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -434,7 +434,7 @@
     "name": "MUNIZ, MELECIO MAURICE",
     "bookedAt": "2026-12-30T11:45:00",
     "scheduledRelease": null,
-    "location": "N107",
+    "location": "P107",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
@@ -1180,10 +1180,10 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T02:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T14:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -3461,7 +3461,7 @@
     "name": "CORNWELL, DEVIN WILLIAM",
     "bookedAt": "2026-12-23T11:50:00",
     "scheduledRelease": null,
-    "location": "N201",
+    "location": "P203",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [

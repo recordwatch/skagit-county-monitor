@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T13:11:20",
+  "generatedAt": "2026-12-31T14:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1073,
     "bookingsObserved": 870,
-    "releasesObserved": 923,
-    "inCustody": 150,
+    "releasesObserved": 925,
+    "inCustody": 148,
     "uniquePeople": 981
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-31",
       "booked": 4,
-      "released": 3
+      "released": 5
     }
   ],
   "topCharges": [
@@ -543,12 +543,12 @@
     {
       "name": "J",
       "count": 11,
-      "pct": 7.9
+      "pct": 8
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 12.2
+      "pct": 12.3
     },
     {
       "name": "M",
@@ -558,22 +558,22 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.6
+      "pct": 8.7
     },
     {
       "name": "N",
-      "count": 13,
-      "pct": 9.4
+      "count": 10,
+      "pct": 7.2
     },
     {
       "name": "P",
-      "count": 25,
-      "pct": 18
+      "count": 28,
+      "pct": 20.3
     },
     {
       "name": "Q",
-      "count": 20,
-      "pct": 14.4
+      "count": 19,
+      "pct": 13.8
     },
     {
       "name": "R",
@@ -600,21 +600,21 @@
   ],
   "releaseSources": {
     "official": 915,
-    "observed": 8,
+    "observed": 10,
     "reportOnly": 41
   },
   "stay": {
-    "releasedCount": 920,
+    "releasedCount": 922,
     "medianDays": 1.6,
-    "meanDays": 22.3,
+    "meanDays": 22.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 336
+        "count": 337
       },
       {
         "label": "1–3 days",
-        "count": 245
+        "count": 246
       },
       {
         "label": "3–7 days",
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 55,
+    "currentMedianDaysHeld": 56,
     "currentLongestDaysHeld": 1014.6
   },
   "bond": {
-    "withBond": 110,
+    "withBond": 108,
     "noBond": 40,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17825500
+    "totalBond": 17788500
   },
   "chargesPerBooking": 3.1
 }
