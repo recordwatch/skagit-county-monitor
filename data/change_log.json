@@ -138,7 +138,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 6500,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -146,9 +146,9 @@
         "incident": "26-A02091",
         "court": "AMC",
         "courtReference": "6A0139670",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -160,7 +160,7 @@
         "courtReference": "6A0138641",
         "bailAmount": 500,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -172,7 +172,7 @@
         "courtReference": "6A0138641",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -184,7 +184,7 @@
         "courtReference": "3A0081887",
         "bailAmount": 3500,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       },
@@ -208,7 +208,7 @@
         "courtReference": "3A0081887",
         "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
@@ -334,7 +334,7 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "DUI",
@@ -342,9 +342,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00950388",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "WA STATE PATROL"
       },
@@ -355,8 +355,8 @@
         "court": "DC",
         "courtReference": "T00950388",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "WA STATE PATROL"
       },
@@ -366,9 +366,9 @@
         "incident": null,
         "court": "DC",
         "courtReference": "T00950390",
-        "bailAmount": 5000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "DUI WARRANT ARREST",
         "agency": "WA STATE PATROL"
       }
@@ -28325,7 +28325,7 @@
     "name": "BAUER, THOMAS JOSEPH",
     "bookedAt": "2026-11-10T13:20:00",
     "scheduledRelease": "2027-01-07T18:20:00",
-    "location": "MALE WORK RELEASE (E102)",
+    "location": "P201",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
