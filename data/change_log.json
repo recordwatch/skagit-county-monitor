@@ -5,7 +5,7 @@
     "name": "HALL, JAMES EUGENE",
     "bookedAt": "2026-12-30T22:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N206",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -127,10 +127,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T16:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T01:11:21",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
