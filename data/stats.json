@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:11:22",
+  "generatedAt": "2026-12-31T03:11:20",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1069,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 264,
-      "pct": 7.9
+      "count": 265,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 162,
-      "pct": 15.2,
+      "count": 163,
+      "pct": 15.3,
       "label": "WA STATE PATROL"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "SC",
       "count": 1530,
-      "pct": 46.1,
+      "pct": 46,
       "label": "Skagit County Superior Court"
     },
     {
       "name": "DC",
-      "count": 597,
+      "count": 598,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 92,
-      "pct": 8.6
+      "count": 93,
+      "pct": 8.7
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
