@@ -116,10 +116,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-31T02:11:22",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T11:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -138,7 +138,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 6000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DWLS/R 3RD DEGREE",
@@ -158,8 +158,8 @@
         "incident": "26-A02115",
         "court": "AMC",
         "courtReference": "6A0138641",
-        "bailAmount": 500,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -171,7 +171,7 @@
         "court": "AMC",
         "courtReference": "6A0138641",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -182,8 +182,8 @@
         "incident": "23-W00319",
         "court": "SWMC",
         "courtReference": "3A0081887",
-        "bailAmount": 3500,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -207,7 +207,7 @@
         "court": "SWMC",
         "courtReference": "3A0081887",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
@@ -373,10 +373,10 @@
         "agency": "WA STATE PATROL"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T13:11:21",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T11:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -9015,7 +9015,7 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": 26000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "DWLS/R 1ST DEGREE",
@@ -9047,8 +9047,8 @@
         "incident": "25-B01739",
         "court": "BMC",
         "courtReference": "5A0247026",
-        "bailAmount": 1000,
-        "bailType": "Cash/Bond Accepted",
+        "bailAmount": null,
+        "bailType": null,
         "disposition": "Own Recognizance Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
