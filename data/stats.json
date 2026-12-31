@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T06:11:20",
+  "generatedAt": "2026-12-31T07:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1070,
-    "bookingsObserved": 867,
-    "releasesObserved": 920,
+    "bookingsTracked": 1071,
+    "bookingsObserved": 868,
+    "releasesObserved": 921,
     "inCustody": 150,
-    "uniquePeople": 979
+    "uniquePeople": 980
   },
   "bookingsByDay": [
     {
@@ -151,8 +151,8 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 6,
-      "released": 9
+      "booked": 7,
+      "released": 10
     },
     {
       "date": "2026-12-31",
@@ -179,7 +179,7 @@
     {
       "name": "DWLS/R 3RD DEGREE",
       "count": 168,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -233,8 +233,8 @@
     },
     {
       "name": "IDENTITY THEFT 2ND",
-      "count": 48,
-      "pct": 1.4
+      "count": 49,
+      "pct": 1.5
     },
     {
       "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 235,
-      "pct": 22,
+      "count": 236,
+      "pct": 22.1,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1532,
+      "count": 1534,
       "pct": 46.1,
       "label": "Skagit County Superior Court"
     },
@@ -438,8 +438,8 @@
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
-      "count": 20,
-      "pct": 1.9
+      "count": 21,
+      "pct": 2
     },
     {
       "name": "REVOCATION OF PR",
@@ -599,18 +599,18 @@
     }
   ],
   "releaseSources": {
-    "official": 904,
-    "observed": 16,
-    "reportOnly": 40
+    "official": 915,
+    "observed": 6,
+    "reportOnly": 41
   },
   "stay": {
-    "releasedCount": 917,
+    "releasedCount": 918,
     "medianDays": 1.6,
     "meanDays": 22.3,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 333
+        "count": 334
       },
       {
         "label": "1–3 days",
