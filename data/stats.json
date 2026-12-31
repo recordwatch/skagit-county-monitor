@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:11:19",
+  "generatedAt": "2026-12-30T22:11:22",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1067,
@@ -584,13 +584,13 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 769,
+      "count": 764,
       "pct": 94
     },
     {
       "name": "SCRAM With Bail",
       "count": 42,
-      "pct": 5.1
+      "pct": 5.2
     },
     {
       "name": "Cash Only",
@@ -637,11 +637,11 @@
     "currentLongestDaysHeld": 1013.9
   },
   "bond": {
-    "withBond": 112,
-    "noBond": 37,
+    "withBond": 111,
+    "noBond": 38,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17910500
+    "totalBond": 17905500
   },
   "chargesPerBooking": 3.1
 }
