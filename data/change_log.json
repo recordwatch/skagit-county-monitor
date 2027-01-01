@@ -3874,7 +3874,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "HARASSEMENT/THREATS TO KILL - FELONY",
@@ -3882,9 +3882,9 @@
         "incident": "26-A05590",
         "court": "SC",
         "courtReference": "26-1-00621-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Bail Bond Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
