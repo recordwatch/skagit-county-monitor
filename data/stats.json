@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T03:11:15",
+  "generatedAt": "2027-01-01T04:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1092,
-    "bookingsObserved": 889,
+    "bookingsTracked": 1094,
+    "bookingsObserved": 891,
     "releasesObserved": 929,
-    "inCustody": 163,
-    "uniquePeople": 997
+    "inCustody": 165,
+    "uniquePeople": 999
   },
   "bookingsByDay": [
     {
@@ -151,20 +151,20 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 19,
+      "booked": 20,
       "released": 9
     },
     {
       "date": "2027-01-01",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 270,
-      "pct": 8
+      "count": 272,
+      "pct": 8.1
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -207,13 +207,13 @@
       "pct": 2.3
     },
     {
-      "name": "PROTECTION ORDER VIOLATION-DV",
+      "name": "RESISTING ARREST",
       "count": 60,
       "pct": 1.8
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 59,
+      "name": "PROTECTION ORDER VIOLATION-DV",
+      "count": 60,
       "pct": 1.8
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "MOUNT VERNON POLICE DEPT",
       "count": 243,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 230,
-      "pct": 21.1,
+      "count": 232,
+      "pct": 21.2,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "DC",
-      "count": 603,
-      "pct": 17.9,
+      "count": 607,
+      "pct": 18,
       "label": "Skagit County District Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "OTHR",
       "count": 160,
-      "pct": 4.8,
+      "pct": 4.7,
       "label": "Other"
     },
     {
@@ -383,7 +383,7 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 231,
+      "count": 232,
       "pct": 21.2
     },
     {
@@ -399,12 +399,12 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 136,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 96,
-      "pct": 8.8
+      "count": 97,
+      "pct": 8.9
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 783,
+      "count": 785,
       "pct": 94.1
     },
     {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 48.6,
-    "currentLongestDaysHeld": 1015.1
+    "currentMedianDaysHeld": 48.3,
+    "currentLongestDaysHeld": 1015.2
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 46,
-    "medianBond": 50000,
+    "withBond": 118,
+    "noBond": 47,
+    "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17914500
+    "totalBond": 17915500
   },
   "chargesPerBooking": 3.1
 }
