@@ -23406,7 +23406,7 @@
     "name": "SELL, KENNETH LEE DERRICK",
     "bookedAt": "2026-11-19T12:55:00",
     "scheduledRelease": null,
-    "location": "P201",
+    "location": "Q203",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -53837,7 +53837,7 @@
     "name": "DANSKIN, PAUL BENJAMIN",
     "bookedAt": "2026-09-13T20:00:00",
     "scheduledRelease": null,
-    "location": "M109",
+    "location": "M211",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -58156,7 +58156,7 @@
     "name": "AMES, KODY WADE",
     "bookedAt": "2026-08-07T01:40:00",
     "scheduledRelease": null,
-    "location": "P203",
+    "location": "Q205",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
