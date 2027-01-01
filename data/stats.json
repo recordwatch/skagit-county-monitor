@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T04:23:43",
+  "generatedAt": "2027-01-01T05:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1094,
-    "bookingsObserved": 891,
+    "bookingsTracked": 1095,
+    "bookingsObserved": 892,
     "releasesObserved": 929,
-    "inCustody": 165,
-    "uniquePeople": 999
+    "inCustody": 166,
+    "uniquePeople": 1000
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 5,
+      "booked": 6,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 272,
+      "count": 273,
       "pct": 8.1
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 167,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
@@ -237,13 +237,13 @@
       "pct": 1.5
     },
     {
-      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "name": "ATTEMPT TO ELUDE",
       "count": 45,
       "pct": 1.3
     },
     {
-      "name": "ATTEMPT TO ELUDE",
-      "count": 44,
+      "name": "CONT SUBST SCHED I/II-NARC/IV-FLN",
+      "count": 45,
       "pct": 1.3
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 243,
-      "pct": 22.2,
+      "count": 244,
+      "pct": 22.3,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 232,
-      "pct": 21.2,
+      "count": 231,
+      "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 141,
-      "pct": 12.9,
+      "count": 142,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 79,
-      "pct": 7.2,
+      "count": 80,
+      "pct": 7.3,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
-      "count": 41,
-      "pct": 3.8,
+      "count": 40,
+      "pct": 3.7,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SC",
-      "count": 1543,
+      "count": 1545,
       "pct": 45.8,
       "label": "Skagit County Superior Court"
     },
@@ -393,7 +393,7 @@
     },
     {
       "name": "INVESTIGATIVE HOLD",
-      "count": 170,
+      "count": 171,
       "pct": 15.6
     },
     {
@@ -409,7 +409,7 @@
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 76,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 8.9
+      "pct": 8.8
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -562,18 +562,18 @@
     },
     {
       "name": "N",
-      "count": 15,
-      "pct": 10.3
+      "count": 16,
+      "pct": 10.9
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "Q",
       "count": 18,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "R",
@@ -633,12 +633,12 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 48.3,
+    "currentMedianDaysHeld": 48,
     "currentLongestDaysHeld": 1015.2
   },
   "bond": {
     "withBond": 118,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 45000,
     "maxBond": 1350000,
     "totalBond": 17915500

@@ -1,5 +1,54 @@
 [
   {
+    "id": "745465-20270101040500",
+    "nameNumber": "745465",
+    "name": "HERNANDEZ-GOMEZ, AYZER CRISTOBAL",
+    "bookedAt": "2027-01-01T04:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "INVESTIGATIVE HOLD",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T00:25:00",
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2027-01-01T00:25:00",
+        "incident": "27-M00005",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T00:25:00",
+        "incident": "27-M00005",
+        "court": "SC",
+        "courtReference": "INV",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "INVESTIGATIVE HOLD",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T05:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "373650-20270101010000",
     "nameNumber": "373650",
     "name": "LAWS, BRADY J RYAN",
@@ -324,7 +373,7 @@
     "name": "LOPEZ, JONATHAN",
     "bookedAt": "2026-12-31T22:20:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -410,13 +459,13 @@
     "bookedAt": "2026-12-31T21:00:00",
     "scheduledRelease": "2027-01-03T21:00:00",
     "location": "J203",
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T20:43:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": null,
@@ -431,7 +480,7 @@
         "bailType": null,
         "disposition": "Serving Commit",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -447,13 +496,13 @@
     "bookedAt": "2026-12-31T20:50:00",
     "scheduledRelease": null,
     "location": "N207",
-    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "DUI WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T19:08:00",
         "arrestType": "DUI WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": 50000,
@@ -468,7 +517,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "DUI WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "status": "in_custody",
@@ -558,13 +607,13 @@
     "bookedAt": "2026-12-31T20:00:00",
     "scheduledRelease": null,
     "location": "N205",
-    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T19:29:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "bondTotal": 5000,
@@ -579,7 +628,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SWINOMISH POLICE DEPARTMENT"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "status": "in_custody",
