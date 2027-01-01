@@ -1,5 +1,42 @@
 [
   {
+    "id": "743964-20261231162500",
+    "nameNumber": "743964",
+    "name": "HULL, KYLE THOMAS",
+    "bookedAt": "2026-12-31T16:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T16:06:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-11-22T00:00:00",
+        "incident": "26-M17233",
+        "court": "MVMC",
+        "courtReference": "6A0442759",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T17:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "717011-20261231150500",
     "nameNumber": "717011",
     "name": "ROGERS, MATTHEW RICHARD",
@@ -91,7 +128,7 @@
     "name": "CHESNOKOV, OLEH",
     "bookedAt": "2026-12-31T13:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -251,10 +288,10 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-31T04:11:23",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T17:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
