@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:11:20",
+  "generatedAt": "2026-12-31T21:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1081,
@@ -283,8 +283,8 @@
     },
     {
       "name": "BURLINGTON POLICE DEPT",
-      "count": 139,
-      "pct": 12.9,
+      "count": 140,
+      "pct": 13,
       "label": "BURLINGTON POLICE DEPT"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "SKAGIT COUNTY JAIL",
-      "count": 15,
-      "pct": 1.4,
+      "count": 14,
+      "pct": 1.3,
       "label": "SKAGIT COUNTY JAIL"
     },
     {
@@ -634,14 +634,14 @@
       }
     ],
     "currentMedianDaysHeld": 53,
-    "currentLongestDaysHeld": 1014.8
+    "currentLongestDaysHeld": 1014.9
   },
   "bond": {
     "withBond": 112,
     "noBond": 41,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17833000
+    "totalBond": 17837500
   },
   "chargesPerBooking": 3.1
 }
