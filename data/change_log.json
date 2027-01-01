@@ -250,7 +250,7 @@
     "name": "NIELSEN, ABIGAIL LORETTA",
     "bookedAt": "2027-01-01T00:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J104",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -668,10 +668,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-31T22:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-01T12:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -64598,7 +64598,7 @@
     "name": "RUBIO, ISMAEL SIANEZ",
     "bookedAt": "2026-01-22T16:45:00",
     "scheduledRelease": null,
-    "location": "N104",
+    "location": "N106",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
