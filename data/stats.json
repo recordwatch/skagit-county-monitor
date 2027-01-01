@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:11:16",
+  "generatedAt": "2027-01-01T11:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1096,
@@ -495,7 +495,7 @@
     },
     {
       "name": "Bail Bond Release",
-      "count": 100,
+      "count": 101,
       "pct": 4.1
     },
     {
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 786,
+      "count": 785,
       "pct": 94.1
     },
     {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 47.8,
-    "currentLongestDaysHeld": 1015.4
+    "currentMedianDaysHeld": 47.9,
+    "currentLongestDaysHeld": 1015.5
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 49,
-    "medianBond": 45000,
+    "withBond": 117,
+    "noBond": 50,
+    "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17916500
+    "totalBond": 17911500
   },
   "chargesPerBooking": 3.1
 }
