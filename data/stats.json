@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T17:11:17",
+  "generatedAt": "2026-12-31T18:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1077,
-    "bookingsObserved": 874,
+    "bookingsTracked": 1081,
+    "bookingsObserved": 878,
     "releasesObserved": 928,
-    "inCustody": 149,
-    "uniquePeople": 984
+    "inCustody": 153,
+    "uniquePeople": 988
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 8,
+      "booked": 12,
       "released": 8
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 265,
-      "pct": 7.9
+      "count": 266,
+      "pct": 8
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 221,
-      "pct": 6.6
+      "count": 223,
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 239,
+      "count": 240,
       "pct": 22.2,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 227,
+      "count": 228,
       "pct": 21.1,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 164,
-      "pct": 15.2,
+      "count": 165,
+      "pct": 15.3,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "DC",
-      "count": 599,
+      "count": 600,
       "pct": 18,
       "label": "Skagit County District Court"
     },
     {
       "name": "MVMC",
-      "count": 398,
-      "pct": 11.9,
+      "count": 400,
+      "pct": 12,
       "label": "Mount Vernon Municipal Court"
     },
     {
@@ -384,11 +384,11 @@
     {
       "name": "MISDEMEANOR CITATION ARREST",
       "count": 227,
-      "pct": 21.1
+      "pct": 21
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 172,
+      "count": 173,
       "pct": 16
     },
     {
@@ -398,18 +398,18 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 135,
-      "pct": 12.5
+      "count": 136,
+      "pct": 12.6
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 93,
-      "pct": 8.6
+      "count": 94,
+      "pct": 8.7
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
       "count": 76,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "DEPT OF CORRECTIONS HOLD",
@@ -439,7 +439,7 @@
     {
       "name": "SUPERIOR COURT SUMMONS",
       "count": 21,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "REVOCATION OF PR",
@@ -528,12 +528,12 @@
     {
       "name": "DORM 1 (E101)",
       "count": 2,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.5
+      "pct": 9.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,48 +543,48 @@
     {
       "name": "J",
       "count": 12,
-      "pct": 8.8
+      "pct": 8.7
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.8
+      "pct": 8.7
     },
     {
       "name": "N",
-      "count": 10,
-      "pct": 7.3
+      "count": 11,
+      "pct": 8
     },
     {
       "name": "P",
       "count": 26,
-      "pct": 19
+      "pct": 18.8
     },
     {
       "name": "Q",
       "count": 19,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "R",
       "count": 10,
-      "pct": 7.3
+      "pct": 7.2
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 762,
+      "count": 764,
       "pct": 94
     },
     {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 56.1,
-    "currentLongestDaysHeld": 1014.7
+    "currentMedianDaysHeld": 52.9,
+    "currentLongestDaysHeld": 1014.8
   },
   "bond": {
-    "withBond": 110,
-    "noBond": 39,
+    "withBond": 111,
+    "noBond": 42,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17781000
+    "totalBond": 17783000
   },
   "chargesPerBooking": 3.1
 }

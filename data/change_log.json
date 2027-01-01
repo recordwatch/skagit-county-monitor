@@ -1,5 +1,54 @@
 [
   {
+    "id": "336612-20261231163000",
+    "nameNumber": "336612",
+    "name": "RODRIGUEZ, CARINA",
+    "bookedAt": "2026-12-31T16:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T15:58:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-11-22T00:00:00",
+        "incident": "26-M17233",
+        "court": "MVMC",
+        "courtReference": "6A0442761",
+        "bailAmount": 2000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2026-11-22T00:00:00",
+        "incident": "26-M17233",
+        "court": "MVMC",
+        "courtReference": "6A0442761",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "743964-20261231162500",
     "nameNumber": "743964",
     "name": "HULL, KYLE THOMAS",
@@ -37,12 +86,49 @@
     "baseline": false
   },
   {
+    "id": "605703-20261231160000",
+    "nameNumber": "605703",
+    "name": "OROPEZA-ALBOR, JOHNNY JESUS",
+    "bookedAt": "2026-12-31T16:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T15:25:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-31T15:25:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T01096719",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "717011-20261231150500",
     "nameNumber": "717011",
     "name": "ROGERS, MATTHEW RICHARD",
     "bookedAt": "2026-12-31T15:05:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N207",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -69,6 +155,54 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-31T16:11:33",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "38570-20261231145500",
+    "nameNumber": "38570",
+    "name": "KELTZ, DOUGLAS GAIL",
+    "bookedAt": "2026-12-31T14:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "595832-20261231145500",
+    "nameNumber": "595832",
+    "name": "STARKOVICH, PAISLEY ADA VANEA",
+    "bookedAt": "2026-12-31T14:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T12:56:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T18:11:16",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
