@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T02:11:15",
+  "generatedAt": "2027-01-01T03:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1091,
-    "bookingsObserved": 888,
+    "bookingsTracked": 1092,
+    "bookingsObserved": 889,
     "releasesObserved": 929,
-    "inCustody": 162,
-    "uniquePeople": 996
+    "inCustody": 163,
+    "uniquePeople": 997
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-      "count": 228,
+      "count": 229,
       "pct": 6.8
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 170,
+      "count": 171,
       "pct": 5.1
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE DV",
-      "count": 111,
+      "count": 112,
       "pct": 3.3
     },
     {
@@ -222,12 +222,12 @@
       "pct": 1.7
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 52,
+      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+      "count": 51,
       "pct": 1.5
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 51,
       "pct": 1.5
     },
@@ -253,7 +253,7 @@
     },
     {
       "name": "DWLS/R 2ND DEGREE",
-      "count": 37,
+      "count": 38,
       "pct": 1.1
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "MOUNT VERNON POLICE DEPT",
-      "count": 242,
-      "pct": 22.2,
+      "count": 243,
+      "pct": 22.3,
       "label": "MOUNT VERNON POLICE DEPT"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 166,
-      "pct": 15.2,
+      "count": 167,
+      "pct": 15.3,
       "label": "WA STATE PATROL"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "ANACORTES POLICE DEPT",
       "count": 79,
-      "pct": 7.3,
+      "pct": 7.2,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1543,
-      "pct": 45.9,
+      "pct": 45.8,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 411,
+      "count": 412,
       "pct": 12.2,
       "label": "Mount Vernon Municipal Court"
     },
@@ -363,8 +363,8 @@
     },
     {
       "name": "SWMC",
-      "count": 111,
-      "pct": 3.3,
+      "count": 115,
+      "pct": 3.4,
       "label": "Sedro-Woolley Municipal Court"
     },
     {
@@ -383,13 +383,13 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 230,
-      "pct": 21.1
+      "count": 231,
+      "pct": 21.2
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 177,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 95,
-      "pct": 8.7
+      "count": 96,
+      "pct": 8.8
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -444,7 +444,7 @@
     {
       "name": "REVOCATION OF PR",
       "count": 6,
-      "pct": 0.6
+      "pct": 0.5
     },
     {
       "name": "BOND SURR/REVOC ARREST",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.5
+      "pct": 3.4
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 9.2
+      "pct": 9
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -542,55 +542,55 @@
     },
     {
       "name": "J",
-      "count": 15,
-      "pct": 10.6
+      "count": 16,
+      "pct": 11
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 12
+      "pct": 11.7
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.5
+      "pct": 8.3
     },
     {
       "name": "N",
-      "count": 13,
-      "pct": 9.2
+      "count": 15,
+      "pct": 10.3
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17.6
+      "pct": 17.2
     },
     {
       "name": "Q",
       "count": 18,
-      "pct": 12.7
+      "pct": 12.4
     },
     {
       "name": "R",
       "count": 11,
-      "pct": 7.7
+      "pct": 7.6
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 779,
+      "count": 783,
       "pct": 94.1
     },
     {
       "name": "SCRAM With Bail",
       "count": 42,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "Cash Only",
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 50.1,
+    "currentMedianDaysHeld": 48.6,
     "currentLongestDaysHeld": 1015.1
   },
   "bond": {
-    "withBond": 116,
+    "withBond": 117,
     "noBond": 46,
     "medianBond": 50000,
     "maxBond": 1350000,
-    "totalBond": 17912500
+    "totalBond": 17914500
   },
   "chargesPerBooking": 3.1
 }
