@@ -91,7 +91,7 @@
     "name": "LAWS, BRADY J RYAN",
     "bookedAt": "2027-01-01T01:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J201",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -299,7 +299,7 @@
     "name": "CHEZICK, TYLER DEAN",
     "bookedAt": "2027-01-01T00:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N201",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -569,7 +569,7 @@
     "name": "VASQUEZ RODAS, WALTER",
     "bookedAt": "2026-12-31T20:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -1794,7 +1794,7 @@
     "name": "DEUTSCH, STEPHANIE MARIE",
     "bookedAt": "2026-12-29T17:35:00",
     "scheduledRelease": null,
-    "location": "J206",
+    "location": "R105",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
@@ -2926,7 +2926,7 @@
     "name": "PARKER, AMBER JENAE",
     "bookedAt": "2026-12-28T14:05:00",
     "scheduledRelease": null,
-    "location": "J210",
+    "location": "R202",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -3133,7 +3133,7 @@
     "name": "RAKKE, MARY JANE",
     "bookedAt": "2026-12-28T12:40:00",
     "scheduledRelease": null,
-    "location": "J107",
+    "location": "R205",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
