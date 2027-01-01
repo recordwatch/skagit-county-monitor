@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T06:11:17",
+  "generatedAt": "2027-01-01T07:11:15",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1095,
-    "bookingsObserved": 892,
+    "bookingsTracked": 1096,
+    "bookingsObserved": 893,
     "releasesObserved": 929,
-    "inCustody": 166,
-    "uniquePeople": 1000
+    "inCustody": 167,
+    "uniquePeople": 1001
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 6,
+      "booked": 7,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 273,
+      "count": 274,
       "pct": 8.1
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "WA STATE PATROL",
-      "count": 167,
+      "count": 168,
       "pct": 15.3,
       "label": "WA STATE PATROL"
     },
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 607,
+      "count": 608,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -403,7 +403,7 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 97,
+      "count": 98,
       "pct": 8.9
     },
     {
@@ -429,12 +429,12 @@
     {
       "name": "DUI WARRANT ARREST",
       "count": 29,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "DUI COMMITMENT ARREST",
       "count": 29,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "SUPERIOR COURT SUMMONS",
@@ -542,13 +542,13 @@
     },
     {
       "name": "J",
-      "count": 17,
-      "pct": 11.6
+      "count": 18,
+      "pct": 12.2
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "M",
@@ -558,17 +558,17 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "N",
       "count": 16,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 17
+      "pct": 16.9
     },
     {
       "name": "Q",
@@ -578,13 +578,13 @@
     {
       "name": "R",
       "count": 11,
-      "pct": 7.5
+      "pct": 7.4
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 785,
+      "count": 786,
       "pct": 94.1
     },
     {
@@ -599,8 +599,8 @@
     }
   ],
   "releaseSources": {
-    "official": 915,
-    "observed": 14,
+    "official": 923,
+    "observed": 6,
     "reportOnly": 41
   },
   "stay": {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 48,
+    "currentMedianDaysHeld": 47.7,
     "currentLongestDaysHeld": 1015.3
   },
   "bond": {
     "withBond": 118,
-    "noBond": 48,
+    "noBond": 49,
     "medianBond": 45000,
     "maxBond": 1350000,
-    "totalBond": 17915500
+    "totalBond": 17916500
   },
   "chargesPerBooking": 3.1
 }
