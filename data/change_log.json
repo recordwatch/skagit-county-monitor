@@ -176,7 +176,7 @@
     "name": "AIVLES, DANIEL JR",
     "bookedAt": "2027-01-01T00:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N108",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -49900,7 +49900,7 @@
     "name": "PAZOS-VALENCIA, MIGUEL ENRIQUE",
     "bookedAt": "2026-10-05T11:30:00",
     "scheduledRelease": "2027-02-21T19:30:00",
-    "location": "J105",
+    "location": "Q107",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "FELONY COMMITMENT ARREST",
     "arrests": [
