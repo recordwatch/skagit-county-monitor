@@ -275,7 +275,7 @@
     "name": "RODRIGUEZ, CARINA",
     "bookedAt": "2026-12-31T16:30:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R102",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -496,7 +496,7 @@
     "name": "STARKOVICH, PAISLEY ADA VANEA",
     "bookedAt": "2026-12-31T14:55:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J211",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
