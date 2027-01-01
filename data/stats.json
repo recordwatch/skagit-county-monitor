@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:17:36",
+  "generatedAt": "2027-01-01T13:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1096,
@@ -461,17 +461,17 @@
     {
       "name": "Own Recognizance Release",
       "count": 1204,
-      "pct": 49.1
+      "pct": 49
     },
     {
       "name": "Sentence Complete Release",
-      "count": 246,
-      "pct": 10
+      "count": 253,
+      "pct": 10.3
     },
     {
       "name": "Declined To Prosecute",
       "count": 195,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "Dept Of Corrections Release",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,22 +533,22 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
       "count": 1,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "J",
       "count": 16,
-      "pct": 10.5
+      "pct": 10.3
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "M",
@@ -558,27 +558,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "N",
-      "count": 19,
-      "pct": 12.4
+      "count": 21,
+      "pct": 13.5
     },
     {
       "name": "P",
       "count": 25,
-      "pct": 16.3
+      "pct": 16.1
     },
     {
       "name": "Q",
       "count": 19,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "R",
       "count": 14,
-      "pct": 9.2
+      "pct": 9
     }
   ],
   "bailTypes": [
@@ -634,7 +634,7 @@
       }
     ],
     "currentMedianDaysHeld": 48.3,
-    "currentLongestDaysHeld": 1015.5
+    "currentLongestDaysHeld": 1015.6
   },
   "bond": {
     "withBond": 117,
