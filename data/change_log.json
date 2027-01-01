@@ -1,5 +1,42 @@
 [
   {
+    "id": "717011-20261231150500",
+    "nameNumber": "717011",
+    "name": "ROGERS, MATTHEW RICHARD",
+    "bookedAt": "2026-12-31T15:05:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T15:02:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-31T15:02:00",
+        "incident": "26-B09265",
+        "court": "BMC",
+        "courtReference": "6A0455805",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T16:11:33",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "698052-20261231133000",
     "nameNumber": "698052",
     "name": "SNEKVIK, KATHERINE CHAN",
@@ -44,6 +81,43 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-31T15:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "721457-20261231133000",
+    "nameNumber": "721457",
+    "name": "CHESNOKOV, OLEH",
+    "bookedAt": "2026-12-31T13:30:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T13:30:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-10-19T00:00:00",
+        "incident": "26-M15638",
+        "court": "MVMC",
+        "courtReference": "6A0316037",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T16:11:33",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
@@ -150,7 +224,7 @@
         "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": null,
     "charges": [
       {
         "description": "RETAIL THEFT/EXTENUATING CIRC 3RD",
@@ -158,9 +232,9 @@
         "incident": "26-B03612",
         "court": "SC",
         "courtReference": "26-1-00274-29",
-        "bailAmount": 10000,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       },
@@ -171,8 +245,8 @@
         "court": "SC",
         "courtReference": "26-1-00274-29",
         "bailAmount": null,
-        "bailType": "Cash/Bond Accepted",
-        "disposition": null,
+        "bailType": null,
+        "disposition": "Own Recognizance Release",
         "arrestType": "FELONY WARRANT ARREST",
         "agency": "BURLINGTON POLICE DEPT"
       }
@@ -15589,10 +15663,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T23:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-31T16:11:33",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
