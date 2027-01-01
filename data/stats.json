@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T14:11:31",
+  "generatedAt": "2027-01-01T15:11:17",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1096,
-    "bookingsObserved": 893,
-    "releasesObserved": 930,
+    "bookingsTracked": 1097,
+    "bookingsObserved": 894,
+    "releasesObserved": 931,
     "inCustody": 166,
-    "uniquePeople": 1001
+    "uniquePeople": 1002
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 7,
-      "released": 1
+      "booked": 8,
+      "released": 2
     }
   ],
   "topCharges": [
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 80,
-      "pct": 7.3,
+      "count": 81,
+      "pct": 7.4,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "SWINOMISH POLICE DEPARTMENT",
       "count": 40,
-      "pct": 3.7,
+      "pct": 3.6,
       "label": "SWINOMISH POLICE DEPARTMENT"
     },
     {
@@ -389,7 +389,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 177,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -398,8 +398,8 @@
     },
     {
       "name": "FELONY WARRANT ARREST",
-      "count": 136,
-      "pct": 12.4
+      "count": 137,
+      "pct": 12.5
     },
     {
       "name": "DUI CITATION ARREST",
@@ -465,7 +465,7 @@
     },
     {
       "name": "Sentence Complete Release",
-      "count": 253,
+      "count": 254,
       "pct": 10.3
     },
     {
@@ -480,7 +480,7 @@
     },
     {
       "name": "Serving Commit",
-      "count": 150,
+      "count": 149,
       "pct": 6.1
     },
     {
@@ -543,7 +543,7 @@
     {
       "name": "J",
       "count": 16,
-      "pct": 10.3
+      "pct": 10.4
     },
     {
       "name": "K",
@@ -558,27 +558,27 @@
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.7
+      "pct": 7.8
     },
     {
       "name": "N",
       "count": 21,
-      "pct": 13.5
+      "pct": 13.6
     },
     {
       "name": "P",
       "count": 23,
-      "pct": 14.8
+      "pct": 14.9
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 13.5
+      "pct": 13.6
     },
     {
       "name": "R",
-      "count": 14,
-      "pct": 9
+      "count": 13,
+      "pct": 8.4
     }
   ],
   "bailTypes": [
@@ -600,11 +600,11 @@
   ],
   "releaseSources": {
     "official": 923,
-    "observed": 7,
+    "observed": 8,
     "reportOnly": 41
   },
   "stay": {
-    "releasedCount": 927,
+    "releasedCount": 928,
     "medianDays": 1.6,
     "meanDays": 22.2,
     "buckets": [
@@ -626,14 +626,14 @@
       },
       {
         "label": "1–3 months",
-        "count": 105
+        "count": 106
       },
       {
         "label": "3+ months",
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 48.3,
+    "currentMedianDaysHeld": 47.2,
     "currentLongestDaysHeld": 1015.6
   },
   "bond": {

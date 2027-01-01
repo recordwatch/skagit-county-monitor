@@ -1,5 +1,29 @@
 [
   {
+    "id": "46624-20270101140100",
+    "nameNumber": "46624",
+    "name": "CARR, JONATHON MICHAEL",
+    "bookedAt": "2027-01-01T14:01:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T13:21:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T15:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "733788-20270101052000",
     "nameNumber": "733788",
     "name": "TAYLOR, COLTON PAUL",
@@ -10225,7 +10249,7 @@
         "courtReference": "25-1-00243-29",
         "bailAmount": null,
         "bailType": null,
-        "disposition": "Serving Commit",
+        "disposition": "Sentence Complete Release",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "MOUNT VERNON POLICE DEPT"
       },
@@ -34738,10 +34762,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-03T16:11:15",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-01T15:11:17",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
