@@ -1,5 +1,140 @@
 [
   {
+    "id": "373650-20270101010000",
+    "nameNumber": "373650",
+    "name": "LAWS, BRADY J RYAN",
+    "bookedAt": "2027-01-01T01:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T02:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "645190-20270101004500",
+    "nameNumber": "645190",
+    "name": "AIVLES, DANIEL JR",
+    "bookedAt": "2027-01-01T00:45:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T23:53:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2024-05-07T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0362003",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T02:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "713520-20270101000000",
+    "nameNumber": "713520",
+    "name": "CHEZICK, TYLER DEAN",
+    "bookedAt": "2027-01-01T00:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T23:30:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE DV",
+        "offenseDate": "2025-01-05T00:00:00",
+        "incident": "26-M00302",
+        "court": "MVMC",
+        "courtReference": "5A0138598",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T02:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "226427-20261231231500",
+    "nameNumber": "226427",
+    "name": "LINDSTROM, SARA RAYLEEN",
+    "bookedAt": "2026-12-31T23:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2026-12-31T22:27:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE DV",
+        "offenseDate": "2026-12-31T22:27:00",
+        "incident": "26-SP2045",
+        "court": "DC",
+        "courtReference": "7A0004842",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "SWINOMISH POLICE DEPARTMENT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T02:11:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "582463-20261231222000",
     "nameNumber": "582463",
     "name": "LOPEZ, JONATHAN",
@@ -238,7 +373,7 @@
     "name": "REYES, MARINO JR",
     "bookedAt": "2026-12-31T20:00:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N205",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -497,13 +632,13 @@
     "bookedAt": "2026-12-31T14:55:00",
     "scheduledRelease": null,
     "location": "J211",
-    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T12:56:00",
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": 19000,
@@ -518,7 +653,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "BURGLARY 2ND DEGREE",
@@ -530,7 +665,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "RESISTING ARREST",
@@ -542,7 +677,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -554,7 +689,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -566,7 +701,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "THEFT 3RD DEG",
@@ -578,7 +713,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -590,7 +725,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -602,7 +737,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       },
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -614,7 +749,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "status": "in_custody",
