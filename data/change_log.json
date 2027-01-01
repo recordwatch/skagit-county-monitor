@@ -421,7 +421,7 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "PROTECTION ORDER VIOLATION",
+        "description": "PROTECTION ORDER VIOLATION-DV",
         "offenseDate": "2026-10-19T00:00:00",
         "incident": "26-M15638",
         "court": "MVMC",
