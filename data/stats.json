@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:11:16",
+  "generatedAt": "2027-01-02T07:39:53",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1109,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 281,
-      "pct": 8.2
+      "count": 282,
+      "pct": 8.3
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -271,7 +271,7 @@
     },
     {
       "name": "SKAGIT COUNTY SHERIFF",
-      "count": 231,
+      "count": 232,
       "pct": 20.9,
       "label": "SKAGIT COUNTY SHERIFF"
     },
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 612,
+      "count": 613,
       "pct": 18,
       "label": "Skagit County District Court"
     },
@@ -389,7 +389,7 @@
     {
       "name": "MISDEMEANOR WARRANT ARREST",
       "count": 180,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "name": "INVESTIGATIVE HOLD",
@@ -399,12 +399,12 @@
     {
       "name": "FELONY WARRANT ARREST",
       "count": 139,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 100,
-      "pct": 9
+      "count": 101,
+      "pct": 9.1
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
