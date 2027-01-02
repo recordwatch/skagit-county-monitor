@@ -15,8 +15,21 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "HIT AND RUN",
+        "offenseDate": "2020-09-29T00:00:00",
+        "incident": "26-B07179",
+        "court": "BMC",
+        "courtReference": "6A0401338",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-02T10:11:17",
     "releasedAt": null,
@@ -214,7 +227,7 @@
       },
       {
         "description": "MINOR POSS AND/OR CONSUMPTION",
-        "offenseDate": "2027-01-01T00:00:00",
+        "offenseDate": "2024-08-18T00:00:00",
         "incident": null,
         "court": "DC",
         "courtReference": "4A0658564",
@@ -1117,7 +1130,7 @@
     "name": "LINDSTROM, SARA RAYLEEN",
     "bookedAt": "2026-12-31T23:15:00",
     "scheduledRelease": null,
-    "location": "J202",
+    "location": "J104",
     "arrestingAgency": "SWINOMISH POLICE DEPARTMENT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [

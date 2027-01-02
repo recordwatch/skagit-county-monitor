@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:11:17",
+  "generatedAt": "2027-01-02T11:11:14",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1111,
@@ -345,7 +345,7 @@
     },
     {
       "name": "BMC",
-      "count": 357,
+      "count": 358,
       "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
@@ -584,7 +584,7 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 812,
+      "count": 813,
       "pct": 94.2
     },
     {
@@ -633,15 +633,15 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 43.9,
-    "currentLongestDaysHeld": 1016.4
+    "currentMedianDaysHeld": 44,
+    "currentLongestDaysHeld": 1016.5
   },
   "bond": {
-    "withBond": 125,
-    "noBond": 52,
+    "withBond": 126,
+    "noBond": 51,
     "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 18089500
+    "totalBond": 18090500
   },
   "chargesPerBooking": 3.1
 }
