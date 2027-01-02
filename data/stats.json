@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T00:21:18",
+  "generatedAt": "2027-01-02T01:11:36",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1104,
-    "bookingsObserved": 901,
+    "bookingsTracked": 1107,
+    "bookingsObserved": 904,
     "releasesObserved": 934,
-    "inCustody": 170,
-    "uniquePeople": 1008
+    "inCustody": 173,
+    "uniquePeople": 1010
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 15,
+      "booked": 18,
       "released": 5
     },
     {
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 278,
+      "count": 279,
       "pct": 8.2
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "SKAGIT COUNTY SHERIFF",
       "count": 231,
-      "pct": 21,
+      "pct": 20.9,
       "label": "SKAGIT COUNTY SHERIFF"
     },
     {
       "name": "WA STATE PATROL",
-      "count": 169,
-      "pct": 15.3,
+      "count": 170,
+      "pct": 15.4,
       "label": "WA STATE PATROL"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "DC",
-      "count": 608,
+      "count": 609,
       "pct": 17.9,
       "label": "Skagit County District Court"
     },
@@ -403,8 +403,8 @@
     },
     {
       "name": "DUI CITATION ARREST",
-      "count": 98,
-      "pct": 8.9
+      "count": 99,
+      "pct": 9
     },
     {
       "name": "MISDEMEANOR COMMITMENT ARREST",
@@ -633,12 +633,12 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 46.1,
-    "currentLongestDaysHeld": 1016
+    "currentMedianDaysHeld": 44.8,
+    "currentLongestDaysHeld": 1016.1
   },
   "bond": {
     "withBond": 122,
-    "noBond": 48,
+    "noBond": 51,
     "medianBond": 37500,
     "maxBond": 1350000,
     "totalBond": 18074500

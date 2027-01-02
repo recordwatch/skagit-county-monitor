@@ -49,6 +49,67 @@
     "baseline": false
   },
   {
+    "id": "682672-20270101205000",
+    "nameNumber": "682672",
+    "name": "HENDRICKS, AYDEN ZACHARIAH",
+    "bookedAt": "2027-01-01T20:50:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T01:11:36",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "745492-20270101200000",
+    "nameNumber": "745492",
+    "name": "ATKINS, JESSE",
+    "bookedAt": "2027-01-01T20:00:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "WA STATE PATROL",
+    "arrestType": "DUI CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T19:11:00",
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T19:11:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "T00885006",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "DUI CITATION ARREST",
+        "agency": "WA STATE PATROL"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T01:11:36",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "357841-20270101183500",
     "nameNumber": "357841",
     "name": "BAKER, TERRY LEE",
@@ -59,9 +120,9 @@
     "arrestType": null,
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2027-01-01T16:44:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
       }
     ],
     "bondTotal": null,
@@ -165,6 +226,30 @@
     ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T22:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "406994-20270101181500",
+    "nameNumber": "406994",
+    "name": "ELKINS, AUSTIN JAMES",
+    "bookedAt": "2027-01-01T18:15:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T01:11:36",
     "releasedAt": null,
     "releaseSource": null,
     "baseline": false
