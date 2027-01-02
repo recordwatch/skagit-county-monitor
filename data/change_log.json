@@ -49,6 +49,30 @@
     "baseline": false
   },
   {
+    "id": "357841-20270101183500",
+    "nameNumber": "357841",
+    "name": "BAKER, TERRY LEE",
+    "bookedAt": "2027-01-01T18:35:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T00:21:18",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "250252-20270101182500",
     "nameNumber": "250252",
     "name": "DEMOPOULOS, LACEY LYNN",
