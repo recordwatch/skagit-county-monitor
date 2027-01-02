@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T17:28:09",
+  "generatedAt": "2027-01-01T18:11:16",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1100,
-    "bookingsObserved": 897,
+    "bookingsTracked": 1101,
+    "bookingsObserved": 898,
     "releasesObserved": 932,
-    "inCustody": 168,
+    "inCustody": 169,
     "uniquePeople": 1005
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 11,
+      "booked": 12,
       "released": 3
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 275,
-      "pct": 8.1
+      "count": 276,
+      "pct": 8.2
     },
     {
       "name": "POSSESSION CONTROLLED SUB KNOW POSSESS",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DWLS/R 3RD DEGREE",
-      "count": 171,
+      "count": 172,
       "pct": 5.1
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "SEDRO-WOOLLEY POLICE DEPT",
-      "count": 94,
+      "count": 95,
       "pct": 8.6,
       "label": "SEDRO-WOOLLEY POLICE DEPT"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "BMC",
-      "count": 351,
-      "pct": 10.4,
+      "count": 354,
+      "pct": 10.5,
       "label": "Burlington Municipal Court"
     },
     {
@@ -388,13 +388,13 @@
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
-      "count": 178,
-      "pct": 16.2
+      "count": 179,
+      "pct": 16.3
     },
     {
       "name": "INVESTIGATIVE HOLD",
       "count": 171,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "FELONY WARRANT ARREST",
@@ -523,7 +523,7 @@
     {
       "name": "COMMUNITY SERVICE WORK",
       "count": 5,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "DORM 1 (E101)",
@@ -533,22 +533,22 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "FEMALE WORK POD (E104)",
       "count": 1,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "J",
       "count": 16,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "M",
@@ -562,29 +562,29 @@
     },
     {
       "name": "N",
-      "count": 20,
-      "pct": 13.1
+      "count": 21,
+      "pct": 13.6
     },
     {
       "name": "P",
       "count": 23,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "Q",
       "count": 21,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "R",
       "count": 13,
-      "pct": 8.5
+      "pct": 8.4
     }
   ],
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 790,
+      "count": 793,
       "pct": 94.2
     },
     {
@@ -634,14 +634,14 @@
       }
     ],
     "currentMedianDaysHeld": 46.3,
-    "currentLongestDaysHeld": 1015.7
+    "currentLongestDaysHeld": 1015.8
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 48,
-    "medianBond": 37500,
+    "medianBond": 35000,
     "maxBond": 1350000,
-    "totalBond": 17920000
+    "totalBond": 17930000
   },
   "chargesPerBooking": 3.1
 }

@@ -1,5 +1,66 @@
 [
   {
+    "id": "492803-20270101162800",
+    "nameNumber": "492803",
+    "name": "BERREY, HUNTER JOHN",
+    "bookedAt": "2027-01-01T16:28:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T15:56:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-15T00:00:00",
+        "incident": "26-B08279",
+        "court": "BMC",
+        "courtReference": "6A0394101",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "HIT AND RUN",
+        "offenseDate": "2026-11-15T00:00:00",
+        "incident": "26-B08279",
+        "court": "BMC",
+        "courtReference": "6A0394101",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 3RD DEGREE",
+        "offenseDate": "2026-11-15T00:00:00",
+        "incident": "26-B08279",
+        "court": "BMC",
+        "courtReference": "6A0394101",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T18:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "712308-20270101153200",
     "nameNumber": "712308",
     "name": "YATES, SALENA MARIE",
@@ -545,7 +606,7 @@
     "name": "FROMENTHAL, AARON W",
     "bookedAt": "2026-12-31T22:45:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J107",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
@@ -938,7 +999,7 @@
     "name": "OROPEZA-ALBOR, JOHNNY JESUS",
     "bookedAt": "2026-12-31T16:00:00",
     "scheduledRelease": null,
-    "location": "J209",
+    "location": "N203",
     "arrestingAgency": "WA STATE PATROL",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
