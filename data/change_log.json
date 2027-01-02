@@ -10,7 +10,7 @@
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": "2027-01-02T08:21:00",
+        "arrestDate": "2027-01-02T08:40:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
         "agency": "SKAGIT COUNTY SHERIFF"
       }
@@ -787,10 +787,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T15:11:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-02T12:11:15",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
