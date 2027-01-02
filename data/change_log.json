@@ -1,5 +1,29 @@
 [
   {
+    "id": "409897-20270102062500",
+    "nameNumber": "409897",
+    "name": "NELSON, ERIK MICHAEL",
+    "bookedAt": "2027-01-02T06:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T07:11:16",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "597019-20270102003000",
     "nameNumber": "597019",
     "name": "MARTINEZ-LOPEZ, ARTURO ALEJANDRO",
@@ -654,8 +678,8 @@
     ],
     "status": "released",
     "firstSeen": "2027-01-01T16:11:18",
-    "releasedAt": "2027-01-01T20:11:25",
-    "releaseSource": "observed",
+    "releasedAt": "2027-01-01T19:07:08",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -985,8 +1009,8 @@
     ],
     "status": "released",
     "firstSeen": "2027-01-01T04:11:16",
-    "releasedAt": "2027-01-01T20:11:25",
-    "releaseSource": "observed",
+    "releasedAt": "2027-01-01T19:52:38",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -1366,8 +1390,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-31T22:11:18",
-    "releasedAt": "2027-01-01T12:11:15",
-    "releaseSource": "observed",
+    "releasedAt": "2027-01-01T11:00:43",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -10940,8 +10964,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-12-14T01:11:16",
-    "releasedAt": "2027-01-01T16:11:18",
-    "releaseSource": "observed",
+    "releasedAt": "2027-01-01T15:39:42",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -35436,8 +35460,8 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-03T16:11:15",
-    "releasedAt": "2027-01-01T15:11:17",
-    "releaseSource": "observed",
+    "releasedAt": "2027-01-01T14:38:58",
+    "releaseSource": "official",
     "baseline": false
   },
   {
