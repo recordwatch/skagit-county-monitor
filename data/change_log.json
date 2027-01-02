@@ -1,5 +1,78 @@
 [
   {
+    "id": "250252-20270101182500",
+    "nameNumber": "250252",
+    "name": "DEMOPOULOS, LACEY LYNN",
+    "bookedAt": "2027-01-01T18:25:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T17:33:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 15000,
+    "charges": [
+      {
+        "description": "IDENTITY THEFT 2ND",
+        "offenseDate": "2025-07-25T00:00:00",
+        "incident": "23-A00532",
+        "court": "SC",
+        "courtReference": "23-1-00336-29",
+        "bailAmount": 10000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSS STOLEN PROP 2ND >750",
+        "offenseDate": "2025-07-25T00:00:00",
+        "incident": "23-A00532",
+        "court": "SC",
+        "courtReference": "23-1-00336-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-06-06T00:00:00",
+        "incident": "23-A04067",
+        "court": "AMC",
+        "courtReference": "3A0355216",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2023-06-06T00:00:00",
+        "incident": "23-A04067",
+        "court": "AMC",
+        "courtReference": "3A0355216",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T22:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "492803-20270101162800",
     "nameNumber": "492803",
     "name": "BERREY, HUNTER JOHN",
@@ -143,7 +216,7 @@
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": "2027-01-01T15:32:00",
+        "arrestDate": "2027-01-01T14:54:00",
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "ANACORTES POLICE DEPT"
       }
@@ -152,7 +225,7 @@
     "charges": [
       {
         "description": "NVOL WITHOUT ID (CRIMINAL)",
-        "offenseDate": "2027-01-01T14:54:00",
+        "offenseDate": "2027-01-01T14:45:00",
         "incident": "27-A00009",
         "court": "AMC",
         "courtReference": "7A0012141",
@@ -165,7 +238,7 @@
       {
         "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-10-15T00:00:00",
-        "incident": null,
+        "incident": "26-M15356",
         "court": "MVMC",
         "courtReference": "MC0036510",
         "bailAmount": 1000,
@@ -655,7 +728,7 @@
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
-        "offenseDate": "2026-12-31T22:27:00",
+        "offenseDate": "2026-12-31T21:03:00",
         "incident": "26-SP2045",
         "court": "DC",
         "courtReference": "7A0004842",
@@ -921,7 +994,7 @@
         "agency": "SWINOMISH POLICE DEPARTMENT"
       }
     ],
-    "bondTotal": null,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "TRIBAL CODE VIOLATION",
@@ -929,8 +1002,8 @@
         "incident": "26-SP2044",
         "court": "TC",
         "courtReference": "6A0451433",
-        "bailAmount": null,
-        "bailType": null,
+        "bailAmount": 500,
+        "bailType": "Cash Only",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
         "agency": "SWINOMISH POLICE DEPARTMENT"
@@ -56631,7 +56704,7 @@
     "name": "MEDALIA, MARK ANTHONY",
     "bookedAt": "2026-08-27T15:35:00",
     "scheduledRelease": null,
-    "location": "Q206",
+    "location": "Q205",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "REVOCATION OF PR",
     "arrests": [
