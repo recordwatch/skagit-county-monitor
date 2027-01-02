@@ -91,7 +91,7 @@
     "name": "HENDRICKS, AYDEN ZACHARIAH",
     "bookedAt": "2027-01-01T20:50:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N204",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -105,7 +105,7 @@
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE DV",
-        "offenseDate": "2027-01-01T20:22:00",
+        "offenseDate": "2027-01-01T02:24:00",
         "incident": "27-B00005",
         "court": "BMC",
         "courtReference": "7A0014280",
@@ -189,7 +189,7 @@
     "name": "BAKER, TERRY LEE",
     "bookedAt": "2027-01-01T18:35:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -219,7 +219,7 @@
         "incident": "27-A00012",
         "court": "AMC",
         "courtReference": "7A0012822",
-        "bailAmount": 1000,
+        "bailAmount": 2000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -227,11 +227,11 @@
       },
       {
         "description": "OBSCUR ID OF MACHINE",
-        "offenseDate": "2027-01-01T18:35:00",
+        "offenseDate": "2027-01-01T16:44:00",
         "incident": "27-A00012",
         "court": "AMC",
         "courtReference": "7A0012822",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR CITATION ARREST",
@@ -250,7 +250,7 @@
     "name": "DEMOPOULOS, LACEY LYNN",
     "bookedAt": "2027-01-01T18:25:00",
     "scheduledRelease": null,
-    "location": "J206",
+    "location": "J209",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -347,14 +347,14 @@
     "name": "ELKINS, AUSTIN JAMES",
     "bookedAt": "2027-01-01T18:15:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "location": "N205",
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2027-01-01T16:22:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "bondTotal": 2000,
@@ -369,10 +369,10 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       },
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4TH DEGREE DV",
         "offenseDate": "2026-12-09T00:00:00",
         "incident": "26-B08810",
         "court": "BMC",
@@ -381,7 +381,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "MOUNT VERNON POLICE DEPT"
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
     "status": "in_custody",
