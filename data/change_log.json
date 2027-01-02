@@ -55,17 +55,54 @@
     "bookedAt": "2027-01-01T20:50:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2027-01-01T20:22:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE DV",
+        "offenseDate": "2027-01-01T20:22:00",
+        "incident": "27-B00005",
+        "court": "BMC",
+        "courtReference": "7A0014280",
+        "bailAmount": null,
+        "bailType": null,
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2024-08-18T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0658563",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "MINOR POSS AND/OR CONSUMPTION",
+        "offenseDate": "2027-01-01T00:00:00",
+        "incident": null,
+        "court": "DC",
+        "courtReference": "4A0658564",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-02T01:11:36",
     "releasedAt": null,
@@ -176,7 +213,7 @@
     "name": "DEMOPOULOS, LACEY LYNN",
     "bookedAt": "2027-01-01T18:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J206",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
@@ -225,7 +262,7 @@
         "agency": "ANACORTES POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
+        "description": "MUNICIPALITIES CODE VIOLATION",
         "offenseDate": "2023-06-06T00:00:00",
         "incident": "23-A04067",
         "court": "AMC",
@@ -237,8 +274,8 @@
         "agency": "ANACORTES POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
-        "offenseDate": "2024-12-24T00:00:00",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
+        "offenseDate": "2024-10-24T00:00:00",
         "incident": "24-M19458",
         "court": "MVMC",
         "courtReference": "4A0543880",
@@ -249,9 +286,9 @@
         "agency": "ANACORTES POLICE DEPT"
       },
       {
-        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
         "offenseDate": "2024-04-13T00:00:00",
-        "incident": "24-A02130",
+        "incident": "24-A02139",
         "court": "AMC",
         "courtReference": "4A0387453",
         "bailAmount": 1000,
@@ -274,17 +311,42 @@
     "bookedAt": "2027-01-01T18:15:00",
     "scheduledRelease": null,
     "location": null,
-    "arrestingAgency": null,
-    "arrestType": null,
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
-        "arrestDate": null,
-        "arrestType": null,
-        "agency": null
+        "arrestDate": "2027-01-01T16:22:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-14T00:00:00",
+        "incident": "26-B08888",
+        "court": "BMC",
+        "courtReference": "6A0240022",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-09T00:00:00",
+        "incident": "26-B08810",
+        "court": "BMC",
+        "courtReference": "6A0444387",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "MOUNT VERNON POLICE DEPT"
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-02T01:11:36",
     "releasedAt": null,
