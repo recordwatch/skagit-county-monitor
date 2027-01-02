@@ -189,10 +189,10 @@
         "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T16:11:18",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-01T20:11:25",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -201,14 +201,14 @@
     "name": "CARR, JONATHON MICHAEL",
     "bookedAt": "2027-01-01T14:01:00",
     "scheduledRelease": null,
-    "location": null,
-    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "location": "N201",
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "FELONY WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2027-01-01T13:21:00",
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "bondTotal": 5000,
@@ -223,7 +223,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
-        "agency": "ANACORTES POLICE DEPT"
+        "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
     "status": "in_custody",
@@ -520,10 +520,10 @@
         "agency": "SKAGIT COUNTY SHERIFF"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T04:11:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-01T20:11:25",
+    "releaseSource": "observed",
     "baseline": false
   },
   {
@@ -4041,7 +4041,7 @@
     "name": "MARTINEZ-VEGA, VICENTE",
     "bookedAt": "2026-12-25T02:05:00",
     "scheduledRelease": null,
-    "location": "P104",
+    "location": "P106",
     "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "INVESTIGATIVE HOLD",
     "arrests": [
