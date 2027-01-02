@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T16:11:18",
+  "generatedAt": "2027-01-01T17:11:32",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
-    "bookingsTracked": 1099,
-    "bookingsObserved": 896,
+    "bookingsTracked": 1100,
+    "bookingsObserved": 897,
     "releasesObserved": 932,
-    "inCustody": 167,
-    "uniquePeople": 1004
+    "inCustody": 168,
+    "uniquePeople": 1005
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 10,
+      "booked": 11,
       "released": 3
     }
   ],
@@ -222,19 +222,19 @@
       "pct": 1.7
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
-      "count": 51,
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 52,
       "pct": 1.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "OBSTRUCT LAW ENFORCEMENT OFFIC",
       "count": 51,
       "pct": 1.5
     },
     {
       "name": "IDENTITY THEFT 2ND",
       "count": 49,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "ATTEMPT TO ELUDE",
@@ -295,8 +295,8 @@
     },
     {
       "name": "ANACORTES POLICE DEPT",
-      "count": 81,
-      "pct": 7.4,
+      "count": 82,
+      "pct": 7.5,
       "label": "ANACORTES POLICE DEPT"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SC",
       "count": 1546,
-      "pct": 45.8,
+      "pct": 45.7,
       "label": "Skagit County Superior Court"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "MVMC",
-      "count": 414,
+      "count": 415,
       "pct": 12.3,
       "label": "Mount Vernon Municipal Court"
     },
@@ -357,7 +357,7 @@
     },
     {
       "name": "AMC",
-      "count": 154,
+      "count": 155,
       "pct": 4.6,
       "label": "Anacortes Municipal Court"
     },
@@ -383,8 +383,8 @@
   "arrestTypes": [
     {
       "name": "MISDEMEANOR CITATION ARREST",
-      "count": 233,
-      "pct": 21.2
+      "count": 234,
+      "pct": 21.3
     },
     {
       "name": "MISDEMEANOR WARRANT ARREST",
@@ -419,7 +419,7 @@
     {
       "name": "FELONY COMMITMENT ARREST",
       "count": 39,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "OTHER COUNTY HOLDS",
@@ -584,8 +584,8 @@
   "bailTypes": [
     {
       "name": "Cash/Bond Accepted",
-      "count": 788,
-      "pct": 94.1
+      "count": 790,
+      "pct": 94.2
     },
     {
       "name": "SCRAM With Bail",
@@ -637,11 +637,11 @@
     "currentLongestDaysHeld": 1015.7
   },
   "bond": {
-    "withBond": 119,
+    "withBond": 120,
     "noBond": 48,
-    "medianBond": 40000,
+    "medianBond": 37500,
     "maxBond": 1350000,
-    "totalBond": 17918500
+    "totalBond": 17920000
   },
   "chargesPerBooking": 3.1
 }

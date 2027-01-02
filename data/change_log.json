@@ -1,5 +1,54 @@
 [
   {
+    "id": "712308-20270101153200",
+    "nameNumber": "712308",
+    "name": "YATES, SALENA MARIE",
+    "bookedAt": "2027-01-01T15:32:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "ANACORTES POLICE DEPT",
+    "arrestType": "MISDEMEANOR CITATION ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T15:32:00",
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "NVOL WITHOUT ID (CRIMINAL)",
+        "offenseDate": "2027-01-01T14:54:00",
+        "incident": "27-A00009",
+        "court": "AMC",
+        "courtReference": "7A0012141",
+        "bailAmount": 500,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-10-15T00:00:00",
+        "incident": null,
+        "court": "MVMC",
+        "courtReference": "MC0036510",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR CITATION ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T17:11:32",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "701629-20270101142800",
     "nameNumber": "701629",
     "name": "RAMIREZ-MORELOS, RODRIGO",
