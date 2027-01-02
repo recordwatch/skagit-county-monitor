@@ -1,5 +1,54 @@
 [
   {
+    "id": "702528-20270101205500",
+    "nameNumber": "702528",
+    "name": "TORPEY, ANTHONY EDWARD",
+    "bookedAt": "2027-01-01T20:55:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestType": "FELONY WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-01T20:18:00",
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "RETAIL THEFT/EXTENUATING CIRC 2ND DEG",
+        "offenseDate": "2026-12-21T00:00:00",
+        "incident": "26-B07400",
+        "court": "SC",
+        "courtReference": "26-1-00640-29",
+        "bailAmount": 5000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      },
+      {
+        "description": "THEFT 2ND PROPERTY/SERVICES $750-$5000",
+        "offenseDate": "2026-12-21T00:00:00",
+        "incident": "26-B07400",
+        "court": "SC",
+        "courtReference": "26-1-00640-29",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "BURLINGTON POLICE DEPT"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T23:11:27",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "250252-20270101182500",
     "nameNumber": "250252",
     "name": "DEMOPOULOS, LACEY LYNN",
@@ -15,7 +64,7 @@
         "agency": "ANACORTES POLICE DEPT"
       }
     ],
-    "bondTotal": 15000,
+    "bondTotal": 17000,
     "charges": [
       {
         "description": "IDENTITY THEFT 2ND",
@@ -54,12 +103,36 @@
         "agency": "ANACORTES POLICE DEPT"
       },
       {
-        "description": "THEFT 3RD DEG",
+        "description": "POSSESSION CONTROLLED SUB KNOW USE PUBLIC",
         "offenseDate": "2023-06-06T00:00:00",
         "incident": "23-A04067",
         "court": "AMC",
         "courtReference": "3A0355216",
         "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "offenseDate": "2024-12-24T00:00:00",
+        "incident": "24-M19458",
+        "court": "MVMC",
+        "courtReference": "4A0543880",
+        "bailAmount": 1000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "FELONY WARRANT ARREST",
+        "agency": "ANACORTES POLICE DEPT"
+      },
+      {
+        "description": "POSSESSION CONTROLLED SUB KNOW POSSESS ATTEMPT",
+        "offenseDate": "2024-04-13T00:00:00",
+        "incident": "24-A02130",
+        "court": "AMC",
+        "courtReference": "4A0387453",
+        "bailAmount": 1000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "FELONY WARRANT ARREST",
@@ -260,7 +333,7 @@
     "name": "RAMIREZ-MORELOS, RODRIGO",
     "bookedAt": "2027-01-01T14:28:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "J102",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
@@ -23784,7 +23857,7 @@
     "name": "SELL, KENNETH LEE DERRICK",
     "bookedAt": "2026-11-19T12:55:00",
     "scheduledRelease": null,
-    "location": "Q203",
+    "location": "P203",
     "arrestingAgency": "BURLINGTON POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
