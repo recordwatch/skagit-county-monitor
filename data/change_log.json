@@ -15,7 +15,7 @@
         "agency": "SEDRO-WOOLLEY POLICE DEPT"
       }
     ],
-    "bondTotal": 10000,
+    "bondTotal": 135000,
     "charges": [
       {
         "description": "DUI",
@@ -48,6 +48,78 @@
         "court": "BMC",
         "courtReference": "6A0394101",
         "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-03-29T00:00:00",
+        "incident": "26-W01347",
+        "court": "SWMC",
+        "courtReference": "6A0152870",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "OBSTRUCT LAW ENFORCEMENT OFFIC",
+        "offenseDate": "2026-03-29T00:00:00",
+        "incident": "26-W01347",
+        "court": "SWMC",
+        "courtReference": "6A0152870",
+        "bailAmount": null,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2025-11-08T00:00:00",
+        "incident": "25-W05605",
+        "court": "SWMC",
+        "courtReference": "5A0906425",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "DWLS/R 2ND DEGREE",
+        "offenseDate": "2025-07-12T00:00:00",
+        "incident": "25-W03327",
+        "court": "SWMC",
+        "courtReference": "5A0118567",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2025-04-25T00:00:00",
+        "incident": "25-W01908",
+        "court": "SWMC",
+        "courtReference": "5A0080239",
+        "bailAmount": 25000,
+        "bailType": "Cash/Bond Accepted",
+        "disposition": null,
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SEDRO-WOOLLEY POLICE DEPT"
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2025-04-25T00:00:00",
+        "incident": "25-W01867",
+        "court": "SWMC",
+        "courtReference": "5A0080237",
+        "bailAmount": 25000,
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
@@ -338,7 +410,7 @@
     "charges": [
       {
         "description": "POSSESSION CONTROLLED SUB KNOW POSSESS",
-        "offenseDate": "2027-01-01T00:52:00",
+        "offenseDate": "2027-01-01T00:10:00",
         "incident": "27-M00007",
         "court": "MVMC",
         "courtReference": "7A0005535",
@@ -410,13 +482,13 @@
     "bookedAt": "2027-01-01T00:45:00",
     "scheduledRelease": null,
     "location": "N108",
-    "arrestingAgency": "BURLINGTON POLICE DEPT",
+    "arrestingAgency": "WA STATE PATROL",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T23:53:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "WA STATE PATROL"
       }
     ],
     "bondTotal": 10000,
@@ -431,7 +503,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "BURLINGTON POLICE DEPT"
+        "agency": "WA STATE PATROL"
       }
     ],
     "status": "in_custody",
@@ -533,13 +605,13 @@
     "bookedAt": "2027-01-01T00:00:00",
     "scheduledRelease": null,
     "location": "N201",
-    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestingAgency": "MOUNT VERNON POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
       {
         "arrestDate": "2026-12-31T23:30:00",
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "bondTotal": 10000,
@@ -554,7 +626,7 @@
         "bailType": "Cash/Bond Accepted",
         "disposition": null,
         "arrestType": "MISDEMEANOR WARRANT ARREST",
-        "agency": "SKAGIT COUNTY SHERIFF"
+        "agency": "MOUNT VERNON POLICE DEPT"
       }
     ],
     "status": "in_custody",
