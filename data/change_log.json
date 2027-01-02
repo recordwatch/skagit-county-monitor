@@ -1,11 +1,59 @@
 [
   {
+    "id": "599518-20270102084000",
+    "nameNumber": "599518",
+    "name": "GARDUNO-JUAREZ, GERARDO C",
+    "bookedAt": "2027-01-02T08:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": "SKAGIT COUNTY SHERIFF",
+    "arrestType": "MISDEMEANOR WARRANT ARREST",
+    "arrests": [
+      {
+        "arrestDate": "2027-01-02T08:21:00",
+        "arrestType": "MISDEMEANOR WARRANT ARREST",
+        "agency": "SKAGIT COUNTY SHERIFF"
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "599528-20270102084000",
+    "nameNumber": "599528",
+    "name": "JOHNSON, TIMOTHY CHARLES",
+    "bookedAt": "2027-01-02T08:40:00",
+    "scheduledRelease": null,
+    "location": null,
+    "arrestingAgency": null,
+    "arrestType": null,
+    "arrests": [
+      {
+        "arrestDate": null,
+        "arrestType": null,
+        "agency": null
+      }
+    ],
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T10:11:17",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "409897-20270102062500",
     "nameNumber": "409897",
     "name": "NELSON, ERIK MICHAEL",
     "bookedAt": "2027-01-02T06:25:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N202",
     "arrestingAgency": "SKAGIT COUNTY SHERIFF",
     "arrestType": "DUI CITATION ARREST",
     "arrests": [
