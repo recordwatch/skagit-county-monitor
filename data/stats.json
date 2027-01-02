@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:11:27",
+  "generatedAt": "2027-01-02T00:11:18",
   "monitoringSince": "2026-10-10T21:57:03",
   "totals": {
     "bookingsTracked": 1103,
@@ -9,11 +9,6 @@
     "uniquePeople": 1007
   },
   "bookingsByDay": [
-    {
-      "date": "2026-12-03",
-      "booked": 18,
-      "released": 17
-    },
     {
       "date": "2026-12-04",
       "booked": 9,
@@ -158,6 +153,11 @@
       "date": "2027-01-01",
       "booked": 14,
       "released": 5
+    },
+    {
+      "date": "2027-01-02",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -533,7 +533,7 @@
     {
       "name": "ELECTRONIC HOME MONITORING",
       "count": 13,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "FEMALE WORK POD (E104)",
@@ -543,42 +543,42 @@
     {
       "name": "J",
       "count": 16,
-      "pct": 10.3
+      "pct": 10.2
     },
     {
       "name": "K",
       "count": 17,
-      "pct": 11
+      "pct": 10.8
     },
     {
       "name": "M",
       "count": 10,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "MALE WORK RELEASE (E102)",
       "count": 12,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "N",
-      "count": 22,
-      "pct": 14.2
+      "count": 23,
+      "pct": 14.6
     },
     {
       "name": "P",
       "count": 24,
-      "pct": 15.5
+      "pct": 15.3
     },
     {
       "name": "Q",
       "count": 20,
-      "pct": 12.9
+      "pct": 12.7
     },
     {
       "name": "R",
-      "count": 13,
-      "pct": 8.4
+      "count": 14,
+      "pct": 8.9
     }
   ],
   "bailTypes": [
@@ -633,7 +633,7 @@
         "count": 60
       }
     ],
-    "currentMedianDaysHeld": 46.5,
+    "currentMedianDaysHeld": 46.6,
     "currentLongestDaysHeld": 1016
   },
   "bond": {

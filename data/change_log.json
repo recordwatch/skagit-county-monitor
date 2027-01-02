@@ -151,7 +151,7 @@
     "name": "BERREY, HUNTER JOHN",
     "bookedAt": "2027-01-01T16:28:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "N107",
     "arrestingAgency": "SEDRO-WOOLLEY POLICE DEPT",
     "arrestType": "MISDEMEANOR WARRANT ARREST",
     "arrests": [
@@ -284,7 +284,7 @@
     "name": "YATES, SALENA MARIE",
     "bookedAt": "2027-01-01T15:32:00",
     "scheduledRelease": null,
-    "location": null,
+    "location": "R201",
     "arrestingAgency": "ANACORTES POLICE DEPT",
     "arrestType": "MISDEMEANOR CITATION ARREST",
     "arrests": [
